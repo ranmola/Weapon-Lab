@@ -1,0 +1,7 @@
+# Task007K-R 资源来源
+
+本轮位图分件来自项目现有Drone.png、Pod.png和boss-zero-overseer/RigPart0.png。Task007KRSetup通过Unity Texture2D像素蒙版和TextureImporter单Sprite导入生成，保持真Alpha与原比例，meta由Unity生成。新部件用于短脚、舱盖和独立胸甲。
+
+MonsterFXReference的相对缩放来自用户审查包ReferenceBindings.json。AcceptedBreacherPose的96帧根姿态、履带及双臂角度来自同一JSON的acceptedBreacher，按真实预警/冲锋/恢复时长重映射。
+
+37图集继续引用Assets/Art/Task007K/Atlases。源Blender、图片来源与生成记录沿用Task007K包及Task007J源文件。新切片和姿态不改变物理根、碰撞体和游戏数值。

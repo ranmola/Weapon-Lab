@@ -1,0 +1,15 @@
+Task007K-R 收尾索引
+主集中运行161.8667缩放秒、9758推进帧，程序检查75 PASS / 0 FAIL。原文PrimaryChecks.txt。
+37效果真实事件覆盖，345成功播放、0丢弃、峰值25。ClipCounts.csv。
+16对象部件预览已执行。EditorPreview.txt。
+12横纵/翻转炮口样本dot1。PrimaryChecks.txt。
+官方设置暂停冻结帧，源怪死亡取消，失败召唤不确认，三次重开清理通过。
+蜂巢舱门/零号胸甲实际打开。AssemblyChecks.txt。
+三Boss公共伤害死亡、子机和舱体独立动作已补录。VisualGapChecks.txt。
+各类弹体参考单位比例真实释放通过。CalibratedChecks.txt。
+原始PNG与直接JPG每通道平均误差约1/255，视频解码同源误差约1/255。
+部分首录约23fps，峰值补录40–44fps；全部原记录保留于RecordingStats.json。
+原速MP4按游戏时钟采样到30fps，具体源帧与章节见VideoPlan.json。
+最终Console Error0，Missing Script0，Preparing，HP10/10，Gold0，活跃FX0，captureDeltaTime恢复0。
+296项保护基线，24项预期变化、272项一致。Protection.json。
+程序PASS不代表用户视觉验收。16/37完成表、同阶段对照与剩余差异见FinalReport.md。

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3ed1358af6ab194fbf7900a386d6f79, type: 3}
+  m_Name: field-maintenance
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.BuffDefinition
+  id: field-maintenance
+  displayName: "\u6218\u5730\u7EF4\u62A4"
+  description: "\u8FDB\u5165\u6218\u6597\u65F6\u6062\u590D\u751F\u547D"
+  maximumLevel: 2
+  effect: 17
+  intervalMultiplier: 0.9
+  minimumInterval: 0.2
+  scatterAngle: 15
+  amountPerLevel: 1
+  rangePerLevel: 1
+  rates:
+  - 1
+  - 2
+  criticalMultiplier: 2
+  icon: {fileID: 21300000, guid: 0f0fc96c46343c34ba8f2355175260f6, type: 3}
+  requiredBuffId: 
+  lastShopStage: 0
+  secondaryRates: []

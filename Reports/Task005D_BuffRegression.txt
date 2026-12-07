@@ -1,0 +1,62 @@
+PASS five valid definitions with unique stable IDs
+PASS first Awake ordering yields zero ranks and base weapon
+PASS null and unknown IDs fail without state or events
+PASS one level and one event rapid-fire 1
+PASS rapid multiplier at level 1
+PASS one level and one event rapid-fire 2
+PASS rapid multiplier at level 2
+PASS one level and one event rapid-fire 3
+PASS rapid multiplier at level 3
+PASS one level and one event rapid-fire 4
+PASS rapid multiplier at level 4
+PASS one level and one event rapid-fire 5
+PASS rapid multiplier at level 5
+PASS cap rejection has no effects rapid-fire
+PASS one level and one event scatter 1
+PASS cap rejection has no effects scatter
+PASS one level and one event penetration 1
+PASS one level and one event penetration 2
+PASS one level and one event penetration 3
+PASS cap rejection has no effects penetration
+PASS one level and one event damage 1
+PASS one level and one event damage 2
+PASS one level and one event damage 3
+PASS one level and one event damage 4
+PASS one level and one event damage 5
+PASS cap rejection has no effects damage
+PASS one level and one event range 1
+PASS one level and one event range 2
+PASS one level and one event range 3
+PASS one level and one event range 4
+PASS one level and one event range 5
+PASS cap rejection has no effects range
+PASS notifications observe already-committed ranks and effective stats
+PASS combined default maximum stats
+PASS repeat recalculation and component enable preserve ranks and stats without stacking
+PASS 005 BuffManager excludes legacy stat writer
+PASS reverse acquisition order gives identical combined stats
+PASS catalog list order does not determine effect or identity
+PASS controlled base interval observes configured 0.2 floor
+PASS repeat new-run reset remains base and emits no spurious change
+PASS duplicate catalog ID rejected atomically
+PASS null definition rejected
+PASS empty catalog rejected
+PASS blank definition ID rejected
+PASS illegal cap rejected
+PASS unsupported effect rejected
+PASS illegal effect parameter rejected
+PASS aggregate overflow rejected before rank or stats commit
+PASS transient SO cap 7 and increment 2 exceed legacy clamp and survive asset rename
+PASS base single-shot still fires
+PASS zero-rank mode emits one projectile
+PASS in-flight base shot retains damage 1 and zero extra penetration after upgrades
+PASS same enemy repeated callback receives upgraded damage only once
+PASS in-flight upgraded shot retains damage 6 and three penetrations after reset, stops at four enemies
+PASS actual upgraded targeting includes distance 8 inside range 12; range=12 player=(0.00, 0.00)
+PASS Buff scatter emits exactly three configured directions
+PASS continuous apply and reset cannot bypass active shot cooldown
+PASS paused weapon cannot fire
+PASS three Buff-generated shots physically hit for upgraded damage 6
+PASS CHAIN Buff increment -> damage 6 -> automatic shot -> real Trigger kill -> configured reward -> Gold HUD
+PASS targeted HP damage heal HUD regression
+PASS all five SO resources unchanged by runtime increments and resets

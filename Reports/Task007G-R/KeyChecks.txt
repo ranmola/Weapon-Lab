@@ -1,0 +1,26 @@
+PASS Shop movement enabled without ending managed session
+PASS normal WASD reaches Gold target
+PASS F input commits Gold purchase once
+PASS normal WASD reaches CurrentHealth target
+PASS F input commits CurrentHealth purchase once
+PASS normal WASD reaches MaxHealth target
+PASS F input commits MaxHealth purchase once
+PASS back-of-counter Y occlusion ordering
+PASS side/back position respects actual kiosk collision
+PASS refresh F invalidates old offer
+PASS independent blood refresh F and focus
+PASS settings pauses shop movement and interaction
+PASS F exit continues and clears scene shop
+PASS defeat result page active
+PASS terminal resource snapshot stable through settings
+PASS Victory display fixture uses success title and seal
+PASS result retry resets run
+PASS menu cleanup removes shop focus and scenery
+PASS LIVE frames=7090 time=23.0004167091837
+PASS focused visual follow-up pointer/compact badge/Boss frame/owned packing, frames=324
+
+FAIL right shop tooltip rect avoids player renderer bounds; focus=3
+
+PASS right tooltip retest offset270 avoids player bounds, gap=27.6853px
+
+PASS left tooltip retest offset270 avoids player bounds, gap=27.6853px

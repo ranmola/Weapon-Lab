@@ -1,0 +1,63 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "camera": 5.5,
+  "measurements": [
+    {
+      "name": "BloodVendor",
+      "x": 0.6769987,
+      "y": -0.191324,
+      "width": 0.3146538,
+      "height": 0.5440009,
+      "pixelsHigh": 587.521
+    },
+    {
+      "name": "Player",
+      "x": 0.164329022,
+      "y": 0.6231526,
+      "width": 0.06757212,
+      "height": 0.12500003,
+      "pixelsHigh": 135.000031
+    },
+    {
+      "name": "GoldVendor",
+      "x": 0.24741286,
+      "y": -0.189202309,
+      "width": 0.311775923,
+      "height": 0.541971,
+      "pixelsHigh": 585.328735
+    },
+    {
+      "name": "BloodCounter",
+      "x": 0.558632433,
+      "y": 0.335768759,
+      "width": 0.3119318,
+      "height": 0.210590839,
+      "pixelsHigh": 227.43811
+    },
+    {
+      "name": "BloodKiosk",
+      "x": 0.5463347,
+      "y": 0.102993131,
+      "width": 0.3368761,
+      "height": 0.304545462,
+      "pixelsHigh": 328.9091
+    },
+    {
+      "name": "GoldCounter",
+      "x": 0.129426777,
+      "y": 0.36210835,
+      "width": 0.311931819,
+      "height": 0.171421021,
+      "pixelsHigh": 185.1347
+    },
+    {
+      "name": "GoldKiosk",
+      "x": 0.124627143,
+      "y": 0.105537057,
+      "width": 0.321200281,
+      "height": 0.3045454,
+      "pixelsHigh": 328.909027
+    }
+  ]
+}

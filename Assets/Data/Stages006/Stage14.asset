@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 713e830ad488a2e4fbb4fb33a7d11ea7, type: 3}
+  m_Name: Stage14
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.StageConfig
+  number: 14
+  kind: 0
+  duration: 45
+  bossPrefab: {fileID: 0}
+  maximumEnemies: 75
+  initialInterval: 0.45
+  minimumInterval: 0.3
+  rampDuration: 30
+  firstSpawnDelay: 0.5
+  normalWeight: 0.5
+  fastWeight: 0.5
+  normalPool:
+  - definition: {fileID: 11400000, guid: 8d236c4f957438844a49268a0ee3a8fd, type: 2}
+    weight: 35
+  - definition: {fileID: 11400000, guid: cb4222d0d288e9641b3ad0338bf1518f, type: 2}
+    weight: 20
+  - definition: {fileID: 11400000, guid: 4c268e344a2eba8459a08275ea6d1039, type: 2}
+    weight: 15
+  - definition: {fileID: 11400000, guid: b5d272188f8f79742b46eb7982560b30, type: 2}
+    weight: 10
+  - definition: {fileID: 11400000, guid: ae64e1e89e8fc5942acd37ee1614a9d9, type: 2}
+    weight: 10
+  - definition: {fileID: 11400000, guid: c69783a158986ed4ebbe2006938bbd2f, type: 2}
+    weight: 10
+  elitePool:
+  - definition: {fileID: 11400000, guid: fcd60e1195faf5d41bd4906f9726a4ed, type: 2}
+    weight: 35
+  - definition: {fileID: 11400000, guid: 01105897b0e5724469a5574cb26af5c1, type: 2}
+    weight: 25
+  - definition: {fileID: 11400000, guid: 0412336bb4f50ab43827aa80f853aebe, type: 2}
+    weight: 20
+  - definition: {fileID: 11400000, guid: 8ccf4dd161c008f408b54038a3d05ff9, type: 2}
+    weight: 20
+  courier: {fileID: 11400000, guid: 4d6b509089728e94e9ce935318fb24b4, type: 2}
+  eliteFirstDelay: 6
+  eliteInterval: 8
+  eliteLimit: 3
+  eliteHealth: 92

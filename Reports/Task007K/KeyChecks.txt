@@ -1,0 +1,67 @@
+Task007K 最终检查索引
+首轮缓存故障与全部FAIL保留于FirstPassChecks.txt。
+同会话受影响项补查如下。
+PASS swift-cutter real-event FX starts=4 t=144.154390412415
+PASS split-shell real-event FX starts=1 t=148.190280116213
+PASS real projectile kill with shell/death effects
+PASS pulse-bomber real-event FX starts=3 t=153.439871017574
+PASS acid-carrier real-event FX starts=6 t=158.448926417234
+PASS actual acid pool queries caused player HP damage; radius0.75 life2.5
+PASS burst-sentry real-event FX starts=7 t=162.48591501559
+PASS burst-sentry actual muzzle FX direction (0.00, 1.00)
+PASS burst-sentry actual muzzle FX direction (-1.00, 0.00)
+PASS prism-bastion real-event FX starts=9 t=170.736086217404
+PASS prism-bastion actual muzzle FX direction (0.00, 1.00)
+PASS prism-bastion actual muzzle FX direction (-1.00, 0.00)
+PASS hatch-engineer real-event FX starts=6 t=178.974972413549
+PASS fleeing-courier real-event FX starts=2 t=189.104354010771
+PASS combined actual-event clip armor-impact
+PASS combined actual-event clip saw-swipe
+PASS combined actual-event clip coral-muzzle
+PASS combined actual-event clip coral-projectile
+PASS combined actual-event clip acid-glob
+PASS combined actual-event clip acid-splash
+PASS combined actual-event clip acid-pool
+PASS combined actual-event clip shell-release
+PASS combined actual-event clip amber-pulse
+PASS combined actual-event clip heavy-trail
+PASS combined actual-event clip heavy-brake
+PASS combined actual-event clip prism-charge
+PASS combined actual-event clip weld-sparks
+PASS combined actual-event clip summon-confirm
+PASS combined actual-event clip magnetic-field
+PASS combined actual-event clip magnetic-orb
+PASS combined actual-event clip courier-speed
+PASS combined actual-event clip courier-recall
+PASS combined actual-event clip breacher-thruster
+PASS combined actual-event clip breacher-slam
+PASS combined actual-event clip breacher-overheat
+PASS combined actual-event clip hive-projectile
+PASS combined actual-event clip hive-ring-ignition
+PASS combined actual-event clip hive-laser-charge
+PASS combined actual-event clip hive-laser-active
+PASS combined actual-event clip hive-pod-land
+PASS combined actual-event clip pod-hatch
+PASS combined actual-event clip overseer-muzzle
+PASS combined actual-event clip overseer-projectile
+PASS combined actual-event clip overseer-laser-charge
+PASS combined actual-event clip overseer-laser-active
+PASS combined actual-event clip bombardment-impact
+PASS combined actual-event clip exposed-core-steam
+PASS combined actual-event clip phase-shift
+PASS combined actual-event clip mechanical-death
+PASS combined actual-event clip drone-birth
+PASS combined actual-event clip visor-hit
+LIVE extra scaled=48.4664735402494 frames=11619
+STATS library=37 sprites=918 textures=37 allocated=25 peak=25 materialVariants=1
+
+缓存持久修复后定点检查如下。
+PASS fresh Play automatic cache37 / sprites918, no reflected reset
+SAMPLE hive actual beam start=(3.00, 0.00) end=(-2.24, 2.92) width=.35 visualFrame=0 t=1.7247
+SAMPLE hive actual beam start=(3.00, 0.00) end=(-2.30, 2.82) width=.35 visualFrame=1 t=1.7466
+PASS hive real beam visual active and physical query HP 10->9
+PASS orthogonal real cross branches and HP 10->7
+PASS actual delayed bombardment has impact carrier
+PASS real courier escape recall visible with controlled follow camera
+LIVE probe scaled=19.1513683390023 frames=4849
+STATS textureBytes=295322152 sprites=918 carriers=3 active=1 materialVariants=1

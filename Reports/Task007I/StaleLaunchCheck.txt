@@ -1,0 +1,1 @@
+PASS old-run shot snapshot supplied to new Launch retires before damage

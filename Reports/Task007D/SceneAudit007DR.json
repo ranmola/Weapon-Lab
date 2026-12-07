@@ -1,0 +1,33 @@
+{
+  "scene": "Assets/Scenes/WeaponLab_006.unity",
+  "dirty": false,
+  "volume": 1.0,
+  "fullscreen": true,
+  "absent": [],
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "main": true,
+  "help": false,
+  "catalog": true,
+  "reason": null,
+  "UnityNullMetadata": [
+    "m_CorrespondingSourceObject",
+    "m_PrefabInstance",
+    "m_PrefabAsset"
+  ]
+}

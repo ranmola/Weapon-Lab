@@ -1,0 +1,11 @@
+PASS normal WASD and F purchase commits displayed quote
+PASS refresh replaces old offer identity
+PASS settings blocks F and pauses shop
+PASS physical shop side/back access remains collision-safe
+PASS F exit enters next combat and restores combat camera
+PASS live boss, real combat actors and warning display fixture
+PASS runtime camera retains calibrated size
+PASS failure page displays actual terminal snapshot with owned buffs
+PASS display-only victory fixture has consistent stage15 snapshot
+PASS menu cleanup clears shop focus and scenery
+PASS LIVE frames=12663 scaled seconds=20.7682007369615

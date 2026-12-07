@@ -1,0 +1,77 @@
+FAIL all37 runtime atlas caches valid f=258 scaled=0.0000
+PASS rogue-patrol actual registered life and action sample f=1357 scaled=4.2170
+PASS real contact shield accepted once, enemy contact FX f=1357 scaled=4.2170
+PASS swift-cutter actual registered life and action sample f=2626 scaled=8.9220
+PASS drone actual registered life and action sample f=3861 scaled=13.6419
+PASS split-shell actual registered life and action sample f=5184 scaled=18.3668
+PASS actual automatic projectile kill releases shell and registered drones f=5518 scaled=19.5813
+PASS pod actual registered life and action sample f=6638 scaled=23.5937
+PASS pulse-bomber actual registered life and action sample f=7788 scaled=27.8102
+PASS acid-carrier actual registered life and action sample f=8908 scaled=32.0263
+PASS burst-sentry actual registered life and action sample f=9987 scaled=36.7533
+PASS prism-bastion actual registered life and action sample f=11280 scaled=41.4764
+PASS hatch-engineer actual registered life and action sample f=12555 scaled=46.1995
+PASS magnetic-interdictor actual registered life and action sample f=13673 scaled=50.9333
+PASS source death cancels live shots and hazards f=13873 scaled=51.6655
+PASS armored-charger actual registered life and action sample f=14988 scaled=55.8756
+PASS fleeing-courier actual registered life and action sample f=17733 scaled=65.8894
+PASS burst-sentry real muzzle axis (1.00, 0.00) dot=1 f=18283 scaled=67.9919
+PASS burst-sentry real muzzle axis (-1.00, 0.00) dot=1 f=18829 scaled=70.1118
+PASS burst-sentry real muzzle axis (0.00, 1.00) dot=1 f=19383 scaled=72.2187
+PASS burst-sentry real muzzle axis (0.00, -1.00) dot=1 f=19938 scaled=74.3224
+PASS prism-bastion real muzzle axis (1.00, 0.00) dot=1 f=20508 scaled=76.4404
+PASS prism-bastion real muzzle axis (-1.00, 0.00) dot=1 f=21072 scaled=78.5429
+PASS prism-bastion real muzzle axis (0.00, 1.00) dot=1 f=21617 scaled=80.6435
+PASS prism-bastion real muzzle axis (0.00, -1.00) dot=1 f=22164 scaled=82.7440
+PASS magnetic-interdictor real muzzle axis (1.00, 0.00) dot=1 f=22615 scaled=84.8536
+PASS magnetic-interdictor real muzzle axis (-1.00, 0.00) dot=1 f=23163 scaled=86.9741
+PASS magnetic-interdictor real muzzle axis (0.00, 1.00) dot=1 f=23717 scaled=89.0875
+PASS magnetic-interdictor real muzzle axis (0.00, -1.00) dot=1 f=24244 scaled=91.1927
+PASS Boss05 real dash/slam/half-life FX f=26755 scaled=101.2434
+PASS Boss10 actual ring/sweep/registered pod FX f=29517 scaled=113.2615
+SAMPLE hive beam player damage events=0
+PASS official pause freezes scaled clock and atlas frames f=29906 scaled=114.2750
+PASS failed unregistered summon produces no confirmation f=30147 scaled=115.1999
+PASS Boss15 actual cross charge/beam and bombardment activation f=34302 scaled=131.2222
+PASS Boss15 phase3 actual fan, overheat and threshold f=36490 scaled=140.2919
+PASS clip real-event coverage armor-impact count=49 f=36490 scaled=140.2919
+FAIL clip real-event coverage saw-swipe count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage coral-muzzle count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage coral-projectile count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage acid-glob count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage acid-splash count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage acid-pool count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage shell-release count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage amber-pulse count=0 f=36490 scaled=140.2919
+PASS clip real-event coverage heavy-trail count=18 f=36490 scaled=140.2919
+PASS clip real-event coverage heavy-brake count=4 f=36490 scaled=140.2919
+FAIL clip real-event coverage prism-charge count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage weld-sparks count=0 f=36490 scaled=140.2919
+PASS clip real-event coverage summon-confirm count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage magnetic-field count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage magnetic-orb count=3 f=36490 scaled=140.2919
+FAIL clip real-event coverage courier-speed count=0 f=36490 scaled=140.2919
+FAIL clip real-event coverage courier-recall count=0 f=36490 scaled=140.2919
+PASS clip real-event coverage breacher-thruster count=1 f=36490 scaled=140.2919
+PASS clip real-event coverage breacher-slam count=3 f=36490 scaled=140.2919
+PASS clip real-event coverage breacher-overheat count=1 f=36490 scaled=140.2919
+PASS clip real-event coverage hive-projectile count=40 f=36490 scaled=140.2919
+PASS clip real-event coverage hive-ring-ignition count=4 f=36490 scaled=140.2919
+PASS clip real-event coverage hive-laser-charge count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage hive-laser-active count=1 f=36490 scaled=140.2919
+PASS clip real-event coverage hive-pod-land count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage pod-hatch count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage overseer-muzzle count=16 f=36490 scaled=140.2919
+PASS clip real-event coverage overseer-projectile count=13 f=36490 scaled=140.2919
+PASS clip real-event coverage overseer-laser-charge count=4 f=36490 scaled=140.2919
+PASS clip real-event coverage overseer-laser-active count=4 f=36490 scaled=140.2919
+PASS clip real-event coverage bombardment-impact count=6 f=36490 scaled=140.2919
+PASS clip real-event coverage exposed-core-steam count=1 f=36490 scaled=140.2919
+PASS clip real-event coverage phase-shift count=3 f=36490 scaled=140.2919
+FAIL clip real-event coverage mechanical-death count=0 f=36490 scaled=140.2919
+PASS clip real-event coverage drone-birth count=2 f=36490 scaled=140.2919
+PASS clip real-event coverage visor-hit count=3 f=36490 scaled=140.2919
+PASS three restarts/menu remove all FX and actual hazards f=36651 scaled=140.6379
+PASS atlas cache remains stable over three restarts f=36651 scaled=140.6379
+STATS active=0 peak=25 requests=7783 started=186 dropped=7597 evicted=0
+PASS LIVE elapsed=140.638 frames=36393 f=36651 scaled=140.6379

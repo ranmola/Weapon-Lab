@@ -1,0 +1,6 @@
+PASS missing Boss config preserves fourth-stage session/offers/refresh/resources
+PASS Boss entry preserves Gold and sacrificed health
+PASS duplicate Boss spawn rejected
+PASS Boss death defers credit until safe settlement
+PASS repeated lethal damage grants thirty once and new shop resets refresh
+PASS sixth-stage continuation retains all run resources

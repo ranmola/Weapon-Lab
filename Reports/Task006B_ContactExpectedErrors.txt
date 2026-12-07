@@ -1,0 +1,1 @@
+Expected uninitialized contact errors=1

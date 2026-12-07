@@ -1,0 +1,7 @@
+ENTER 1 elapsed=0.00 HP=10 Gold=0
+ENTER 2 elapsed=30.04 HP=8 Gold=32
+ENTER 3 elapsed=60.05 HP=8 Gold=66
+ENTER 4 elapsed=90.06 HP=6 Gold=100
+ENTER 5 elapsed=120.07 HP=6 Gold=140
+RESULT state=Failed stage=5 elapsed=130.367 HP=0 Gold=140
+POLICY actual 30/60 configurations, default shooting/spawning/contact, stationary player, UI continue without purchases. No time skipping, healing, bonus Gold or Buff grants.

@@ -1,0 +1,28 @@
+{
+  "audit": {
+    "success": true,
+    "message": "Code executed successfully.",
+    "data": {
+      "result": {
+        "scene": "Assets/Scenes/WeaponLab_006.unity",
+        "dirty": false,
+        "playing": false,
+        "state": "Preparing",
+        "number": 1,
+        "hp": 10,
+        "maxHP": 10,
+        "gold": 0,
+        "shopOpen": false,
+        "damage": 1,
+        "missingScripts": 0,
+        "brokenReferences": 0
+      },
+      "compiler": "codedom"
+    }
+  },
+  "console": {
+    "success": true,
+    "message": "Retrieved 0 log entries.",
+    "data": []
+  }
+}

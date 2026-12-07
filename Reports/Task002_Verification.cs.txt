@@ -1,0 +1,55 @@
+// Run as a method body through Unity MCP execute_code in Play Mode.
+// Uses temporary runtime objects and manual Physics2D simulation; exit Play Mode after running.
+var spawner=UnityEngine.Object.FindFirstObjectByType<WeaponLab.EnemySpawner>(); spawner.enabled=false;
+foreach(var enemy in spawner.GetComponentsInChildren<WeaponLab.EnemyChase>()) UnityEngine.Object.DestroyImmediate(enemy.gameObject);
+var results=new System.Collections.Generic.List<string>();
+results.Add("PLAYER REGRESSION:\n"+Task001MovementVerification.Run());
+var random=UnityEngine.Random.state; UnityEngine.Random.InitState(2002);
+var player=GameObject.Find("Player"); var playerBody=player.GetComponent<Rigidbody2D>(); var oldPlayer=playerBody.position; var control=player.GetComponent<WeaponLab.PlayerMovement>(); var wasEnabled=control.enabled; control.enabled=false;
+var mode=Physics2D.simulationMode; Physics2D.simulationMode=SimulationMode2D.Script;
+var testObjects=new System.Collections.Generic.List<GameObject>();
+System.Action<bool,string> check=(ok,label)=>results.Add((ok?"PASS: ":"FAIL: ")+label);
+try {
+ var bounds=spawner.ArenaBounds;
+ check(Mathf.Abs(bounds.width-20)<0.001f && Mathf.Abs(bounds.height-12)<0.001f,"wall-derived bounds "+bounds);
+ int normal=0,fast=0; bool legal=true;
+ for(int i=0;i<100;i++) {
+  if(!spawner.TrySpawn()) continue;
+  var enemies=spawner.GetComponentsInChildren<WeaponLab.EnemyChase>(); var e=enemies[enemies.Length-1];
+  if(e.MoveSpeed>2)fast++;else normal++;
+  var b=e.GetComponent<Collider2D>().bounds;
+  legal &= b.min.x>bounds.xMin && b.max.x<bounds.xMax && b.min.y>bounds.yMin && b.max.y<bounds.yMax && Vector2.Distance(e.transform.position,player.transform.position)>=3;
+ }
+ check(legal,"all spawn footprints inside walls and at least 3 units from player");
+ check(normal>fast && fast>0,"both weighted types normal="+normal+" fast="+fast);
+ check(spawner.ActiveCount==35 && !spawner.TrySpawn(),"cap=35 after 100 attempts; count="+spawner.ActiveCount);
+ check(spawner.IntervalAt(120)<spawner.IntervalAt(60) && spawner.IntervalAt(60)<spawner.IntervalAt(0) && Mathf.Abs(spawner.IntervalAt(1000)-0.4f)<0.001f,"interval ramp 2 -> 1.2 -> 0.4 seconds");
+ foreach(var e in spawner.GetComponentsInChildren<WeaponLab.EnemyChase>()) UnityEngine.Object.DestroyImmediate(e.gameObject);
+ var settings=new SerializedObject(spawner); settings.FindProperty("minimumPlayerDistance").floatValue=100; settings.ApplyModifiedPropertiesWithoutUndo();
+ check(!spawner.TrySpawn() && spawner.ActiveCount==0,"impossible placement skips spawn");
+ settings.Update(); settings.FindProperty("minimumPlayerDistance").floatValue=3; settings.ApplyModifiedPropertiesWithoutUndo();
+ var chasers=new System.Collections.Generic.List<WeaponLab.EnemyChase>();
+ foreach(var name in new[]{"NormalEnemy","FastEnemy"}) {
+  var prefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Enemies/"+name+".prefab");
+  var go=UnityEngine.Object.Instantiate(prefab,new Vector3(-4,0,0),Quaternion.identity); testObjects.Add(go);
+  var chase=go.GetComponent<WeaponLab.EnemyChase>(); chase.enabled=false; chase.Initialize(player.transform,bounds); chasers.Add(chase);
+ }
+ Physics2D.IgnoreCollision(chasers[0].GetComponent<Collider2D>(),chasers[1].GetComponent<Collider2D>());
+ System.Action<WeaponLab.EnemyChase,int> step=(e,ticks)=>{for(int j=0;j<ticks;j++){e.SendMessage("FixedUpdate"); Physics2D.Simulate(Time.fixedDeltaTime);}};
+ for(int i=0;i<chasers.Count;i++) {
+  var e=chasers[i]; var body=e.GetComponent<Rigidbody2D>(); body.position=new Vector2(-4,0); playerBody.position=Vector2.zero; Physics2D.SyncTransforms();
+  step(e,25); var distance=body.position.x+4;
+  check(Mathf.Abs(distance-e.MoveSpeed*0.5f)<0.03f,"chase speed "+e.name+" distance in 0.5s="+distance);
+  playerBody.position=new Vector2(body.position.x,4); Physics2D.SyncTransforms(); e.SendMessage("FixedUpdate");
+  check(body.linearVelocity.y>0 && Mathf.Abs(body.linearVelocity.x)<0.01f,"retarget after player relocation "+e.name);
+  playerBody.position=new Vector2(100,100); Physics2D.SyncTransforms(); step(e,1000);
+  var p=body.position; check(p.x<=bounds.xMax-0.29f && p.y<=bounds.yMax-0.29f,"enemy stays inside walls "+e.name+" "+p);
+  body.position=new Vector2(-2,0); playerBody.position=Vector2.zero; Physics2D.SyncTransforms(); step(e,300);
+  check(Vector2.Distance(playerBody.position,Vector2.zero)<0.001f && Vector2.Distance(body.position,playerBody.position)>=0.94f,"stop near player without pushing "+e.name);
+  body.linearVelocity=Vector2.zero;
+ }
+} finally {
+ foreach(var go in testObjects) if(go!=null) UnityEngine.Object.DestroyImmediate(go);
+ playerBody.position=oldPlayer; playerBody.linearVelocity=Vector2.zero; control.enabled=wasEnabled; Physics2D.simulationMode=mode; UnityEngine.Random.state=random;
+}
+return string.Join("\n",results);

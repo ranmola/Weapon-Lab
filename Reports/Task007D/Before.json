@@ -1,0 +1,518 @@
+[
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop.meta",
+    "Hash": "1BC60D193D5DD327C9298AD32785D5EB01B36CE408BA7D24E9C69E65D7DAA9DE"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs.meta",
+    "Hash": "3256D13F870E27F75FDD87577FF9EB5901C42CDE79C9A728BAEDA6F18EA49439"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006.meta",
+    "Hash": "CA4CEB77E147886D353589B839995EDB3ABED525F7244CDDB2A13E233B9F9A08"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop.meta",
+    "Hash": "0D0FA1343EFB1AD83DE2432E98AA18422AF7D048535D17B10597E210C763C0E7"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical-item.asset",
+    "Hash": "82583FB7B3F82D6AA27AA0E26EF16840C0B38766290999399E35E84A72804EA5"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical-item.asset.meta",
+    "Hash": "66E1D80E7F095D5B9C3E2CA24E9811F1ECDE5913EC45A9AC6F3AC98A091D7C7E"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical.asset",
+    "Hash": "D5E1579C6FA80E15239CF858375C6A3B27E9CDD889DB7D9C18484CC38EB8C08B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical.asset.meta",
+    "Hash": "BC7D16896FC62B296CBBBC0D556AC5D8020DEDA46266857C431956DAF00909F7"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal-item.asset",
+    "Hash": "F7F2D07074E636928AA8A9FB0798BD6425DE4AD69D8ECD6944D82F35B4DCACF8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal-item.asset.meta",
+    "Hash": "8D6731A69816864B2DD5E5B930CC9563CBB6AE318ECA47FB942CBF147BFA1AE2"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal.asset",
+    "Hash": "9D1DD10C0542278723B83BE2C6D35B6DEF3A98FE5CCC6C2AA65E9D0BEE691002"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal.asset.meta",
+    "Hash": "E723697EED193965585FF33F1D1A393EC2BAF8EEF6766EF656DC5BA565CC7CF6"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield-item.asset",
+    "Hash": "120640344F87AF6EC6185E1752031F386D6C0165CEC89533C866764CAEC5F7A7"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield-item.asset.meta",
+    "Hash": "19B342A51D651FAECB60A32FB386959607EC1ED63429D296423E65B9510984C9"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield.asset",
+    "Hash": "FC22BCE47E36524232A7FA9B7A61CDAFB619FF75899B6C904665774E4EB9879C"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield.asset.meta",
+    "Hash": "997601D17377CE1D40665A65CB8BD7CEBDA5209FFAE4C1697663217A3B30D886"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\damage.asset",
+    "Hash": "B82A11105320747CDA3FC865C5F8BA12CE9C66C902F09DE7D815B6C2ACCBB648"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\damage.asset.meta",
+    "Hash": "66D3F393D1F0640D233FB1CDCB9B49911D245292FC8F3BC28CDF91EE3DB772E5"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\penetration.asset",
+    "Hash": "DAADACA5CF0878F24E195949228C90B92797FC9FD1A199ED8B5C3EC60035BA10"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\penetration.asset.meta",
+    "Hash": "7B44EB08775745C5DB157F479C39E04DD6F91B717ACED0B517FB8BA357E74E7A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\range.asset",
+    "Hash": "A2495684904C6387E1E8994E9DB81B06DDF49564C732679C04DCAC9675672C20"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\range.asset.meta",
+    "Hash": "A90BDBE040D8BA6FA9602882CB78588C46250ACCD3D935A3FDC6FED5C9180464"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\rapid-fire.asset",
+    "Hash": "B4418745B050645A7784363C68A152919B275F7F1855BB5BC6C054D706210BB6"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\rapid-fire.asset.meta",
+    "Hash": "79F7906307EE647385A9F3302E6D292AF8635F758BCFBD5C0C280CE6A54648B9"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\scatter.asset",
+    "Hash": "E51C5A2EEEBE3A92A8C69CB50F46CCB8D76DE2C420E798A5DBA6D19228D33E7C"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\scatter.asset.meta",
+    "Hash": "356114F9FDDED81955C9BCD1458524F3DAD4ABA0BDA4E0DE2BD910B461BF226A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage01.asset",
+    "Hash": "9BC80A96206F501231673C2133CCBAC0C75FE319783BA9D2E675E6A1F82DE9F1"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage01.asset.meta",
+    "Hash": "EFC8C27847451F842F3AF5694BBF90D6BC6604A16F1A2C408F6C9FFCC8D44C85"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage02.asset",
+    "Hash": "58866AC64245AB91B3C38D213CA3AE919EBCA24749D7D805D1F0B6139951FFD0"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage02.asset.meta",
+    "Hash": "5FBF049AFBBA11E6F76ACA5A26D0375A29A75B18F02739080181B17D871A7621"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage03.asset",
+    "Hash": "8E63C2BED439CF3131A1C220CEAC4BB8FCD1CA60D6E307BC6B9BD9611D433071"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage03.asset.meta",
+    "Hash": "16FC142043951F857342D36E68035332A74104D0219AB62432A66C8398FFC879"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage04.asset",
+    "Hash": "32525B9818724F5D102C1B14FBEAEE6C8949B7231704CD550744BF241C5DB9A7"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage04.asset.meta",
+    "Hash": "8574D0B9CBC1CD15A3D92F681744357C179D76AFF6683944D9B16BBC1161A46A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage05.asset",
+    "Hash": "9B8DC58D5093CCA473F874A6518320600098B6AD23287FBAF19C592C2EFBE5C5"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage05.asset.meta",
+    "Hash": "D882C520B4DBF78649AA7E2BCB14BB640CADEDDA1FA161DB9DE85C3E90041E9E"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage06.asset",
+    "Hash": "61EAEF5ACEB2BA4F0CF6C7D7BF4B1B52D81F1D9EDA94601E4260A18AE4D52E2F"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage06.asset.meta",
+    "Hash": "C82A0D320AB5B32D0AEF69E8555EB6B01188F1598E98C681D7AC1739DEDB38D4"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage07.asset",
+    "Hash": "768C32C044DE858E0E475A1637C0CD4457024BBE65DB7EB6E276D5BDB277C2E1"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage07.asset.meta",
+    "Hash": "4B1E011D3CBEBC1D6A559FC84D0C2E2332AECF5010CF3C1C4534FB74D64FB64D"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage08.asset",
+    "Hash": "70DCBAD886CBD3008BFB0BE03109BCD5D969D69AA85F7B3A95DD94B2EC7673BB"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage08.asset.meta",
+    "Hash": "FE66D17946A535348CCC89F6E0A5A4372EE72EC92E7F85A12709933D27BFD1F1"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage09.asset",
+    "Hash": "DCDED444372E783A1012ECF7D6E98128A9D51503A3A74F55EE993A69FEA803D8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage09.asset.meta",
+    "Hash": "668EA3465E948074009727A869B4AA79895F13AB2A6D8A20BF52AD26C5B60D3A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage10.asset",
+    "Hash": "2A857A8D6A1C499FF23C1488BC82087446A1CD9904825AF1D44B8BE4114F9B3C"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage10.asset.meta",
+    "Hash": "2F7C638DF3B47C7CFB8FF715C9A683AC5C8D6F1DB25E0A68B670B61845A70F15"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage11.asset",
+    "Hash": "5C8494D69D0467C33DD5CC609904CA5455420ADDF816DC279F3C16F1944C1AAD"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage11.asset.meta",
+    "Hash": "513AB66CFE0A1E5D16B4D01E6C188607C837468D7B9E6329D844B1B0B7422274"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage12.asset",
+    "Hash": "BC317595B0DDCDFB526EBA47FD81795324AEEC3EF3BF5186D4E86027C08614A3"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage12.asset.meta",
+    "Hash": "8F4D9E3CC086C51A6AD6575B5D5D1890CEB514BE36AEF9675A65F89217CE69FD"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage13.asset",
+    "Hash": "3167AFA57055B904C6B8756FC643261AA3F4C73CEB7B0081A372655A336C25EB"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage13.asset.meta",
+    "Hash": "5294889000A9C3BA212D68B0AD136134CF6D01656B5427EEE1C5793B958FE669"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage14.asset",
+    "Hash": "032341730F7ABBB781BEF6454EC9BF4E2D3A8C7E7CE96BAB054030DD206F50FE"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage14.asset.meta",
+    "Hash": "EDD04081083E60208B1E9FA5002B6F47318384CBF9CEA4FE839C5CDB3D09CFDD"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage15.asset",
+    "Hash": "83271BD09A7C4DE17162832484FA859775B0A118B63CA1F23BD8788B5D8D8139"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage15.asset.meta",
+    "Hash": "7826B250DFFC6F5173B3AB3ABE79FA32545C76E234236E74B55056B6F1C19F40"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-damage.asset",
+    "Hash": "8C8390E302A169BBB94EE0E70553BB7DC72ADB34DFDF4A36B00EDEAEDF734750"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-damage.asset.meta",
+    "Hash": "64EFCB54D4B9DB7AE37EC9721C8771CE7FFCBA2DB30F5E42DB08348CB3A49987"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-penetration.asset",
+    "Hash": "B11507755FBF14821BB1F4022A04D174876857CEF4CDECC74C238836D997FF2D"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-penetration.asset.meta",
+    "Hash": "F1D7AB1916B6907B4D9DA36933B93E0E3C451091C5A8DA4B47705CD190F34D4B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-range.asset",
+    "Hash": "0628D80CF843217E88D700962B2AA506A9751144FFDE77D583DB25E56373365D"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-range.asset.meta",
+    "Hash": "CB215C41C00103A886BD5A6B97D9B8BC73F222D0FBB26259B83765A3972ADBF0"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-rapid-fire.asset",
+    "Hash": "2580CEA139E0FE179932FD04452DFC2EE028E32816D5AF90127F090865D7A64C"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-rapid-fire.asset.meta",
+    "Hash": "AC8CB973F896B102DC0E06E9C58CFED657D7258962683D5108C3802FD93B8F2E"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-scatter.asset",
+    "Hash": "67055C52600D93338480F99C0FADA1E7E6D04EF10BE76650B189F50F1725DEBB"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-scatter.asset.meta",
+    "Hash": "32CA7F9BB4F8D68D6AD720283609F5F59210B3C403CCDFC69FFB08BEA84BDB45"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-damage.asset",
+    "Hash": "F3E1937DB3EF955C66C31F14F8DF5B7202BAA29B0BCB21459368591DED2C8F52"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-damage.asset.meta",
+    "Hash": "3898679EB214A0AEBA86A6C251301C6ECE9CF27B0C6CE1AB4F80322BFC9BBA12"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-penetration.asset",
+    "Hash": "CC9CB75B97FA1AFA4C3547B7ECA268D132B195F25B20313BC2072263C9E76F58"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-penetration.asset.meta",
+    "Hash": "BC3223D2DBE328A89835AC8F253E28DA86A5446D11737E36577211F3E535C90D"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-range.asset",
+    "Hash": "5F470AEECED0604920C73A2083391C10671228A34F64B8C781A8749D2E371F8B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-range.asset.meta",
+    "Hash": "98B8C93B4CA95D48C762FC5D36A75093327DB6D96D4C0C55DACBB58B19B608BF"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-rapid-fire.asset",
+    "Hash": "E1359CBC7A4C9912F26174EA617B8CCBE8F838F0E2FD0944ED88718FD9A9EFF5"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-rapid-fire.asset.meta",
+    "Hash": "B4F308F72542D006E002904F4F9E66383267AD57A77F72030E9700BA85821CC7"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-scatter.asset",
+    "Hash": "CF84755EDDE33FA80B36BFF008A3C099F904A2BBAC27D38FD96A519C080758FF"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-scatter.asset.meta",
+    "Hash": "A1A984669E743F82D1C694D6925A3CB526812AD6C0E899AD96E4E7D3632747D1"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat.meta",
+    "Hash": "9A16776039C8202EB220A7B5663C4DD137350B46AAB810B26750F0CBEC989DFE"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies.meta",
+    "Hash": "A0ED57419D342E6B7138C53ADE70137E776BB68F29615BFF619C142A5A68B10F"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007.meta",
+    "Hash": "F93476A5994FADFD6CFE04B8237B30BAE90C8D40255EAEF4FFB246502A34536F"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression.meta",
+    "Hash": "701D6444AC87008EBDF364B8BE0738958AABDE5D4BAE0B2273FAEF845F93B76F"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005.meta",
+    "Hash": "DABCDE1D7E452FCA65B564450231F3D3FEFBFC207EE2825C9DDD14B95396AD81"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006.meta",
+    "Hash": "3C326E28ECFFBD91F7FE6CCB0A585F4C2CD755C9A3DD1F9C692D3F6EE7943580"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\FastEnemyCombat.prefab",
+    "Hash": "97BEECF66CD1E6A365D10BF4431938047DECEE27113304A8551FB742C984858B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\FastEnemyCombat.prefab.meta",
+    "Hash": "653125608CD0BF742450AA1137429601CBED78C4D3AF3785131BC822C2EE1A01"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\NormalEnemyCombat.prefab",
+    "Hash": "22F867883961205BF28DFD175407990F8B9EDEBCD5FBAB32681AAB25AE74780B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\NormalEnemyCombat.prefab.meta",
+    "Hash": "D2EADC4E1DA57EE8EC1CA847C6C26D95FA64BE843BDBACF636584FF0AFF9DC80"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\Projectile.prefab",
+    "Hash": "19B665954427ACAD13717324ABEF4F438E0881024EFCDFD1E434836083942EE8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\Projectile.prefab.meta",
+    "Hash": "D41224F39ED46794A3F205122A08FA6F423390D5AA332D206867A40E1EE1E7A0"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\FastEnemy.prefab",
+    "Hash": "52801A167F302DDC73A1F692B3601DFE22001EBE9F1B9888D9B388B6143F197C"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\FastEnemy.prefab.meta",
+    "Hash": "19D3363C3BEED7F2839FF953777CF389020ADE860F3F6D059C29B4DE1987C1B3"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\NormalEnemy.prefab",
+    "Hash": "F673BE31C526175CA9F5C5912CE339B1FC9BC637FAA04E73613E540680D8FE60"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\NormalEnemy.prefab.meta",
+    "Hash": "7B8B1BFB82F879293309B7985CF8F11DAF17081431DE89C7DD2FE2AA9E00DC4F"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\GoldPickup.prefab",
+    "Hash": "DC439EDFE2F9DAE1F44001682112FDF895478511BAAD464F87F03B0951F3E558"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\GoldPickup.prefab.meta",
+    "Hash": "5A763CEE10A5824AAE5FEBCBB006C0F6AC496279067A4B59D11EDAB9ABAE7429"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\HealthPickup.prefab",
+    "Hash": "34F72112F78782ED77981BD821E8F1EF7AD7CC22C2CEED07ABC7F6C6166E7B06"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\HealthPickup.prefab.meta",
+    "Hash": "3826EEE740958D8D1745145986968720ACE083BF0B9902D1CD754E3C2A43DDE9"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\ExperiencePickup.prefab",
+    "Hash": "2050FE474210D4FD62FF8BF1F0C743B9179BFBE4151EA17E151FBB6B72CC0858"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\ExperiencePickup.prefab.meta",
+    "Hash": "67D9F7C9D4605F2C5EF2E60919027B6D2A9D84D3883F4510ABFB5F006D230CB2"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\FastEnemyProgression.prefab",
+    "Hash": "3C1110C4E935780AFB29C6EC7117286928BC5C3D258D5073AC508D01047E4C13"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\FastEnemyProgression.prefab.meta",
+    "Hash": "A33A508CC8310F6508266C7A53D8ADE578CEC0219358B0B74A5BBC0E50F476A2"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\NormalEnemyProgression.prefab",
+    "Hash": "893CE8F41E1ADEBBF4FC0CAEBBBDEB5106B4D8609E23561C8257E62458AC1799"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\NormalEnemyProgression.prefab.meta",
+    "Hash": "FB2F27AFEBCC45079E44A3AAD709D202B8069C68CCE50FA34F63DE4EE90636B8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\FastEnemy005.prefab",
+    "Hash": "06570E05D2E645AFA64148A2678120BB949100EE3065DB86D942704260681122"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\FastEnemy005.prefab.meta",
+    "Hash": "67FB88C0B74DE830D0DE2FCC9FFB6775ECCE20EDCF1F2DA8A40CA61DBB9D48AC"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\NormalEnemy005.prefab",
+    "Hash": "66473DA2FB4905C9FC244B2F26C6B85B500FD5F7AC87C3AEC1FAC34EDFEFA3D8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\NormalEnemy005.prefab.meta",
+    "Hash": "5DD73655E4064284221D1FB677ACFDC5A8D5A22B810929150FA346CF21662D8B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss05.prefab",
+    "Hash": "CA02F022F2BCD0E813C391EC80C965F0BE5A3D912716E08AE7708201E494896B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss05.prefab.meta",
+    "Hash": "ADB613623495635118FD5DC022D8621BF0024F6156AB86966B4100313778D406"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss10.prefab",
+    "Hash": "9F582355262FA9AF00FA4EF18F7320640657A811763EA5FFFD9319ED174D8F73"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss10.prefab.meta",
+    "Hash": "DA05897A9D6604B312914C705825E113AEE12FB8EC5E5EBDA6A868D5D0D9D1AF"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss15.prefab",
+    "Hash": "780A7D7BC078C3D26AE6D11909D1A174D3CBE6DEFB2E24C6C606081DE2498D7E"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss15.prefab.meta",
+    "Hash": "EE54D66118A8DEEEDCB79C46BDBBC8004E4D26F2980BFA218304B6447670DB9E"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\EnemyBullet.prefab",
+    "Hash": "78F148EDE8FB604C7EBF8B6E616EF0D6C7F5C41A84804DB74BA2E96D138B5316"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\EnemyBullet.prefab.meta",
+    "Hash": "8AD044F18908A5DC9B623D695B0C52470F9E0A9E24A7B1A69C757DD3A68D6AF0"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\FastEnemy006.prefab",
+    "Hash": "18B77CEA7E0AD6EF56982EF0F9D5A14C466B6F3AAA3EB71B849B0B25F90A988B"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\FastEnemy006.prefab.meta",
+    "Hash": "447B84D7DE333ADE45E56D90C5D9E68C4CB04DF758F80E9BF07B446246423622"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\NormalEnemy006.prefab",
+    "Hash": "1EE5CDD8D9564E5D7804491E4CB005D0D8890308B829957CC9E08370C0ABEFC2"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\NormalEnemy006.prefab.meta",
+    "Hash": "2B3F7CE8851C436DAB42BC18F1792E3A31DD7C05E15DDB862270F9D07B1AE864"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\Materials.meta",
+    "Hash": "EBCEE474F3B53B7C87C95FAD56AC1C7E2FCFA09BBEEFC0DF0A6A8EE51709E2E8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\SampleScene_Task001Snapshot.unity",
+    "Hash": "023937ABF8AB56D7A05A20E98B9580EDF55C47B284A6A3E47539D2A07E6B2F7A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\SampleScene_Task001Snapshot.unity.meta",
+    "Hash": "E4E6327B4DF21D755B749BAC6DF1453D1325D316275654C498995D35D61BF86A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\SampleScene.unity",
+    "Hash": "93895E5BCBBB4212293FEE4E23A63852B398409978B212BBA1DE0CF291E23AF4"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\SampleScene.unity.meta",
+    "Hash": "B5815A6B12AFAF810577BC89041C4CE46516C7CD6609693F8DB616F8E5584D80"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\WeaponLab_005.unity",
+    "Hash": "144D75E469B463231C9BA374C8D38C590D6F468EE1505E4331A412492BEE01E4"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\WeaponLab_005.unity.meta",
+    "Hash": "162B7C4CDF5B35C640CE35653687526D23BF091A38460BDECF6BDFEAA0202A47"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\WeaponLab_006.unity",
+    "Hash": "59DC16AD37AEAC5C7E6B53D1598E27397AB191D0295FEB02DBB898779FF45619"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\WeaponLab_006.unity.meta",
+    "Hash": "55CCFD78D1DCFA962451A350272873A9A63D35FBB811FCFD1BE3086B634B658A"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\Materials\\AI_Test_Cube_-3662_mat.mat",
+    "Hash": "B02207B43AE86CADE3273DFF2C41A3102EFB5352024FA2BB8A1344B46C4F0CB8"
+  },
+  {
+    "Path": "D:\\unity\\Weapon Lab\\Assets\\Scenes\\Materials\\AI_Test_Cube_-3662_mat.mat.meta",
+    "Hash": "867DD6BF1BB73AC509ECC232AD70B80EB6BD38F59F548E24B861AD435B802BD6"
+  }
+]

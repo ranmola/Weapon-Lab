@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b759e6908ecdb5849971056a5a842151, type: 3}
+  m_Name: boss-prism-hive
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.EnemyDefinition
+  stableId: boss-prism-hive
+  displayName: "\u68F1\u955C\xB7\u8702\u5DE2\u4E2D\u67A2"
+  archetype: 12
+  prefab: {fileID: 3820475155723697767, guid: e1524dc05cd240d4ba20d0c77c33d3fe, type: 3}
+  healthByEra: {x: 1000, y: 1000, z: 1000}
+  coinsByEra: {x: 60, y: 60, z: 60}
+  speed: 1
+  eliteHealthMultiplier: 1
+  elite: 0

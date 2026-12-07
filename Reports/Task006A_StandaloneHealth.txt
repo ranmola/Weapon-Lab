@@ -1,0 +1,21 @@
+PASS initial 10/10
+PASS damage subtracts one
+PASS invulnerability blocks repeated damage
+PASS damage allowed at invulnerability expiry
+PASS healing restores current HP
+PASS large healing clamps without overflow
+PASS current HP payment preserves one
+PASS insufficient payment rejected without notification
+PASS payment grants no immunity; death once; healing cannot revive
+PASS dead player cannot pay
+PASS reset restores alive 10/10
+PASS max HP payment floor and current clamp
+PASS sacrifice recorded and below-floor request rejected
+PASS healing respects sacrificed maximum
+PASS max HP payment does not grant immunity
+PASS reset clears sacrifice
+PASS reset clears invulnerability and allows next death event
+PASS nonpositive requests rejected
+PASS oversized payments rejected
+PASS invalid initial maximum clamped to three
+Completed 20 standalone checks. Unity lifecycle, HUD and scene migration not exercised.

@@ -1,0 +1,14 @@
+PASS Unity health reset and HUD
+PASS damage updates HUD
+PASS combat immunity rejects immediate repeat
+PASS heal caps without overflow
+PASS current HP payment leaves one
+PASS insufficient current payment rejected
+PASS payment does not grant immunity and death once
+PASS healing cannot revive
+PASS max sacrifice and HUD
+PASS max floor enforced
+PASS healing respects sacrificed maximum
+PASS max payment does not grant immunity
+PASS reset clears death and sacrifice
+PASS reset clears immunity

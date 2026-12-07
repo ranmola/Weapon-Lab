@@ -1,0 +1,6 @@
+PASS PHYSICS final Boss sensor preserves penetration before six-damage body hit
+PASS PHYSICS same piercing projectile Boss re-entry cannot repeat damage
+PASS PHYSICS actual Boss takes three spread hits for eighteen damage
+PASS Victory notification sent once
+PASS old Victory pointer press cannot restart replacement run
+PASS fresh Victory UI restarts after stale rejection

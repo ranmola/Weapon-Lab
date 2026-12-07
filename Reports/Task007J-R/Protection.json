@@ -1,0 +1,37 @@
+[
+  {
+    "path": "Assets/Scripts/Combat/EnemyHealth.cs",
+    "sha256": "2fe4f55483e38a0e495474f802b9f17adc83610ad79ba3717ea0d7df8b92b911",
+    "after": "8a501399d89da3fb45e799782c17e21c308c352e664d267e0a900fe2ef6c6bdb"
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemySpawner.cs",
+    "sha256": "8548a3c0385d502cbb1a6ae269a2d738c6b097478dcf77ddd83edd909c40faa1",
+    "after": "b319415f1d02e0a0cb0b7db79bdb963e065e64a2733e1bca0ec2e236f60ea025"
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemySkill.cs",
+    "sha256": "aacadebbb22dbd1abb2df6bd58a82be99792b9533fdfa8ec1fa570e5be2e93b2",
+    "after": "5e9d410b06eaed226b182c6a9e2b5247cda76b80dbc1503ddbc47d91ab44ce51"
+  },
+  {
+    "path": "Assets/Scripts/Combat/ActorAnimation.cs",
+    "sha256": "053aabefae79bd99394e2a2d3345487314a538e583796d1b6a4e23bb18811f28",
+    "after": "2bece1ffd47f3b17eb309b5a4ab0e0bd063ba46e6a5e52e76230b0a5120cf0d5"
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity",
+    "sha256": "2293e4128c49e1cdd2d787b6e97d96118592d7f145d88f42c8bb7bee23834017",
+    "after": "2293e4128c49e1cdd2d787b6e97d96118592d7f145d88f42c8bb7bee23834017"
+  },
+  {
+    "path": "Assets/Prefabs/Run007J/boss-zero-overseer.prefab",
+    "sha256": "a954a0467bffc3b1eab6e78a1a4e3fb7d037ea238aebb75301a1ef50287eb2b6",
+    "after": "897e88d91129cfc11a309a30cb72f9886a49e1c92e1c1fd1800e092d3e5e537b"
+  },
+  {
+    "path": "Assets/Prefabs/Run007J/boss-prism-hive.prefab",
+    "sha256": "5f74dca14447517291903ad1187f2eefb4ffe05d662ef7033cab2cf244395b64",
+    "after": "769ab71a148b0973b864f5ef4274ce8558457ccad1f24d2e97f31091f52c82ef"
+  }
+]

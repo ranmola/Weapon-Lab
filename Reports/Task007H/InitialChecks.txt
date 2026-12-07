@@ -1,0 +1,30 @@
+PASS main-menu UI starts run with independent six-part player rig @ frame=360 t=0.000
+PASS enemy walk phases differ without gameplay Random use @ frame=688 t=1.523
+PASS real moving scatter fire causes one recoil action per successful volley @ frame=1048 t=2.941
+PASS normal/fast/24HP elite actually killed by automatic projectile collision @ frame=1156 t=3.361
+FAIL real normal Trigger shield block plays exactly one contact attack @ frame=1156 t=3.361
+PASS invulnerability repeated contacts do not replay attack feedback @ frame=1215 t=3.614
+FAIL next accepted real contact after invulnerability plays hurt and attack @ frame=1504 t=4.633
+PASS contact enemy remains shootable and leaves gameplay immediately on kill @ frame=1504 t=4.633
+PASS short render-only death carriers finish and recycle @ frame=1654 t=5.149
+FAIL settings freezes warning/body/locomotion on current frame @ frame=1822 t=5.375
+PASS Boss05 warning-to-dash keeps target-identification component enabled @ frame=2045 t=6.190
+PASS real Boss dash produces short pose-snapshot trails @ frame=2087 t=6.352
+PASS Boss05 reaches braking/recovery animation @ frame=2189 t=6.750
+PASS auto weapon real collision damages animated Boss05 @ frame=2194 t=6.786
+PASS explicit FireRing event captures same-fixed-frame release and twelve projectiles @ frame=2999 t=9.827
+PASS release is event-driven without duplicate polling pulses @ frame=3842 t=13.331
+PASS next real ring plays a second independent release action @ frame=4065 t=14.164
+PASS Boss15 first actual move is dash @ frame=4351 t=15.209
+PASS actual half-health transition emits one phase-two strengthening action @ frame=4758 t=16.804
+FAIL Boss15 alternates actual ring move with phase-two sixteen-shot release @ frame=6210 t=17.724
+FAIL real projectile finishes controlled low-HP Boss15 and enters Loot @ frame=6949 t=17.724
+PASS Boss death clears its attack projectiles while visual death remains independent @ frame=6949 t=17.724
+PASS public lethal damage immediately commits failure snapshot and delays only result-page visibility @ frame=7162 t=17.724
+PASS player power-down continues under terminal timescale zero on explicit unscaled clock @ frame=7216 t=17.724
+PASS failure page appears after 0.44-second death performance @ frame=7324 t=17.724
+PASS UI retry restores live player rig and hides result @ frame=7324 t=17.724
+PASS restart during death invalidates old-run visuals and delayed page request @ frame=7505 t=18.326
+PASS disable/enable resets visual joints and restores live source ownership @ frame=7526 t=18.408
+PASS return-menu cleans visuals, trails and resets run resources @ frame=7667 t=18.408
+PASS live advancement frames=7307 scaledSeconds=18.408 realSeconds=26.958 @ frame=7667 t=18.408

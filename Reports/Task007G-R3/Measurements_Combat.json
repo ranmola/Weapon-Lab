@@ -1,0 +1,143 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "camera": 4.8,
+  "measurements": [
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.330468535,
+      "y": -0.3404907,
+      "width": 0.0003774166,
+      "height": 0.0166535378,
+      "pixelsHigh": 17.98582
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.6672439,
+      "y": -0.339504957,
+      "width": 0.00435698032,
+      "height": 0.0147578716,
+      "pixelsHigh": 15.9385014
+    },
+    {
+      "name": "Player",
+      "x": 0.464618385,
+      "y": 0.721087039,
+      "width": 0.0703876,
+      "height": 0.130208492,
+      "pixelsHigh": 140.625168
+    },
+    {
+      "name": "NormalEnemy006(Clone)",
+      "x": 0.362437934,
+      "y": 0.5056841,
+      "width": 0.0487916172,
+      "height": 0.09375,
+      "pixelsHigh": 101.25
+    },
+    {
+      "name": "GoldPickup(Clone)",
+      "x": 0.600568056,
+      "y": 0.6016461,
+      "width": 0.0216064453,
+      "height": 0.03841138,
+      "pixelsHigh": 41.48429
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 1.07809722,
+      "y": -0.734272242,
+      "width": 0.00684630871,
+      "height": 0.0113866329,
+      "pixelsHigh": 12.2975636
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.499011219,
+      "y": 0.320081,
+      "width": 0.00205993652,
+      "height": 0.01625979,
+      "pixelsHigh": 17.5605736
+    },
+    {
+      "name": "FastEnemy006(Clone)",
+      "x": 0.707781553,
+      "y": 0.644677758,
+      "width": 0.0459303856,
+      "height": 0.08333337,
+      "pixelsHigh": 90.0000458
+    },
+    {
+      "name": "Boss05(Clone)",
+      "x": 0.4224777,
+      "y": 0.3075664,
+      "width": 0.150614768,
+      "height": 0.2916667,
+      "pixelsHigh": 315.000031
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.5653339,
+      "y": 0.336642742,
+      "width": 0.00435692072,
+      "height": 0.0147578716,
+      "pixelsHigh": 15.9385014
+    },
+    {
+      "name": "NormalEnemy006(Clone)",
+      "x": 0.243800312,
+      "y": 0.537484348,
+      "width": 0.0487916172,
+      "height": 0.09375,
+      "pixelsHigh": 101.25
+    },
+    {
+      "name": "GoldPickup(Clone)",
+      "x": 0.430603027,
+      "y": 0.6682943,
+      "width": 0.0216064453,
+      "height": 0.03841144,
+      "pixelsHigh": 41.4843521
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 1.4266156,
+      "y": -0.00988555,
+      "width": 0.009131551,
+      "height": 0.00377547741,
+      "pixelsHigh": 4.0775156
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.4323785,
+      "y": 0.335657,
+      "width": 0.0003774464,
+      "height": 0.0166535378,
+      "pixelsHigh": 17.98582
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 1.27889645,
+      "y": -0.413131475,
+      "width": 0.00827074051,
+      "height": 0.007848501,
+      "pixelsHigh": 8.476381
+    },
+    {
+      "name": "PlayerBullet(Clone)",
+      "x": 0.499011219,
+      "y": -0.3799187,
+      "width": 0.00205993652,
+      "height": 0.01625979,
+      "pixelsHigh": 17.5605736
+    },
+    {
+      "name": "Elite006(Clone)",
+      "x": 0.61303556,
+      "y": 0.402644455,
+      "width": 0.118971229,
+      "height": 0.161458373,
+      "pixelsHigh": 174.375046
+    }
+  ]
+}

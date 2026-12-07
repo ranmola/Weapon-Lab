@@ -1,0 +1,54 @@
+PASS initial preparation owns pause and stops battle
+PASS managed shop preview and direct reset cannot bypass stage flow
+PASS fifteen static stage configurations include 30-second Normal and 60-second Boss boundaries
+PASS UI EVENT first-stage Start initializes 30 seconds, default run resources, spawn timer and battle
+MEASUREMENT first isolated target alive=False Gold=2
+PASS PHYSICS first-stage automatic projectile kill credits real run wallet
+PASS REAL TIME battle countdown advances at normal time scale
+MEASUREMENT actual first stage wall seconds=30.036
+PASS REAL TIME full thirty-second stage enters shop exactly at zero
+PASS automatic phase opens both three-item shops with independent free refreshes
+PASS shop freezes result, countdown, spawner, movement and weapon
+PASS managed phase supports independent refresh and Gold/maximum-HP purchases with shared Buffs
+PASS same-phase hide/show preserves identities, counts and stage pause
+PASS UI EVENT continue starts stage two with fresh thirty-second and spawn timers
+PASS Gold, current/max HP, sacrifice and Buffs persist across stages
+PASS duplicate continuation and previous-stage shop/quote callbacks are stale
+PASS PHYSICS FULL CHAIN first-stage kill -> real thirty seconds -> clean/shop/refresh/purchase -> next stage -> upgraded projectile kill/reward/HUD
+PASS CONTROLLED next shop phase restores both independent free refreshes
+PASS CONTROLLED cleanup immediately retires own health, collision, projectiles and spawn occupancy without reward/death/XP
+PASS cleanup preserves unowned enemies and projectiles
+PASS deferred destruction leaves no owned enemies or projectiles
+PASS repeated late completion checks do not settle twice
+PASS HEALTH INTERFACE death fails once and stops battle/shop without destroying player
+PASS failure HUD offers actual restart button
+PASS UI EVENT restart restores complete first-stage state
+PASS CONTROLLED same-frame zero timer and death prioritize failure without opening shop
+PASS combat restart resets resources, sacrifice, Buffs, position, velocity and rejects repeated old run token
+PASS one-time run purchase is recorded before restart
+PASS shop-state restart resets session, levels, one-time records, refreshes and run resources
+PASS restart invalidates previous session, offer, quote and stage identities
+PASS purchase notification restart queues once, waits for complete notices, then resets atomically owned lifecycle
+PASS refresh notification restart is deferred until transaction unlock
+PASS refresh notification continuation waits for transaction completion
+PASS invalid next-stage configuration preserves shop session, identities, resources and pause
+PASS CONTROLLED configured normal stage 2 starts with thirty seconds
+PASS CONTROLLED configured normal stage 3 starts with thirty seconds
+PASS CONTROLLED configured normal stage 4 starts with thirty seconds
+PASS stage-five Boss preflight refuses and preserves full stage-four shop state
+PASS stage-ten and fifteen retain Boss sixty-second boundary and remain explicitly unsupported
+PASS injected reset failure stops safely at AfterShopReset
+PASS reset retry succeeds after AfterShopReset
+PASS injected reset failure stops safely at AfterBuffReset
+PASS reset retry succeeds after AfterBuffReset
+PASS injected reset failure stops safely at AfterWalletReset
+PASS reset retry succeeds after AfterWalletReset
+PASS injected reset failure stops safely at AfterHealthReset
+PASS reset retry succeeds after AfterHealthReset
+PASS injected reset failure stops safely at BeforeBattle
+PASS reset retry succeeds after BeforeBattle
+PASS stage disable restores owned nondefault time scale and originally disabled components
+PASS stage disable during refresh defers release until notifications complete
+PASS managed shop disable fails safely without resuming battle
+PASS stage observers receive completed battle or shop state
+PASS 006 retains HP/Gold HUD and excludes old experience flow

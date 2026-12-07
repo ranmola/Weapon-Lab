@@ -1,0 +1,15 @@
+LOOT stage=1 at=30.008 movement=True weapon=False spawner=False
+SAMPLE stage=1 result=Shop wallSeconds=35.025 visible=0.171 firstFight=3.978 normal=24 fast=5 fastFraction=0.172 avgSpawnObserved=1.049 peakAlive=15 peakDrops=2 damage=8 kills=14 goldDropped=36 goldPicked=36 goldDiscarded=0 healthDropped=0 healthPicked=0 healed=0 wallet=36 HP=2/10 frameAverageMs=2.718 frameP95Ms=3.974
+SPAWN timestamps stage=1 0.171,1.388,2.559,3.741,4.889,6.040,7.193,8.315,9.423,10.536,11.614,12.692,13.768,14.831,15.874,16.914,17.943,18.960,19.984,20.967,21.967,22.934,23.922,24.861,25.838,26.760,27.699,28.605,29.533
+PASS REAL TIME thirty-second Combat plus five-second safe Loot into shop
+PASS sample 1 free refresh Gold
+PASS sample 1 free refresh Blood
+PASS sample 1 purchase from real pickup income
+PASS sample 1 continue preserves HP
+SAMPLE stage=6 result=Failed wallSeconds=21.378 visible=0.501 firstFight=1.881 normal=17 fast=13 fastFraction=0.433 avgSpawnObserved=0.711 peakAlive=19 peakDrops=4 damage=12 kills=11 goldDropped=42 goldPicked=38 goldDiscarded=4 healthDropped=3 healthPicked=2 healed=2 wallet=38 HP=0/10 frameAverageMs=2.621 frameP95Ms=3.485
+SPAWN timestamps stage=6 0.501,1.312,2.101,2.865,3.647,4.414,5.188,5.946,6.700,7.433,8.185,8.917,9.645,10.358,11.087,11.786,12.514,13.194,13.891,14.574,15.253,15.922,16.586,17.260,17.905,18.558,19.212,19.862,20.488,21.117
+SAMPLE stage=11 result=Failed wallSeconds=19.992 visible=0.514 firstFight=1.741 normal=27 fast=12 fastFraction=0.308 avgSpawnObserved=0.503 peakAlive=29 peakDrops=1 damage=10 kills=10 goldDropped=32 goldPicked=32 goldDiscarded=0 healthDropped=0 healthPicked=0 healed=0 wallet=32 HP=0/10 frameAverageMs=3.671 frameP95Ms=3.495
+SPAWN timestamps stage=11 0.514,1.053,1.610,2.148,2.689,3.212,3.754,4.269,4.790,5.312,5.828,6.346,6.859,7.356,7.852,9.018,9.517,10.015,10.509,10.980,11.479,11.948,12.419,12.893,13.362,13.837,14.293,14.748,15.205,15.678,16.111,16.567,17.001,17.455,17.890,18.318,18.758,19.190,19.624
+SAMPLE stage=14 result=Failed wallSeconds=19.451 visible=0.512 firstFight=1.969 normal=28 fast=20 fastFraction=0.417 avgSpawnObserved=0.401 peakAlive=38 peakDrops=2 damage=12 kills=10 goldDropped=32 goldPicked=32 goldDiscarded=0 healthDropped=2 healthPicked=2 healed=2 wallet=32 HP=0/10 frameAverageMs=2.585 frameP95Ms=3.238
+SPAWN timestamps stage=14 0.512,0.958,1.409,1.841,2.288,2.740,3.165,3.614,4.045,4.470,4.893,5.327,5.754,6.184,6.591,7.003,7.434,7.839,8.252,8.655,9.065,9.471,9.880,10.292,10.677,11.069,11.479,11.870,12.264,12.655,13.048,13.416,13.809,14.180,14.566,14.952,15.321,15.690,16.074,16.442,16.811,17.177,17.546,17.915,18.261,18.627,18.995,19.343
+POLICY each sample independent clean run, controlled stage entry for 6/11/14, normal 30-second config and five-second Loot, standard weapon/no buffs, 5-unit controlled Rigidbody velocity, real spawning/contact/shooting/Trigger pickups. No time skips inside sample. Frame metrics are editor frame durations with MCP/editor overhead, not standalone GPU/CPU benchmark.

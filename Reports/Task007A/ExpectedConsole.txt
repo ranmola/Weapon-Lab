@@ -1,0 +1,5 @@
+Expected fixture logs actually observed in Unity Console
+Warning Shop observer failed after commit: Expected007HealthObserver
+Warning Shop observer failed after commit: Expected007PickupObserver
+Error EnemyContactDamage requires initialization by this run's spawner.
+ContactExpectedErrors.txt confirms exactly one missing-initialization fixture error. Editor Error Pause resumed by fixture. Final routine Console checked separately after clearing archived fixture logs.

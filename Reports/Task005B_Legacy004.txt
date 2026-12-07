@@ -1,0 +1,25 @@
+PASS: initial level 1 XP 0 threshold 5
+PASS: Normal enemy drops correct XP at death location
+PASS: Fast enemy drops correct XP at death location
+PASS: real Trigger pickup adds XP, levels up and destroys pickup
+PASS: level up pauses game and queues one choice
+PASS: three distinct options
+PASS: weapon does not fire while paused
+PASS: duplicate pickup callbacks award only once
+PASS: UI pointer click applies upgrade and resumes game
+PASS: overflow preserves XP and queues both levels (8 + 11)
+PASS: first queued selection keeps pause
+PASS: last queued selection resumes time
+PASS: all selection sets unique and exclude maxed upgrades
+PASS: fewer than three remaining upgrades show fewer options
+PASS: all five caps reached; surplus levels cannot soft-lock game
+PASS: rapid fire applies five multiplicative 10% reductions
+PASS: rapid fire minimum interval clamped to 0.2
+PASS: damage +5 and actual range +5
+PASS: upgraded weapon targets enemy beyond original range 7
+PASS: upgraded weapon fires without cooldown anomaly
+PASS: scatter fires exactly -15, 0, +15 degree shots
+PASS: piercing hit set prevents repeat damage to same enemy
+PASS: three extra penetrations hit four distinct enemies for actual upgraded damage then destroy
+PASS: all three spread directions physically hit and deal damage
+PASS: future XP after all upgrades maxed continues leveling without pause

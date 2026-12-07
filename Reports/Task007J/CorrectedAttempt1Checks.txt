@@ -1,0 +1,6 @@
+PASS official purchase field-maintenance frame=280200 t=131.242
+PASS official purchase bounty-subsidy frame=280200 t=131.242
+PASS official purchase combat-recycler frame=280200 t=131.242
+FAIL System.NullReferenceException: Object reference not set to an instance of an object
+  at Task007JVerification.Walk (UnityEngine.InputSystem.Keyboard keyboard, UnityEngine.Vector2 target) [0x00014] in D:\unity\Weapon Lab\Assets\Editor\Task007JVerification.cs:86 
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__5 () [0x003b4] in <de7721e48df24191b1964ad8bf7de558>:0 

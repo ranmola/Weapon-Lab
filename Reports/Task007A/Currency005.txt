@@ -1,0 +1,27 @@
+FIXTURE stops combat and resets pre-existing income before wallet assertions. Prior balance=8
+PASS 005 initial wallet and HUD zero
+PASS consecutive additions notify once each and refresh HUD
+PASS invalid or insufficient operations leave balance and event count unchanged
+PASS exact spending reaches zero with one event
+PASS reset zero balance emits no event
+PASS overflow rejects entire credit without wrap or notification
+PASS new run reset refreshes HUD
+PASS HUD reenable reads latest balance
+PASS actual spawner normal instance bound to run wallet with reward 2
+PASS nonlethal damage awards nothing
+PASS lethal damage, repeated callback and component reenable award once
+PASS GameObject disable enable cannot rearm resolved reward
+PASS wallet reset cannot rearm existing resolved enemy
+PASS actual spawner fast instance bound with reward 4
+PASS multiple actual spawner kills accumulate 4 plus 2
+PASS disable awards nothing
+PASS direct destruction awards nothing
+PASS explicit suppression before lethal cleanup awards nothing
+PASS configuration fixture reward 8
+PASS configuration fixture reward 30
+PASS missing wallet initialization rejected explicitly
+PASS cross-scene wallet binding rejected
+PASS actual additive scene unload emits no death credit
+PASS PHYSICS automatic weapon -> projectile Trigger -> death -> reward -> Gold HUD
+PASS 005 has no XP drop or growth component
+PASS HP interface and HUD preserved alongside gold

@@ -1,0 +1,17 @@
+FAIL burst-sentry dir=0 flip=False actualWorldDot=1.000000 shotDot=-1.000000 frame=466
+FAIL burst-sentry dir=1 flip=True actualWorldDot=1.000000 shotDot=-1.000000 frame=983
+FAIL burst-sentry dir=2 flip=False actualWorldDot=1.000000 shotDot=-1.000000 frame=1519
+FAIL burst-sentry dir=3 flip=True actualWorldDot=1.000000 shotDot=-1.000000 frame=2050
+PASS prism-bastion dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=2551
+PASS prism-bastion dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=3044
+PASS prism-bastion dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=3566
+PASS prism-bastion dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=4088
+PASS magnetic-interdictor dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=4580
+PASS magnetic-interdictor dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=5060
+PASS magnetic-interdictor dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=5601
+PASS magnetic-interdictor dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=6102
+PASS boss-zero-overseer dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=6604
+PASS boss-zero-overseer dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=7102
+PASS boss-zero-overseer dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=7609
+PASS boss-zero-overseer dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=8129
+LIVE frames=8105 scaledSeconds=28.8937288407029

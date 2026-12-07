@@ -1,0 +1,44 @@
+PLAYER REGRESSION:
+PASS: direction 0 displacement=(0.00, 2.50) expected=(0.00, 2.50)
+PASS: direction 1 displacement=(-2.50, 0.00) expected=(-2.50, 0.00)
+PASS: direction 2 displacement=(0.00, -2.50) expected=(0.00, -2.50)
+PASS: direction 3 displacement=(2.50, 0.00) expected=(2.50, 0.00)
+PASS: direction 4 displacement=(1.77, 1.77) expected=(1.77, 1.77)
+PASS: direction 5 displacement=(-1.77, 1.77) expected=(-1.77, 1.77)
+PASS: direction 6 displacement=(1.77, -1.77) expected=(1.77, -1.77)
+PASS: direction 7 displacement=(-1.77, -1.77) expected=(-1.77, -1.77)
+PASS: release stops movement
+PASS: boundary 0 position=(0.00, 5.59)
+PASS: boundary 1 position=(-9.59, 0.00)
+PASS: boundary 2 position=(0.00, -5.59)
+PASS: boundary 3 position=(9.59, 0.00)
+PASS: boundary 4 position=(9.59, 5.59)
+PASS: boundary 5 position=(-9.59, 5.59)
+PASS: boundary 6 position=(9.59, -5.59)
+PASS: boundary 7 position=(-9.59, -5.59)
+PASS: Inspector speed=8 displacement=(4.00, 0.00)
+PASS: no targets: automatic weapon produces no projectiles
+PASS: outside range excluded
+PASS: nearest valid target selected
+PASS: target in range allows shot
+PASS: cooldown rejects immediate second shot
+PASS: projectile direction right and speed 12
+PASS: owner collision ignored
+PASS: physical trigger hit: exactly one damage and projectile destroyed
+PASS: no repeated damage and still cooling down at 0.4 seconds
+PASS: shot allowed after 0.6 second interval
+PASS: normal enemy second hit leaves one health
+PASS: normal enemy dies on third projectile hit
+PASS: dead target replaced with next valid target
+PASS: fast enemy first projectile hit leaves one health
+PASS: fast enemy dies on second projectile hit
+PASS: destroyed enemy no longer targetable
+PASS: negative damage ignored
+PASS: overkill clamped to zero; repeated death damage ignored; dead target immediately excluded
+PASS: dead object destroyed at frame end
+PASS: own projectile leaves player components and physics position unchanged
+PASS: unhit projectile destroyed after two-second lifetime
+PASS: enemy cap remains 35
+PASS: destroyed enemy releases one spawn slot
+PASS: spawner fills released slot without exceeding cap
+PASS: automatic Update loop fires and kills three-health enemy without input

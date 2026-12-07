@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b759e6908ecdb5849971056a5a842151, type: 3}
+  m_Name: acid-carrier
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.EnemyDefinition
+  stableId: acid-carrier
+  displayName: "\u9178\u6DB2\u642C\u8FD0\u673A"
+  archetype: 3
+  prefab: {fileID: 3820475155723697767, guid: 8a35bbb52d26b2f4eae2e0038953a21f, type: 3}
+  healthByEra: {x: 6, y: 12, z: 20}
+  coinsByEra: {x: 5, y: 5, z: 5}
+  speed: 1.2
+  eliteHealthMultiplier: 1
+  elite: 0

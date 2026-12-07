@@ -1,0 +1,9 @@
+PASS fresh Play automatic cache37 / sprites918, no reflected reset
+SAMPLE hive actual beam start=(3.00, 0.00) end=(-2.24, 2.92) width=.35 visualFrame=0 t=1.7247
+SAMPLE hive actual beam start=(3.00, 0.00) end=(-2.30, 2.82) width=.35 visualFrame=1 t=1.7466
+PASS hive real beam visual active and physical query HP 10->9
+PASS orthogonal real cross branches and HP 10->7
+PASS actual delayed bombardment has impact carrier
+PASS real courier escape recall visible with controlled follow camera
+LIVE probe scaled=19.1513683390023 frames=4849
+STATS textureBytes=295322152 sprites=918 carriers=3 active=1 materialVariants=1

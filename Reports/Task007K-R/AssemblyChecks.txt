@@ -1,0 +1,3 @@
+PASS Boss5 targeted assembled motion opened=False
+PASS Boss10 targeted assembled motion opened=True
+PASS Boss15 targeted assembled motion opened=True

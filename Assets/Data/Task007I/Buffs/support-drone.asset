@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3ed1358af6ab194fbf7900a386d6f79, type: 3}
+  m_Name: support-drone
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.BuffDefinition
+  id: support-drone
+  displayName: "\u63F4\u62A4\u65E0\u4EBA\u673A"
+  description: "\u53EC\u5524\u65E0\u4EBA\u673A\u81EA\u52A8\u5C04\u51FB"
+  maximumLevel: 2
+  effect: 27
+  intervalMultiplier: 0.9
+  minimumInterval: 0.2
+  scatterAngle: 15
+  amountPerLevel: 1
+  rangePerLevel: 1
+  rates:
+  - 1
+  - 2
+  criticalMultiplier: 2
+  icon: {fileID: 21300000, guid: a511545db97c57b4ea4e5811bb90a17b, type: 3}
+  requiredBuffId: 
+  lastShopStage: 0
+  secondaryRates: []

@@ -1,0 +1,17 @@
+{
+  "scene": "Assets/Scenes/WeaponLab_006.unity",
+  "playing": false,
+  "compiling": false,
+  "dirty": false,
+  "missingScripts": 0,
+  "brokenReferences": 0,
+  "hp": 10,
+  "maxHP": 10,
+  "gold": 0,
+  "phase": "Preparing",
+  "shop": false,
+  "dropCount": 0,
+  "batch": null,
+  "arena": "(x:-20.00, y:-12.00, width:40.00, height:24.00)",
+  "canvas": "Expand"
+}

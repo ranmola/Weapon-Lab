@@ -1,0 +1,298 @@
+[
+  {
+    "id": "armor-impact",
+    "frames": 18,
+    "width": 624,
+    "height": 744,
+    "sourceSha256": "bb4a1ceaba66487fa17c751129d7af7609581d4ab015e39fa086ebe3768f7a24",
+    "importedSha256": "bb4a1ceaba66487fa17c751129d7af7609581d4ab015e39fa086ebe3768f7a24"
+  },
+  {
+    "id": "saw-swipe",
+    "frames": 18,
+    "width": 1056,
+    "height": 948,
+    "sourceSha256": "c781722509e92b200486ad65f41b2cf808b0cfa4db71f88c5ead3d7bc1b88983",
+    "importedSha256": "c781722509e92b200486ad65f41b2cf808b0cfa4db71f88c5ead3d7bc1b88983"
+  },
+  {
+    "id": "coral-muzzle",
+    "frames": 12,
+    "width": 432,
+    "height": 608,
+    "sourceSha256": "ae6c0ed0ae01b23044747d2af686bbc13949f692ff96e8bef6d0f3429de54830",
+    "importedSha256": "ae6c0ed0ae01b23044747d2af686bbc13949f692ff96e8bef6d0f3429de54830"
+  },
+  {
+    "id": "coral-projectile",
+    "frames": 24,
+    "width": 624,
+    "height": 688,
+    "sourceSha256": "b0828d1a42df1cab26075695c8126713818fbf26595eb27775a88fe7a8a1667a",
+    "importedSha256": "b0828d1a42df1cab26075695c8126713818fbf26595eb27775a88fe7a8a1667a"
+  },
+  {
+    "id": "acid-glob",
+    "frames": 24,
+    "width": 764,
+    "height": 716,
+    "sourceSha256": "4eb134f2afa353cf9fa5adb6f7d37dde3cef20ce12a39b96048cd5cef662b23c",
+    "importedSha256": "4eb134f2afa353cf9fa5adb6f7d37dde3cef20ce12a39b96048cd5cef662b23c"
+  },
+  {
+    "id": "acid-splash",
+    "frames": 24,
+    "width": 1056,
+    "height": 1116,
+    "sourceSha256": "7e9cfeedd655921bca2739d613c2493cc2821e7c0eab863b881dc743c9031fab",
+    "importedSha256": "7e9cfeedd655921bca2739d613c2493cc2821e7c0eab863b881dc743c9031fab"
+  },
+  {
+    "id": "acid-pool",
+    "frames": 30,
+    "width": 1320,
+    "height": 1352,
+    "sourceSha256": "2d3063b0a910fb4214a14335d481e38b93422338997352b70cb0ab97dd2b8d41",
+    "importedSha256": "2d3063b0a910fb4214a14335d481e38b93422338997352b70cb0ab97dd2b8d41"
+  },
+  {
+    "id": "shell-release",
+    "frames": 24,
+    "width": 1056,
+    "height": 908,
+    "sourceSha256": "7203a0d3491d5c6edd12942716ea58021f5ce27efedbda8b72810339c9144716",
+    "importedSha256": "7203a0d3491d5c6edd12942716ea58021f5ce27efedbda8b72810339c9144716"
+  },
+  {
+    "id": "amber-pulse",
+    "frames": 24,
+    "width": 1320,
+    "height": 1312,
+    "sourceSha256": "7df7ec25499c3e41f057fd11e62f73f74ac6d65bae13c416d10fe6ec5fe0f0f2",
+    "importedSha256": "7df7ec25499c3e41f057fd11e62f73f74ac6d65bae13c416d10fe6ec5fe0f0f2"
+  },
+  {
+    "id": "heavy-trail",
+    "frames": 30,
+    "width": 1056,
+    "height": 1032,
+    "sourceSha256": "ae89fd0523ccd22f9b10548bf727cd0a3b5d85d35b8eee16215047879bc60588",
+    "importedSha256": "ae89fd0523ccd22f9b10548bf727cd0a3b5d85d35b8eee16215047879bc60588"
+  },
+  {
+    "id": "heavy-brake",
+    "frames": 30,
+    "width": 1056,
+    "height": 1176,
+    "sourceSha256": "1d8676e2b012e9a05f10ac1455d32dea710b096c5a96f8822a825b9d201af06a",
+    "importedSha256": "1d8676e2b012e9a05f10ac1455d32dea710b096c5a96f8822a825b9d201af06a"
+  },
+  {
+    "id": "prism-charge",
+    "frames": 24,
+    "width": 892,
+    "height": 956,
+    "sourceSha256": "2f58591235715fb1b982c2f02673ff2f094e0dd25f5f33a67a315d05b11d3ff1",
+    "importedSha256": "2f58591235715fb1b982c2f02673ff2f094e0dd25f5f33a67a315d05b11d3ff1"
+  },
+  {
+    "id": "weld-sparks",
+    "frames": 24,
+    "width": 892,
+    "height": 772,
+    "sourceSha256": "ce5c8d9f54afe670e884908f63fe492e06a84efe2bae02f84d79e19251f3801d",
+    "importedSha256": "ce5c8d9f54afe670e884908f63fe492e06a84efe2bae02f84d79e19251f3801d"
+  },
+  {
+    "id": "summon-confirm",
+    "frames": 24,
+    "width": 1056,
+    "height": 824,
+    "sourceSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf",
+    "importedSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf"
+  },
+  {
+    "id": "magnetic-field",
+    "frames": 30,
+    "width": 1556,
+    "height": 1320,
+    "sourceSha256": "eb4458bcd1dc72417f8921d6c9e308f1a4cb4f3d1d2d2893eee33092e1b09248",
+    "importedSha256": "eb4458bcd1dc72417f8921d6c9e308f1a4cb4f3d1d2d2893eee33092e1b09248"
+  },
+  {
+    "id": "magnetic-orb",
+    "frames": 24,
+    "width": 952,
+    "height": 888,
+    "sourceSha256": "d1ea639120bb2d88b9ec68609152386a5a7f8592bb4df90253fdf33494099216",
+    "importedSha256": "d1ea639120bb2d88b9ec68609152386a5a7f8592bb4df90253fdf33494099216"
+  },
+  {
+    "id": "courier-speed",
+    "frames": 30,
+    "width": 1056,
+    "height": 976,
+    "sourceSha256": "cd50c9e8e1f5362e4f1ea36d341441c64786e2310d564f606714945cca32f1d0",
+    "importedSha256": "cd50c9e8e1f5362e4f1ea36d341441c64786e2310d564f606714945cca32f1d0"
+  },
+  {
+    "id": "courier-recall",
+    "frames": 30,
+    "width": 1056,
+    "height": 1120,
+    "sourceSha256": "a8c4517705021ae3b87b9ac81c3caa8fb3873c2098d2cb33a179d34b3087713c",
+    "importedSha256": "a8c4517705021ae3b87b9ac81c3caa8fb3873c2098d2cb33a179d34b3087713c"
+  },
+  {
+    "id": "breacher-thruster",
+    "frames": 18,
+    "width": 792,
+    "height": 824,
+    "sourceSha256": "1d45d1ff77e1486a85d6c25aba7c19dd7a6ebc27d012b1cd4ad5822de38887dc",
+    "importedSha256": "1d45d1ff77e1486a85d6c25aba7c19dd7a6ebc27d012b1cd4ad5822de38887dc"
+  },
+  {
+    "id": "breacher-slam",
+    "frames": 30,
+    "width": 1320,
+    "height": 1580,
+    "sourceSha256": "61f89b8fe60347f3756e0fe90e0a652ded11b1a6bf17fa29d370d3f5878b8e84",
+    "importedSha256": "61f89b8fe60347f3756e0fe90e0a652ded11b1a6bf17fa29d370d3f5878b8e84"
+  },
+  {
+    "id": "breacher-overheat",
+    "frames": 30,
+    "width": 1056,
+    "height": 960,
+    "sourceSha256": "f731bd3265a2a364d8c2c480a404f9aecb51101d16975cef259bc7fc6400f5a0",
+    "importedSha256": "f731bd3265a2a364d8c2c480a404f9aecb51101d16975cef259bc7fc6400f5a0"
+  },
+  {
+    "id": "hive-projectile",
+    "frames": 24,
+    "width": 612,
+    "height": 808,
+    "sourceSha256": "c06328c26efa406f3f4a22580b099f9fb58f8a6071cbe117b3d8553f15af3c55",
+    "importedSha256": "c06328c26efa406f3f4a22580b099f9fb58f8a6071cbe117b3d8553f15af3c55"
+  },
+  {
+    "id": "hive-ring-ignition",
+    "frames": 18,
+    "width": 940,
+    "height": 1148,
+    "sourceSha256": "c9e1cfae4487534fbeee6e87068407e7975788e0f1be5af5349eaa00883d8bb6",
+    "importedSha256": "c9e1cfae4487534fbeee6e87068407e7975788e0f1be5af5349eaa00883d8bb6"
+  },
+  {
+    "id": "hive-laser-charge",
+    "frames": 30,
+    "width": 1128,
+    "height": 956,
+    "sourceSha256": "899c0a9a7685116be9d36f0a02337989b46b4a81a40671a3da3ae3adbe54d455",
+    "importedSha256": "899c0a9a7685116be9d36f0a02337989b46b4a81a40671a3da3ae3adbe54d455"
+  },
+  {
+    "id": "hive-laser-active",
+    "frames": 30,
+    "width": 868,
+    "height": 900,
+    "sourceSha256": "3231395b6aeddbd57cd03a586d244651f3a827092c67625454ae033bb021dde3",
+    "importedSha256": "3231395b6aeddbd57cd03a586d244651f3a827092c67625454ae033bb021dde3"
+  },
+  {
+    "id": "hive-pod-land",
+    "frames": 24,
+    "width": 792,
+    "height": 936,
+    "sourceSha256": "4d8ca3339ff5f12585ca8e4e90be22bf0cb4e5bfe224f0dd6687d7ea18fb8ad3",
+    "importedSha256": "4d8ca3339ff5f12585ca8e4e90be22bf0cb4e5bfe224f0dd6687d7ea18fb8ad3"
+  },
+  {
+    "id": "pod-hatch",
+    "frames": 24,
+    "width": 1056,
+    "height": 824,
+    "sourceSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf",
+    "importedSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf"
+  },
+  {
+    "id": "overseer-muzzle",
+    "frames": 12,
+    "width": 432,
+    "height": 608,
+    "sourceSha256": "0a4c0ba7eea5fa2a8f0f5786431f2dabf935f9f13db6a96d021da1cdc7c54c5f",
+    "importedSha256": "0a4c0ba7eea5fa2a8f0f5786431f2dabf935f9f13db6a96d021da1cdc7c54c5f"
+  },
+  {
+    "id": "overseer-projectile",
+    "frames": 24,
+    "width": 624,
+    "height": 688,
+    "sourceSha256": "b0828d1a42df1cab26075695c8126713818fbf26595eb27775a88fe7a8a1667a",
+    "importedSha256": "b0828d1a42df1cab26075695c8126713818fbf26595eb27775a88fe7a8a1667a"
+  },
+  {
+    "id": "overseer-laser-charge",
+    "frames": 30,
+    "width": 1128,
+    "height": 956,
+    "sourceSha256": "dafae901352bcaa08ad14d43a2b2ca725c510848ca97d2ccd3bde20d5c3d9239",
+    "importedSha256": "dafae901352bcaa08ad14d43a2b2ca725c510848ca97d2ccd3bde20d5c3d9239"
+  },
+  {
+    "id": "overseer-laser-active",
+    "frames": 30,
+    "width": 868,
+    "height": 900,
+    "sourceSha256": "302efcd99707f1a3abb285b7acfd47429dad4d993b25a6b349ebc32cef4e2b58",
+    "importedSha256": "302efcd99707f1a3abb285b7acfd47429dad4d993b25a6b349ebc32cef4e2b58"
+  },
+  {
+    "id": "bombardment-impact",
+    "frames": 24,
+    "width": 1320,
+    "height": 1316,
+    "sourceSha256": "8135e4b18a073d1cf9f5a2873097b2430f6383553d46e3c6af42e4ee6adc97ec",
+    "importedSha256": "8135e4b18a073d1cf9f5a2873097b2430f6383553d46e3c6af42e4ee6adc97ec"
+  },
+  {
+    "id": "exposed-core-steam",
+    "frames": 30,
+    "width": 1028,
+    "height": 1192,
+    "sourceSha256": "fe1735cd53bffc07c3ae30e9f807037eef8f90873b2814c3d59f8f604b2a7e49",
+    "importedSha256": "fe1735cd53bffc07c3ae30e9f807037eef8f90873b2814c3d59f8f604b2a7e49"
+  },
+  {
+    "id": "phase-shift",
+    "frames": 30,
+    "width": 1056,
+    "height": 960,
+    "sourceSha256": "8d58a41f5af3fd2255c79ca2b1d6030cceb9e098368fce0c411c664112bbfe00",
+    "importedSha256": "8d58a41f5af3fd2255c79ca2b1d6030cceb9e098368fce0c411c664112bbfe00"
+  },
+  {
+    "id": "mechanical-death",
+    "frames": 30,
+    "width": 1320,
+    "height": 1128,
+    "sourceSha256": "f22ec38a2e378a2c7b8f77f9f494a80921582ec44b5f7bebd575191165fa1fac",
+    "importedSha256": "f22ec38a2e378a2c7b8f77f9f494a80921582ec44b5f7bebd575191165fa1fac"
+  },
+  {
+    "id": "drone-birth",
+    "frames": 24,
+    "width": 1056,
+    "height": 824,
+    "sourceSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf",
+    "importedSha256": "1a21533137ef47a1e49ef56765d957df6d6da8681eaaba6d0e8c230d973d65cf"
+  },
+  {
+    "id": "visor-hit",
+    "frames": 12,
+    "width": 624,
+    "height": 492,
+    "sourceSha256": "81203f64971f8c00e626a6a2b4c377c936bca1d7b8dbd130b2e9baacbc753413",
+    "importedSha256": "81203f64971f8c00e626a6a2b4c377c936bca1d7b8dbd130b2e9baacbc753413"
+  }
+]

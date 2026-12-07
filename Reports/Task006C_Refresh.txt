@@ -1,0 +1,78 @@
+PASS both new-session refreshes start free and independent
+PASS preview is read-only and consumes no randomness
+PASS zero-Gold free refresh replaces only Gold offers and retains session
+PASS free branch publishes only shop state change
+PASS Blood free request remains valid after other-shop refresh at one HP
+PASS same old refresh request cannot execute at a new price
+PASS actual Gold fee 5 and Blood state preserved
+PASS actual Blood fee one for paid refresh 1 and Gold state preserved
+PASS actual Gold fee 10 and Blood state preserved
+PASS actual Blood fee one for paid refresh 2 and Gold state preserved
+PASS actual Gold fee 15 and Blood state preserved
+PASS actual Blood fee one for paid refresh 3 and Gold state preserved
+PASS Gold 5+10+15 pays exactly to zero with independent next fees
+PASS insufficient Gold does not advance count or replace offers
+PASS paid Blood refresh can leave exactly one HP
+PASS one-HP paid refresh rejected atomically
+PASS Blood refresh preserves max HP, sacrifice, death and combat immunity
+PASS hide/show and repeated Begin preserve counts, quote and pause
+PASS new shop phase resets free opportunities and preserves run health
+PASS shop new-run reset clears refresh state and session
+PASS closed-session preview and refresh rejected
+PASS invalid shop kind rejected safely
+PASS stale session rejected
+PASS dead player refresh rejected without mutation
+PASS largest supported Gold quote uses exact integer fee
+PASS fee integer overflow explicitly rejected
+PASS refresh version capacity rejected
+PASS Blood count capacity rejected
+PASS refresh deduplicates by Buff ID and shows fewer than three
+PASS refresh preserves Buffs and once record while filtering purchased once item and retaining other-store sold state
+PASS normal eligible product can reappear and be bought for another rank
+PASS empty candidate refresh preserves sold offers and free opportunity
+PASS empty configured pool rejects refresh without consuming state
+PASS replaced product request rejected while unrefreshed other-store offer remains purchasable
+PASS resources changed after quote are checked at execution
+PASS complete notification state and correct event channels for refresh mode 0
+PASS purchase, cross-refresh, direct mutation, preview and reset reentry blocked for refresh mode 0
+PASS complete notification state and correct event channels for refresh mode 1
+PASS purchase, cross-refresh, direct mutation, preview and reset reentry blocked for refresh mode 1
+PASS complete notification state and correct event channels for refresh mode 2
+PASS purchase, cross-refresh, direct mutation, preview and reset reentry blocked for refresh mode 2
+PASS purchase notifications cannot reenter refresh
+PASS exact refresh rollback mode 0 AfterPayment preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 0 AfterPayment
+PASS exact refresh rollback mode 0 AfterOffers preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 0 AfterOffers
+PASS exact refresh rollback mode 0 AfterCounters preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 0 AfterCounters
+PASS exact refresh rollback mode 1 AfterPayment preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 1 AfterPayment
+PASS exact refresh rollback mode 1 AfterOffers preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 1 AfterOffers
+PASS exact refresh rollback mode 1 AfterCounters preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 1 AfterCounters
+PASS exact refresh rollback mode 2 AfterPayment preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 2 AfterPayment
+PASS exact refresh rollback mode 2 AfterOffers preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 2 AfterOffers
+PASS exact refresh rollback mode 2 AfterCounters preserves offers, fees, free opportunity, resources, Buffs and cooldown
+PASS same quote remains usable after rollback mode 2 AfterCounters
+PASS generation failure restores state and free chance at BeforeGeneration
+PASS generation failure restores state and free chance at AfterGeneration
+PASS observer exception isolation retains refresh success and subsequent notices mode 0
+PASS purchase still works after refresh notification failure mode 0
+PASS observer exception isolation retains refresh success and subsequent notices mode 1
+PASS purchase still works after refresh notification failure mode 1
+PASS observer exception isolation retains refresh success and subsequent notices mode 2
+PASS purchase still works after refresh notification failure mode 2
+PASS all five injected refresh observer warnings recorded
+PASS close during refresh notification defers until commit and restores original pause snapshot
+PASS disable during refresh notification completes then releases pause
+PASS old card pointer-down then refresh then pointer-up/click cannot buy replacement
+PASS old refresh press cannot replay against new price/version
+PASS new Gold refresh UI press pays five and shows next fee ten
+PASS Blood UI independently performs free then one-HP refresh and syncs HUD
+PASS hide/show and refresh maintain existing battle pause
+PASS refreshed replacement purchase applies Buff before leaving shop
+PASS PHYSICS refresh -> replacement purchase -> end shop -> automatic shots -> upgraded Trigger kill -> reward

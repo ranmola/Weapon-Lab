@@ -1,0 +1,16 @@
+acid-carrier parts=7
+armored-charger parts=8
+boss-breacher parts=10
+boss-prism-hive parts=9
+boss-zero-overseer parts=8
+burst-sentry parts=6
+drone parts=4
+fleeing-courier parts=5
+hatch-engineer parts=8
+magnetic-interdictor parts=6
+pod parts=3
+prism-bastion parts=7
+pulse-bomber parts=5
+rogue-patrol parts=7
+split-shell parts=5
+swift-cutter parts=7

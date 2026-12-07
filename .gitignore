@@ -1,0 +1,59 @@
+# ============================================================
+# Weapon Lab — Unity 项目 git 忽略规则
+# 目标：仓库里只留「能重建出这个项目」的东西，约 200 MB
+# 生成/缓存/构建产物一律不进库
+# ============================================================
+
+# ---------- Unity 自动生成的缓存目录（删了会自动重建，绝不要入库）----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---------- IDE 与自动生成的工程文件（Unity 每次打开都会重写）----------
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---------- 构建产物（本项目特有，583 MB × 2，走 GitHub Release 发布）----------
+/unityGame/
+/unityGame.zip
+/Weapon Lab/
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.app
+
+# ---------- 本项目特有：3.4 GB 录屏，与工程无关 ----------
+/Captures/
+/新建文件夹/
+
+# ---------- Unity 崩溃与系统垃圾 ----------
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~

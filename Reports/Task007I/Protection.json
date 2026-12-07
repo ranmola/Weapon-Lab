@@ -1,0 +1,1196 @@
+[
+  {
+    "path": "Assets/Scripts/Buffs/BuffDefinition.cs",
+    "before": "c278b34db873da1991e5e31af8fe54d9b4a2f46f7aa54bab6e5ac7bbc0a0ac59",
+    "after": "776adf077215422eaf7cca8cd97ac7ecb32ae04da7995e196818fafd7f085d8c",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Buffs/BuffManager.cs",
+    "before": "612358ef5320afd735014833c899a3e4aad25a8fcdac13f5f9a7e20739af613c",
+    "after": "058ea2cbff256225f26c5b3e8ed879bfc38f22ef1ab13327d2727e52f7eda4d3",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Combat/ActorAnimation.cs",
+    "before": "7dfb926a66b4743e975cb3e3f62259c44204f004170b66dcfca211a8db68e8ec",
+    "after": "7dfb926a66b4743e975cb3e3f62259c44204f004170b66dcfca211a8db68e8ec",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Combat/ActorDeathVisual.cs",
+    "before": "e7f230c3f81629444d00f5e8dc999a29e4ab6eaaf23048ef3a22922d0bc60895",
+    "after": "e7f230c3f81629444d00f5e8dc999a29e4ab6eaaf23048ef3a22922d0bc60895",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Combat/ActorVisual.cs",
+    "before": "b01e40b83f2599e96e2d952e3e6001a1d4092d0bc8a8b756e1d816c20ec9574d",
+    "after": "b01e40b83f2599e96e2d952e3e6001a1d4092d0bc8a8b756e1d816c20ec9574d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Combat/BoltVisual.cs",
+    "before": "aceef6655f5f6fbaef52e2d9a89544dd0a93987875977a85540d3689f1450c37",
+    "after": "aceef6655f5f6fbaef52e2d9a89544dd0a93987875977a85540d3689f1450c37",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Combat/CombatPresentation.cs",
+    "before": "54aa15859a1ae38490795f95fe6bc59aa8d85fca11683ab84895282bb484c353",
+    "after": "d8a997f6ab9923285f84be8c1b58a461e237d1942a60b2562f9e3789c07a3d99",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Combat/EnemyHealth.cs",
+    "before": "7d923a821acf41a9fd71721361a09021a6c15b3a4a5f704b4b1998bd931dde34",
+    "after": "7d923a821acf41a9fd71721361a09021a6c15b3a4a5f704b4b1998bd931dde34",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Combat/PlayerAutoWeapon.cs",
+    "before": "0816887e95cea4e44a3725ef56ccfb735740f05249c0ed64fe1a4673d1fbef47",
+    "after": "8e77e94b6fa32f2285007f5ec28be6beb4854d8e1c5fdda1c2eaae7503ecf81f",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Combat/PresentationPulse.cs",
+    "before": "8c35f4080d28afde56137c9c7b810ce233bb309f395777c50ef107a1f5429b20",
+    "after": "21de2a5729f8769e04d4b1f1d9c66da3680fe0f54e160a67d6a5077de8f0dc9a",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Combat/Projectile.cs",
+    "before": "46a03ff65e1c07a49755c8273dfaed14b0c80c35f964748584942253668ca1cc",
+    "after": "a65fe615adebf7daf84c11af6ef26864eb950000f1b3eacde00bc3bbc9c9aa7a",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Combat/WeaponStats.cs",
+    "before": "677cf5368da960ee517a8e5e595ff92e0d2e3081cf5d34c96b1823a6ea0e525e",
+    "after": "67506d56b6748d6810832c7d9698ec69c7a32afa6d476b197575c29e7de4a320",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Economy/CurrencyHUD.cs",
+    "before": "3fe9b457da71d9f2fca8fb37dcf21633d6d9b0a555dd44bc57d0d0721fc39b3f",
+    "after": "3fe9b457da71d9f2fca8fb37dcf21633d6d9b0a555dd44bc57d0d0721fc39b3f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Economy/CurrencyManager.cs",
+    "before": "798bbb7e0593b3d40881b3e5068c09808783fafdc4cff88164297e3e981292cb",
+    "after": "798bbb7e0593b3d40881b3e5068c09808783fafdc4cff88164297e3e981292cb",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Economy/EnemyKillReward.cs",
+    "before": "628f3498232a47d59b218b3036a60129f292e2ab24f6605e91d5de37030166d1",
+    "after": "628f3498232a47d59b218b3036a60129f292e2ab24f6605e91d5de37030166d1",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Economy/GroundPickup.cs",
+    "before": "c763b1f72529b95e2cdf5ec79f09c03c3e9914115f2e924329bbfb840903d65d",
+    "after": "af383c34d71c1e6026479b29905a15b4a71430e60087ba6bf11c0320e916114f",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Economy/RunLoot.cs",
+    "before": "acba431a64bd48643ae15a1f33ce82173ac8a8dcb72c9658152f34c5161b3315",
+    "after": "48c7708b2f7fc4e2b76fdf73e201edb9e80a2a3c94072581a60abdad071b67c1",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Enemies/BossAttack.cs",
+    "before": "2d6f5ab476432d0a37c8a98e12ffa78c92be4375a075f0036a8ccfcc0f8a81ae",
+    "after": "2d6f5ab476432d0a37c8a98e12ffa78c92be4375a075f0036a8ccfcc0f8a81ae",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemyChase.cs",
+    "before": "39f65fada65cf5d1f2be96f07afa212bc1484197f54c479e7120d64ba27a267b",
+    "after": "cede1a17573e67db4836583a7889c12868000d3bc3b47d0e9f7c8e2ca6eaf900",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemyContactDamage.cs",
+    "before": "10f22f93dded6538acef629984e0e9e203a8d16e21353a42fc55f510968905ce",
+    "after": "09eb8e139617247b42d42878608325ab5c5a7a41cb653849df72e48b92ba8235",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemyProjectile.cs",
+    "before": "3cd4e3d00df4ddda09f5ca1b74804a9eaf6c4097c17fd0c54f5509c0ebc5cc0e",
+    "after": "3cd4e3d00df4ddda09f5ca1b74804a9eaf6c4097c17fd0c54f5509c0ebc5cc0e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemySpawner.cs",
+    "before": "ba186aaaa031fbdaef93bd792b849b0314246c0fef956ccafd4edc292428b4b1",
+    "after": "6b2a6b0969043509e97bff9ea75f89c6053872ceebb850d52a62c1cd71a81ccd",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Player/ArenaCameraFollow.cs",
+    "before": "549057857c27849e702e60bc6b0c7fea1f0bf88aeeebe8ae774b882cd60b8e4f",
+    "after": "549057857c27849e702e60bc6b0c7fea1f0bf88aeeebe8ae774b882cd60b8e4f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Player/PlayerHealth.cs",
+    "before": "ffc1085c0d16c3010273fdeea62ce6ba4a19c794ce204d4978b589663a2ba926",
+    "after": "4769a2673e93378fde9635c8c1be7824173846521a0a5006711da9698e6ab195",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Player/PlayerHealthHUD.cs",
+    "before": "34cfb0ddb4b01557b47c60b01c3e505d42f7dbe132f062d8891cfa6eedb2d828",
+    "after": "34cfb0ddb4b01557b47c60b01c3e505d42f7dbe132f062d8891cfa6eedb2d828",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Player/PlayerMovement.cs",
+    "before": "a075e9279e373bf4bc47f08971ae0bcc61fbfb0cf804d3875f9129e3b97582b3",
+    "after": "653907c60cca2e6a78c0822e27c6c284f3446cdaafa8d07f4ce6500fd243038b",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Progression/ExperiencePickup.cs",
+    "before": "35aed8a8e115ccc090358b0835b0e9bd4bf2b397588ce707ce1817498ba0f88a",
+    "after": "35aed8a8e115ccc090358b0835b0e9bd4bf2b397588ce707ce1817498ba0f88a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Progression/PlayerExperience.cs",
+    "before": "71833a682b0ed4897778f5b151d7bb4ff3b8884b4fd909d2bc71789e0f87b352",
+    "after": "71833a682b0ed4897778f5b151d7bb4ff3b8884b4fd909d2bc71789e0f87b352",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Progression/ProgressionUI.cs",
+    "before": "5bd3d17c670c066c7876917d91fdea237ab049101136c775e10ba3f7443ce4ed",
+    "after": "5bd3d17c670c066c7876917d91fdea237ab049101136c775e10ba3f7443ce4ed",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Progression/WeaponUpgradeManager.cs",
+    "before": "db028a2d22d5f1a62d9621fef7f39e626a2018e0c0bcd0c3abdb51cc21242711",
+    "after": "db028a2d22d5f1a62d9621fef7f39e626a2018e0c0bcd0c3abdb51cc21242711",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/SceneShop.cs",
+    "before": "04bdbc88c867cd8d0a1cea5cba668bf8adf8a69b493284d1a4c03e472ccc0e6c",
+    "after": "38430677dc1c5952f273f810310c9f1959c0cbf6e61fb44a78d633433e6f4ac2",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopDepth.cs",
+    "before": "9f5e1f09d3a80fc576058d2c1cb1c851a0ba9c2b1f9ace1354da63f490105b7b",
+    "after": "9f5e1f09d3a80fc576058d2c1cb1c851a0ba9c2b1f9ace1354da63f490105b7b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopInteraction.cs",
+    "before": "6abfa02c29949fd6b90dcb1e6a23d7774629d3256f96898b155412124a7b5670",
+    "after": "6abfa02c29949fd6b90dcb1e6a23d7774629d3256f96898b155412124a7b5670",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopItemDefinition.cs",
+    "before": "7f955424d7782886907a47340c53198d3775113a48e86ee14ef7befda1bf976d",
+    "after": "7f955424d7782886907a47340c53198d3775113a48e86ee14ef7befda1bf976d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopLetteringLayout.cs",
+    "before": "17b3b2daf26b1047e2c85b9ddc1a319d7060be5caf07681488fd0bb838bf3acb",
+    "after": "17b3b2daf26b1047e2c85b9ddc1a319d7060be5caf07681488fd0bb838bf3acb",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopManager.cs",
+    "before": "83bd57f65328002496838b848b410ff2c5ab21288b74697e13f7c9e4842c468b",
+    "after": "83bd57f65328002496838b848b410ff2c5ab21288b74697e13f7c9e4842c468b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopNotifications.cs",
+    "before": "124eb8a3be629343eec056b0e475f1250734c6bafd428504de3680113c7617dd",
+    "after": "124eb8a3be629343eec056b0e475f1250734c6bafd428504de3680113c7617dd",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopProductView.cs",
+    "before": "76dcecabb0ac606d7f598b8dbddac1865e0abaa131209092da3c3bafd350f0b7",
+    "after": "eab6ccaabf3c9b4f308a698e69f31467d8123725a53755a4725318aac6c30bc9",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Shop/ShopUI.cs",
+    "before": "115d5a1678ed775ce3005b6039d7d9c218020e769320777306f95f6aea26b04c",
+    "after": "115d5a1678ed775ce3005b6039d7d9c218020e769320777306f95f6aea26b04c",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/TooltipPointerGraphic.cs",
+    "before": "8ddd64d84c84c70e19f262d6380379a706f136ab759f946f768afded52f7bcc2",
+    "after": "8ddd64d84c84c70e19f262d6380379a706f136ab759f946f768afded52f7bcc2",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Shop/UIButtonFeedback.cs",
+    "before": "d6464b49f94460964716bbe40a8d10aa5fee23cfe92a212252bfb281e6bf010f",
+    "after": "d6464b49f94460964716bbe40a8d10aa5fee23cfe92a212252bfb281e6bf010f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/ConceptHUD.cs",
+    "before": "eee45fcda4c368dff015ebb4a7eb7ac36137863de06208645b3423b589a89ed8",
+    "after": "a283ffdf8e7bb1c3e542d1329beb59fa1e8c56451e37bd1ae0a33d3e07d1a53c",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scripts/Stages/GamePages.cs",
+    "before": "af7bfd8abc37831a31748e48b84519678f1c01335e0b39926ee081399396e643",
+    "after": "af7bfd8abc37831a31748e48b84519678f1c01335e0b39926ee081399396e643",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/GameplayDecoration.cs",
+    "before": "6c60ee09adaaa516cb287dcee77b286127dc54a81e62ef8fc770fcc1b9a6f472",
+    "after": "6c60ee09adaaa516cb287dcee77b286127dc54a81e62ef8fc770fcc1b9a6f472",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/MenuOptionStyle.cs",
+    "before": "29a5ddf1ddd8a33082326464a4954a0c1664778792cc538dea0bb241338ac573",
+    "after": "29a5ddf1ddd8a33082326464a4954a0c1664778792cc538dea0bb241338ac573",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/ReportSymbol.cs",
+    "before": "2c92ec679d0c57d416c496fd00c4eea574ea8891387127a826e58acc908e376f",
+    "after": "2c92ec679d0c57d416c496fd00c4eea574ea8891387127a826e58acc908e376f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/ResultCards.cs",
+    "before": "6327f53ade2e163b99008132943cb618efcbcc4cb8b1846c0b62db6879102080",
+    "after": "6327f53ade2e163b99008132943cb618efcbcc4cb8b1846c0b62db6879102080",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/RoundedPanelGraphic.cs",
+    "before": "f0bdaa39bd2ff63047893ab433e8e6108eae80ac5803d3308d061994cab30098",
+    "after": "f0bdaa39bd2ff63047893ab433e8e6108eae80ac5803d3308d061994cab30098",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/StageConfig.cs",
+    "before": "5949da9cdeeadfdd864730db5dead6517110b5b03716796005566b7c85ffffac",
+    "after": "5949da9cdeeadfdd864730db5dead6517110b5b03716796005566b7c85ffffac",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/StageHUD.cs",
+    "before": "cb5ea42abd8141c4e0c35c01ae4bccecf43aa98f2f04a4255315926913817800",
+    "after": "cb5ea42abd8141c4e0c35c01ae4bccecf43aa98f2f04a4255315926913817800",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scripts/Stages/StageManager.cs",
+    "before": "70fdf5b3b8bf81fcba7ee1b5bf31b5466b6f8175f89743420a228321d1465ee1",
+    "after": "9ef91aa2b8f89b5a0cedc32a68db1a02fb9de2ccb136e29c43c57f01eb505038",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scenes/Materials.meta",
+    "before": "ebcee474f3b53b7c87c95fad56ac1c7e2fcfa09bbeefc0df0a6a8ee51709e2e8",
+    "after": "ebcee474f3b53b7c87c95fad56ac1c7e2fcfa09bbeefc0df0a6a8ee51709e2e8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity",
+    "before": "93895e5bcbbb4212293fee4e23a63852b398409978b212bba1de0cf291e23af4",
+    "after": "93895e5bcbbb4212293fee4e23a63852b398409978b212bba1de0cf291e23af4",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity.meta",
+    "before": "b5815a6b12afaf810577bc89041c4ce46516c7cd6609693f8db616f8e5584d80",
+    "after": "b5815a6b12afaf810577bc89041c4ce46516c7cd6609693f8db616f8e5584d80",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/SampleScene_Task001Snapshot.unity",
+    "before": "023937abf8ab56d7a05a20e98b9580edf55c47b284a6a3e47539d2a07e6b2f7a",
+    "after": "023937abf8ab56d7a05a20e98b9580edf55c47b284a6a3e47539d2a07e6b2f7a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/SampleScene_Task001Snapshot.unity.meta",
+    "before": "e4e6327b4df21d755b749bac6df1453d1325d316275654c498995d35d61bf86a",
+    "after": "e4e6327b4df21d755b749bac6df1453d1325d316275654c498995d35d61bf86a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_005.unity",
+    "before": "144d75e469b463231c9ba374c8d38c590d6f468ee1505e4331a412492bee01e4",
+    "after": "144d75e469b463231c9ba374c8d38c590d6f468ee1505e4331a412492bee01e4",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_005.unity.meta",
+    "before": "162b7c4cdf5b35c640ce35653687526d23bf091a38460bdecf6bdfeaa0202a47",
+    "after": "162b7c4cdf5b35c640ce35653687526d23bf091a38460bdecf6bdfeaa0202a47",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity",
+    "before": "71e774269bd3accee5562c91491ca63033ec644fea6cad1d6118f551acf08db8",
+    "after": "b42176425d986c60374b44085be3999bdcc95ea3c374606cbbbe7aace866d6f8",
+    "changed": true
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity.meta",
+    "before": "55ccfd78d1dcfa962451a350272873a9a63d35fbb811fcfd1be3086b634b658a",
+    "after": "55ccfd78d1dcfa962451a350272873a9a63d35fbb811fcfd1be3086b634b658a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/Materials/AI_Test_Cube_-3662_mat.mat",
+    "before": "b02207b43ae86cade3273dff2c41a3102efb5352024fa2bb8a1344b46c4f0cb8",
+    "after": "b02207b43ae86cade3273dff2c41a3102efb5352024fa2bb8a1344b46c4f0cb8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Scenes/Materials/AI_Test_Cube_-3662_mat.mat.meta",
+    "before": "867dd6bf1bb73ac509ecc232ad70b80eb6bd38f59f548e24b861ad435b802bd6",
+    "after": "867dd6bf1bb73ac509ecc232ad70b80eb6bd38f59f548e24b861ad435b802bd6",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat.meta",
+    "before": "9a16776039c8202eb220a7b5663c4dd137350b46aab810b26750f0cbec989dfe",
+    "after": "9a16776039c8202eb220a7b5663c4dd137350b46aab810b26750f0cbec989dfe",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Enemies.meta",
+    "before": "a0ed57419d342e6b7138c53ade70137e776bb68f29615bff619c142a5a68b10f",
+    "after": "a0ed57419d342e6b7138c53ade70137e776bb68f29615bff619c142a5a68b10f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Loot007.meta",
+    "before": "f93476a5994fadfd6cfe04b8237b30bae90c8d40255eaef4ffb246502a34536f",
+    "after": "f93476a5994fadfd6cfe04b8237b30bae90c8d40255eaef4ffb246502a34536f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression.meta",
+    "before": "701d6444ac87008ebdf364b8be0738958aabde5d4bae0b2273faef845f93b76f",
+    "after": "701d6444ac87008ebdf364b8be0738958aabde5d4bae0b2273faef845f93b76f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run005.meta",
+    "before": "dabcde1d7e452fca65b564450231f3d3fefbfc207ee2825c9ddd14b95396ad81",
+    "after": "dabcde1d7e452fca65b564450231f3d3fefbfc207ee2825c9ddd14b95396ad81",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006.meta",
+    "before": "3c326e28ecffbd91f7fe6ccb0a585f4c2cd755c9a3dd1f9c692d3f6ee7943580",
+    "after": "3c326e28ecffbd91f7fe6ccb0a585f4c2cd755c9a3dd1f9c692d3f6ee7943580",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/FastEnemyCombat.prefab",
+    "before": "97beecf66cd1e6a365d10bf4431938047decee27113304a8551fb742c984858b",
+    "after": "97beecf66cd1e6a365d10bf4431938047decee27113304a8551fb742c984858b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/FastEnemyCombat.prefab.meta",
+    "before": "653125608cd0bf742450aa1137429601cbed78c4d3af3785131bc822c2ee1a01",
+    "after": "653125608cd0bf742450aa1137429601cbed78c4d3af3785131bc822c2ee1a01",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/NormalEnemyCombat.prefab",
+    "before": "22f867883961205bf28dfd175407990f8b9edebcd5fbab32681aab25ae74780b",
+    "after": "22f867883961205bf28dfd175407990f8b9edebcd5fbab32681aab25ae74780b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/NormalEnemyCombat.prefab.meta",
+    "before": "d2eadc4e1da57ee8ec1ca847c6c26d95fa64be843bdbacf636584ff0aff9dc80",
+    "after": "d2eadc4e1da57ee8ec1ca847c6c26d95fa64be843bdbacf636584ff0aff9dc80",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/Projectile.prefab",
+    "before": "19b665954427acad13717324abef4f438e0881024efcdfd1e434836083942ee8",
+    "after": "19b665954427acad13717324abef4f438e0881024efcdfd1e434836083942ee8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Combat/Projectile.prefab.meta",
+    "before": "d41224f39ed46794a3f205122a08fa6f423390d5aa332d206867a40e1ee1e7a0",
+    "after": "d41224f39ed46794a3f205122a08fa6f423390d5aa332d206867a40e1ee1e7a0",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Enemies/FastEnemy.prefab",
+    "before": "52801a167f302ddc73a1f692b3601dfe22001ebe9f1b9888d9b388b6143f197c",
+    "after": "52801a167f302ddc73a1f692b3601dfe22001ebe9f1b9888d9b388b6143f197c",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Enemies/FastEnemy.prefab.meta",
+    "before": "19d3363c3beed7f2839ff953777cf389020ade860f3f6d059c29b4de1987c1b3",
+    "after": "19d3363c3beed7f2839ff953777cf389020ade860f3f6d059c29b4de1987c1b3",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Enemies/NormalEnemy.prefab",
+    "before": "f673be31c526175ca9f5c5912ce339b1fc9bc637faa04e73613e540680d8fe60",
+    "after": "f673be31c526175ca9f5c5912ce339b1fc9bc637faa04e73613e540680d8fe60",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Enemies/NormalEnemy.prefab.meta",
+    "before": "7b8b1bfb82f879293309b7985cf8f11daf17081431de89c7dd2fe2aa9e00dc4f",
+    "after": "7b8b1bfb82f879293309b7985cf8f11daf17081431de89c7dd2fe2aa9e00dc4f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Loot007/GoldPickup.prefab",
+    "before": "a8e3c9100c82fc957c33a4577872038c12994e009c7a98844f9dffc100322900",
+    "after": "a8e3c9100c82fc957c33a4577872038c12994e009c7a98844f9dffc100322900",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Loot007/GoldPickup.prefab.meta",
+    "before": "5a763cee10a5824aae5febcbb006c0f6ac496279067a4b59d11edab9abae7429",
+    "after": "5a763cee10a5824aae5febcbb006c0f6ac496279067a4b59d11edab9abae7429",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Loot007/HealthPickup.prefab",
+    "before": "5a2ea416aa2ac1293406a098d990c934d6621e65e9dd12d3e665ac44c0c57db6",
+    "after": "5a2ea416aa2ac1293406a098d990c934d6621e65e9dd12d3e665ac44c0c57db6",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Loot007/HealthPickup.prefab.meta",
+    "before": "3826eee740958d8d1745145986968720ace083bf0b9902d1cd754e3c2a43dde9",
+    "after": "3826eee740958d8d1745145986968720ace083bf0b9902d1cd754e3c2a43dde9",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/ExperiencePickup.prefab",
+    "before": "2050fe474210d4fd62ff8bf1f0c743b9179bfbe4151ea17e151fbb6b72cc0858",
+    "after": "2050fe474210d4fd62ff8bf1f0c743b9179bfbe4151ea17e151fbb6b72cc0858",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/ExperiencePickup.prefab.meta",
+    "before": "67d9f7c9d4605f2c5ef2e60919027b6d2a9d84d3883f4510abfb5f006d230cb2",
+    "after": "67d9f7c9d4605f2c5ef2e60919027b6d2a9d84d3883f4510abfb5f006d230cb2",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/FastEnemyProgression.prefab",
+    "before": "3c1110c4e935780afb29c6ec7117286928bc5c3d258d5073ac508d01047e4c13",
+    "after": "3c1110c4e935780afb29c6ec7117286928bc5c3d258d5073ac508d01047e4c13",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/FastEnemyProgression.prefab.meta",
+    "before": "a33a508cc8310f6508266c7a53d8ade578cec0219358b0b74a5bbc0e50f476a2",
+    "after": "a33a508cc8310f6508266c7a53d8ade578cec0219358b0b74a5bbc0e50f476a2",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/NormalEnemyProgression.prefab",
+    "before": "893ce8f41e1adebbf4fc0caebbbdeb5106b4d8609e23561c8257e62458ac1799",
+    "after": "893ce8f41e1adebbf4fc0caebbbdeb5106b4d8609e23561c8257e62458ac1799",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Progression/NormalEnemyProgression.prefab.meta",
+    "before": "fb2f27afebcc45079e44a3aad709d202b8069c68cce50fa34f63de4ee90636b8",
+    "after": "fb2f27afebcc45079e44a3aad709d202b8069c68cce50fa34f63de4ee90636b8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run005/FastEnemy005.prefab",
+    "before": "06570e05d2e645afa64148a2678120bb949100ee3065db86d942704260681122",
+    "after": "06570e05d2e645afa64148a2678120bb949100ee3065db86d942704260681122",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run005/FastEnemy005.prefab.meta",
+    "before": "67fb88c0b74de830d0de2fcc9ffb6775ecce20edcf1f2da8a40ca61dbb9d48ac",
+    "after": "67fb88c0b74de830d0de2fcc9ffb6775ecce20edcf1f2da8a40ca61dbb9d48ac",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run005/NormalEnemy005.prefab",
+    "before": "66473da2fb4905c9fc244b2f26c6b85b500fd5f7ac87c3aec1fac34edfefa3d8",
+    "after": "66473da2fb4905c9fc244b2f26c6b85b500fd5f7ac87c3aec1fac34edfefa3d8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run005/NormalEnemy005.prefab.meta",
+    "before": "5dd73655e4064284221d1fb677acfdc5a8d5a22b810929150fa346cf21662d8b",
+    "after": "5dd73655e4064284221d1fb677acfdc5a8d5a22b810929150fa346cf21662d8b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss05.prefab",
+    "before": "94c766dd54a8419daeeae2b5e2d0978b8856826a565827a16847d0e1fed399a5",
+    "after": "94c766dd54a8419daeeae2b5e2d0978b8856826a565827a16847d0e1fed399a5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss05.prefab.meta",
+    "before": "adb613623495635118fd5dc022d8621bf0024f6156ab86966b4100313778d406",
+    "after": "adb613623495635118fd5dc022d8621bf0024f6156ab86966b4100313778d406",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss10.prefab",
+    "before": "c934c18a0e8b507002f6312bb2f7c496ccbf680d486162b89d3bdd5e698382d7",
+    "after": "c934c18a0e8b507002f6312bb2f7c496ccbf680d486162b89d3bdd5e698382d7",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss10.prefab.meta",
+    "before": "da05897a9d6604b312914c705825e113aee12fb8ec5e5ebda6a868d5d0d9d1af",
+    "after": "da05897a9d6604b312914c705825e113aee12fb8ec5e5ebda6a868d5d0d9d1af",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss15.prefab",
+    "before": "36c8bbbda203ce636bb2e11342dcfed59a08ea8f969f6cc6fe09bad9897379c2",
+    "after": "36c8bbbda203ce636bb2e11342dcfed59a08ea8f969f6cc6fe09bad9897379c2",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Boss15.prefab.meta",
+    "before": "ee54d66118a8deeedcb79c46bdbbc8004e4d26f2980bfa218304b6447670db9e",
+    "after": "ee54d66118a8deeedcb79c46bdbbc8004e4d26f2980bfa218304b6447670db9e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Elite006.prefab",
+    "before": "978729b393f1b742009a8d7e3c29f20fb3fa810fceee2a94b72f1bcef0d8262a",
+    "after": "978729b393f1b742009a8d7e3c29f20fb3fa810fceee2a94b72f1bcef0d8262a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/Elite006.prefab.meta",
+    "before": "627702af8850287b9e60ef15608167553870acc14f22fbb6f5cb5ec42eb7bc04",
+    "after": "627702af8850287b9e60ef15608167553870acc14f22fbb6f5cb5ec42eb7bc04",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/EnemyBullet.prefab",
+    "before": "9fb9bfb5a6b89a1bbfa26a589fd963249beae8ef4a19409b2e4090f5bfed0e82",
+    "after": "9fb9bfb5a6b89a1bbfa26a589fd963249beae8ef4a19409b2e4090f5bfed0e82",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/EnemyBullet.prefab.meta",
+    "before": "8ad044f18908a5dc9b623d695b0c52470f9e0a9e24a7b1a69c757dd3a68d6af0",
+    "after": "8ad044f18908a5dc9b623d695b0c52470f9e0a9e24a7b1a69c757dd3a68d6af0",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/FastEnemy006.prefab",
+    "before": "8509b6d7c7dd8b8d97d3f5f20ec4e1ed54763a5377e320b56fb6c198f04c8fe1",
+    "after": "8509b6d7c7dd8b8d97d3f5f20ec4e1ed54763a5377e320b56fb6c198f04c8fe1",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/FastEnemy006.prefab.meta",
+    "before": "447b84d7de333ade45e56d90c5d9e68c4cb04df758f80e9bf07b446246423622",
+    "after": "447b84d7de333ade45e56d90c5d9e68c4cb04df758f80e9bf07b446246423622",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/NormalEnemy006.prefab",
+    "before": "4eb0bf48e7b418e5563fc905e2eb777a72d01aab67bd24e1ae776a9feccacc51",
+    "after": "4eb0bf48e7b418e5563fc905e2eb777a72d01aab67bd24e1ae776a9feccacc51",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/NormalEnemy006.prefab.meta",
+    "before": "2b3f7ce8851c436dab42bc18f1792e3a31dd7c05e15ddb862270f9d07b1ae864",
+    "after": "2b3f7ce8851c436dab42bc18f1792e3a31dd7c05e15ddb862270f9d07b1ae864",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/PlayerBullet.prefab",
+    "before": "51a416711c4fd21cb0a9fe42d73166e89bb3ad8b95cad4d9dbd2f3c50ae97c25",
+    "after": "51a416711c4fd21cb0a9fe42d73166e89bb3ad8b95cad4d9dbd2f3c50ae97c25",
+    "changed": false
+  },
+  {
+    "path": "Assets/Prefabs/Run006/PlayerBullet.prefab.meta",
+    "before": "adbd58a66dd41c8c4f90b57eb9de0ee734431389e15219a23a72d61ef2bc899b",
+    "after": "adbd58a66dd41c8c4f90b57eb9de0ee734431389e15219a23a72d61ef2bc899b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop.meta",
+    "before": "1bc60d193d5dd327c9298ad32785d5eb01b36ce408ba7d24e9c69e65d7daa9de",
+    "after": "1bc60d193d5dd327c9298ad32785d5eb01b36ce408ba7d24e9c69e65d7daa9de",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs.meta",
+    "before": "3256d13f870e27f75fdd87577ff9eb5901c42cde79c9a728baeda6f18ea49439",
+    "after": "3256d13f870e27f75fdd87577ff9eb5901c42cde79c9a728baeda6f18ea49439",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop.meta",
+    "before": "0c5e17a0f20462dc92fb4de7879b4b944047edde1b1e6d93c4f5467351b85b59",
+    "after": "0c5e17a0f20462dc92fb4de7879b4b944047edde1b1e6d93c4f5467351b85b59",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006.meta",
+    "before": "ca4ceb77e147886d353589b839995edb3abed525f7244cddb2a13e233b9f9a08",
+    "after": "ca4ceb77e147886d353589b839995edb3abed525f7244cddb2a13e233b9f9a08",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop.meta",
+    "before": "0d0fa1343efb1ad83de2432e98aa18422af7d048535d17b10597e210c763c0e7",
+    "after": "0d0fa1343efb1ad83de2432e98aa18422af7d048535d17b10597e210c763c0e7",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/critical-item.asset",
+    "before": "82583fb7b3f82d6aa27aa0e26ef16840c0b38766290999399e35e84a72804ea5",
+    "after": "82583fb7b3f82d6aa27aa0e26ef16840c0b38766290999399e35e84a72804ea5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/critical-item.asset.meta",
+    "before": "66e1d80e7f095d5b9c3e2ca24e9811f1ecde5913ec45a9ac6f3ac98a091d7c7e",
+    "after": "66e1d80e7f095d5b9c3e2ca24e9811f1ecde5913ec45a9ac6f3ac98a091d7c7e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/critical.asset",
+    "before": "0f56d8bbefbdbc21d22d0596577fb967fa83dde330cba81d9a89fd8b441bf1f6",
+    "after": "0f56d8bbefbdbc21d22d0596577fb967fa83dde330cba81d9a89fd8b441bf1f6",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/critical.asset.meta",
+    "before": "bc7d16896fc62b296cbbbc0d556ac5d8020deda46266857c431956daf00909f7",
+    "after": "bc7d16896fc62b296cbbbc0d556ac5d8020deda46266857c431956daf00909f7",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/lifesteal-item.asset",
+    "before": "f7f2d07074e636928aa8a9fb0798bd6425de4ad69d8ecd6944d82f35b4dcacf8",
+    "after": "f7f2d07074e636928aa8a9fb0798bd6425de4ad69d8ecd6944d82f35b4dcacf8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/lifesteal-item.asset.meta",
+    "before": "8d6731a69816864b2dd5e5b930cc9563cbb6ae318eca47fb942cbf147bfa1ae2",
+    "after": "8d6731a69816864b2dd5e5b930cc9563cbb6ae318eca47fb942cbf147bfa1ae2",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/lifesteal.asset",
+    "before": "838f05ca1df215f469732ebf48f107f0c8d11a3e6920e2bd468b73c48a8411bd",
+    "after": "838f05ca1df215f469732ebf48f107f0c8d11a3e6920e2bd468b73c48a8411bd",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/lifesteal.asset.meta",
+    "before": "e723697eed193965585ff33f1d1a393ec2baf8eef6766ef656dc5ba565cc7cf6",
+    "after": "e723697eed193965585ff33f1d1a393ec2baf8eef6766ef656dc5ba565cc7cf6",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/shield-item.asset",
+    "before": "120640344f87af6ec6185e1752031f386d6c0165cec89533c866764caec5f7a7",
+    "after": "120640344f87af6ec6185e1752031f386d6c0165cec89533c866764caec5f7a7",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/shield-item.asset.meta",
+    "before": "19b342a51d651faecb60a32fb386959607ec1ed63429d296423e65b9510984c9",
+    "after": "19b342a51d651faecb60a32fb386959607ec1ed63429d296423e65b9510984c9",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/shield.asset",
+    "before": "a820a2c190b61c95076654e513725581e95793b8279a6362ddccfbb6d25a8977",
+    "after": "a820a2c190b61c95076654e513725581e95793b8279a6362ddccfbb6d25a8977",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/BloodShop/shield.asset.meta",
+    "before": "997601d17377ce1d40665a65cb8bd7cebda5209ffae4c1697663217a3b30d886",
+    "after": "997601d17377ce1d40665a65cb8bd7cebda5209ffae4c1697663217a3b30d886",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/damage.asset",
+    "before": "55f4f04bc986b8d8cdb237f552a9073e28a60fc8acc1f2faad8e0ea7efbdc049",
+    "after": "55f4f04bc986b8d8cdb237f552a9073e28a60fc8acc1f2faad8e0ea7efbdc049",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/damage.asset.meta",
+    "before": "66d3f393d1f0640d233fb1cdcb9b49911d245292fc8f3bc28cdf91ee3db772e5",
+    "after": "66d3f393d1f0640d233fb1cdcb9b49911d245292fc8f3bc28cdf91ee3db772e5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/penetration.asset",
+    "before": "d51d71fe36d4c3c44f441bbb4b7be6dc6069765d9303130343ef7532d43a3f06",
+    "after": "d51d71fe36d4c3c44f441bbb4b7be6dc6069765d9303130343ef7532d43a3f06",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/penetration.asset.meta",
+    "before": "7b44eb08775745c5db157f479c39e04dd6f91b717aced0b517fb8ba357e74e7a",
+    "after": "7b44eb08775745c5db157f479c39e04dd6f91b717aced0b517fb8ba357e74e7a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/range.asset",
+    "before": "3188a667314413eefd46c6b524eb528ab5efadcc95e41814f37357a318c32ff4",
+    "after": "3188a667314413eefd46c6b524eb528ab5efadcc95e41814f37357a318c32ff4",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/range.asset.meta",
+    "before": "a90bdbe040d8ba6fa9602882cb78588c46250accd3d935a3fdc6fed5c9180464",
+    "after": "a90bdbe040d8ba6fa9602882cb78588c46250accd3d935a3fdc6fed5c9180464",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/rapid-fire.asset",
+    "before": "6ddb25c33a7d7dbad6bd112ba66d5dc73c2aed7cbeb957677814933e6834bb98",
+    "after": "6ddb25c33a7d7dbad6bd112ba66d5dc73c2aed7cbeb957677814933e6834bb98",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/rapid-fire.asset.meta",
+    "before": "79f7906307ee647385a9f3302e6d292af8635f758bcfbd5c0c280ce6a54648b9",
+    "after": "79f7906307ee647385a9f3302e6d292af8635f758bcfbd5c0c280ce6a54648b9",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/scatter.asset",
+    "before": "4cb3030d14fe285849dde92539f64cb24fc59c9a684627a55bd80aa17a483a39",
+    "after": "4cb3030d14fe285849dde92539f64cb24fc59c9a684627a55bd80aa17a483a39",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Buffs/scatter.asset.meta",
+    "before": "356114f9fdded81955c9bcd1458524f3dad4aba0bda4e0de2bd910b461bf226a",
+    "after": "356114f9fdded81955c9bcd1458524f3dad4aba0bda4e0de2bd910b461bf226a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/gold-max-health.asset",
+    "before": "1c3f9a912ff293201575ba1cf95faad4a21375221f477843f5e1b1a6052ee66f",
+    "after": "1c3f9a912ff293201575ba1cf95faad4a21375221f477843f5e1b1a6052ee66f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/gold-max-health.asset.meta",
+    "before": "f933ee46bb42922ab9e5f546aed386ebe3cd6fbcc0a33d2414fcbe9ebad52689",
+    "after": "f933ee46bb42922ab9e5f546aed386ebe3cd6fbcc0a33d2414fcbe9ebad52689",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/max-health.asset",
+    "before": "da9cb6e70ede22acafbdb6e61a4e548f9f406156e1843edd00153e2365afdbb5",
+    "after": "da9cb6e70ede22acafbdb6e61a4e548f9f406156e1843edd00153e2365afdbb5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/max-health.asset.meta",
+    "before": "c76ab3f3a7e17b81d76c66e9936a1ad16069f46d984437d1e3bb4628e0eb17f5",
+    "after": "c76ab3f3a7e17b81d76c66e9936a1ad16069f46d984437d1e3bb4628e0eb17f5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-damage.asset",
+    "before": "4b0b258da4446e6b02cb7e0726c64d4db763ecccc83ed4cb364b202092d1d6c0",
+    "after": "4b0b258da4446e6b02cb7e0726c64d4db763ecccc83ed4cb364b202092d1d6c0",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-damage.asset.meta",
+    "before": "37fee8287e45cf48f538c6ae6da767351dddc365af443079eb7c06a620d05489",
+    "after": "37fee8287e45cf48f538c6ae6da767351dddc365af443079eb7c06a620d05489",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-penetration.asset",
+    "before": "5277daa1e355e3d73ea8cebad546b487c781ab58f75dcc3a9e9076975fa96778",
+    "after": "5277daa1e355e3d73ea8cebad546b487c781ab58f75dcc3a9e9076975fa96778",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-penetration.asset.meta",
+    "before": "80218831b06d1e96c93fd4d3bac130635b8e5166f34bca4d93905645f3933948",
+    "after": "80218831b06d1e96c93fd4d3bac130635b8e5166f34bca4d93905645f3933948",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-range.asset",
+    "before": "36c2072e9fff1a4e22548105deb81c489c64148530d93d44108e3650c4bb44b9",
+    "after": "36c2072e9fff1a4e22548105deb81c489c64148530d93d44108e3650c4bb44b9",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-range.asset.meta",
+    "before": "a4e60ade18c66b1ee769ad8f92857fd7e17628f0208ad4c96ebbf3fda9c62199",
+    "after": "a4e60ade18c66b1ee769ad8f92857fd7e17628f0208ad4c96ebbf3fda9c62199",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-rapid-fire.asset",
+    "before": "65680d24d2699f2dc8886039768b630ae5fc4aeaf298abf42f5ec81e9dcd5c02",
+    "after": "65680d24d2699f2dc8886039768b630ae5fc4aeaf298abf42f5ec81e9dcd5c02",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-rapid-fire.asset.meta",
+    "before": "484a320f0895c013fac53099a4c32f26546a1067b0bea22f3491fa8848b5e2d5",
+    "after": "484a320f0895c013fac53099a4c32f26546a1067b0bea22f3491fa8848b5e2d5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-scatter.asset",
+    "before": "56dea5747f51439d662c921eb3cea42d82694db83887d74be3b97d30a88c1d78",
+    "after": "56dea5747f51439d662c921eb3cea42d82694db83887d74be3b97d30a88c1d78",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Run006Shop/test-gold-scatter.asset.meta",
+    "before": "ef6161c8ed6ba2ba006c64b3624fe1273957b4ce72fc8e5681ed03fcd5d87547",
+    "after": "ef6161c8ed6ba2ba006c64b3624fe1273957b4ce72fc8e5681ed03fcd5d87547",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage01.asset",
+    "before": "d44dd9367512550e63e44adac35bc0486f079b0a4635feb97f28819c69c27032",
+    "after": "d44dd9367512550e63e44adac35bc0486f079b0a4635feb97f28819c69c27032",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage01.asset.meta",
+    "before": "efc8c27847451f842f3af5694bbf90d6bc6604a16f1a2c408f6c9ffcc8d44c85",
+    "after": "efc8c27847451f842f3af5694bbf90d6bc6604a16f1a2c408f6c9ffcc8d44c85",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage02.asset",
+    "before": "a699a2569f6a7535ae28666ff6bbc4b43f283607d487044916a81c138e0f712f",
+    "after": "a699a2569f6a7535ae28666ff6bbc4b43f283607d487044916a81c138e0f712f",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage02.asset.meta",
+    "before": "5fbf049afbba11e6f76aca5a26d0375a29a75b18f02739080181b17d871a7621",
+    "after": "5fbf049afbba11e6f76aca5a26d0375a29a75b18f02739080181b17d871a7621",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage03.asset",
+    "before": "cdaaec3a2e6209a436a63341c1836c21ccf3db34d0aa9f2608ca0298c1117e19",
+    "after": "cdaaec3a2e6209a436a63341c1836c21ccf3db34d0aa9f2608ca0298c1117e19",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage03.asset.meta",
+    "before": "16fc142043951f857342d36e68035332a74104d0219ab62432a66c8398ffc879",
+    "after": "16fc142043951f857342d36e68035332a74104d0219ab62432a66c8398ffc879",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage04.asset",
+    "before": "a2b0da2ed14e0dec7dce652d6a4ba577ec753e7b7f833a71e96b9526425f14cf",
+    "after": "a2b0da2ed14e0dec7dce652d6a4ba577ec753e7b7f833a71e96b9526425f14cf",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage04.asset.meta",
+    "before": "8574d0b9cbc1cd15a3d92f681744357c179d76aff6683944d9b16bbc1161a46a",
+    "after": "8574d0b9cbc1cd15a3d92f681744357c179d76aff6683944d9b16bbc1161a46a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage05.asset",
+    "before": "22e014c2af325bae8da084d45711e416c0770ef04bbf69c149a1db7023f1db32",
+    "after": "22e014c2af325bae8da084d45711e416c0770ef04bbf69c149a1db7023f1db32",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage05.asset.meta",
+    "before": "d882c520b4dbf78649aa7e2bcb14bb640cadedda1fa161db9de85c3e90041e9e",
+    "after": "d882c520b4dbf78649aa7e2bcb14bb640cadedda1fa161db9de85c3e90041e9e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage06.asset",
+    "before": "458a4d0a72be6c2b9cbff400e3519f08190772c609c4934ffcdadbfc3564bb7e",
+    "after": "458a4d0a72be6c2b9cbff400e3519f08190772c609c4934ffcdadbfc3564bb7e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage06.asset.meta",
+    "before": "c82a0d320ab5b32d0aef69e8555eb6b01188f1598e98c681d7ac1739dedb38d4",
+    "after": "c82a0d320ab5b32d0aef69e8555eb6b01188f1598e98c681d7ac1739dedb38d4",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage07.asset",
+    "before": "5b5f404cde669c3132ab323f8a796792f9c1b1cbb2fcb561c3632fe98068d7d8",
+    "after": "5b5f404cde669c3132ab323f8a796792f9c1b1cbb2fcb561c3632fe98068d7d8",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage07.asset.meta",
+    "before": "4b1e011d3cbebc1d6a559fc84d0c2e2332aecf5010cf3c1c4534fb74d64fb64d",
+    "after": "4b1e011d3cbebc1d6a559fc84d0c2e2332aecf5010cf3c1c4534fb74d64fb64d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage08.asset",
+    "before": "8b28c7288e9206570294c028bcb27702c05620687623980a16c51fa72cb95592",
+    "after": "8b28c7288e9206570294c028bcb27702c05620687623980a16c51fa72cb95592",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage08.asset.meta",
+    "before": "fe66d17946a535348ccc89f6e0a5a4372ee72ec92e7f85a12709933d27bfd1f1",
+    "after": "fe66d17946a535348ccc89f6e0a5a4372ee72ec92e7f85a12709933d27bfd1f1",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage09.asset",
+    "before": "d0ab7878622519c24e23df47c0752d80abbeb9879048e6ec3b8d2b782d3c2042",
+    "after": "d0ab7878622519c24e23df47c0752d80abbeb9879048e6ec3b8d2b782d3c2042",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage09.asset.meta",
+    "before": "668ea3465e948074009727a869b4aa79895f13ab2a6d8a20bf52ad26c5b60d3a",
+    "after": "668ea3465e948074009727a869b4aa79895f13ab2a6d8a20bf52ad26c5b60d3a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage10.asset",
+    "before": "580cb4f33e9e47f04147e0f512fefbd0b8fdd0d87dbe9be8d664dfedaaee92e6",
+    "after": "580cb4f33e9e47f04147e0f512fefbd0b8fdd0d87dbe9be8d664dfedaaee92e6",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage10.asset.meta",
+    "before": "2f7c638df3b47c7cfb8ff715c9a683ac5c8d6f1db25e0a68b670b61845a70f15",
+    "after": "2f7c638df3b47c7cfb8ff715c9a683ac5c8d6f1db25e0a68b670b61845a70f15",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage11.asset",
+    "before": "37f343a22874e5947602c70b266d0139a27efd5acbbd938e986bc4246b8507be",
+    "after": "37f343a22874e5947602c70b266d0139a27efd5acbbd938e986bc4246b8507be",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage11.asset.meta",
+    "before": "513ab66cfe0a1e5d16b4d01e6c188607c837468d7b9e6329d844b1b0b7422274",
+    "after": "513ab66cfe0a1e5d16b4d01e6c188607c837468d7b9e6329d844b1b0b7422274",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage12.asset",
+    "before": "22f00efe18d6e9c3387bf90921a2692a693e5c010b755ed91272f6be7620aaa4",
+    "after": "22f00efe18d6e9c3387bf90921a2692a693e5c010b755ed91272f6be7620aaa4",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage12.asset.meta",
+    "before": "8f4d9e3cc086c51a6ad6575b5d5d1890ceb514be36aef9675a65f89217ce69fd",
+    "after": "8f4d9e3cc086c51a6ad6575b5d5d1890ceb514be36aef9675a65f89217ce69fd",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage13.asset",
+    "before": "a3a7ee589c366260162b07f25c490aa9146ebd7421fafa72ad792a3e810c368e",
+    "after": "a3a7ee589c366260162b07f25c490aa9146ebd7421fafa72ad792a3e810c368e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage13.asset.meta",
+    "before": "5294889000a9c3ba212d68b0ad136134cf6d01656b5427eee1c5793b958fe669",
+    "after": "5294889000a9c3ba212d68b0ad136134cf6d01656b5427eee1c5793b958fe669",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage14.asset",
+    "before": "3e2bd8e0fbeabd767ae47c55cbda15e724b428245fbcf832b991c781f245159a",
+    "after": "3e2bd8e0fbeabd767ae47c55cbda15e724b428245fbcf832b991c781f245159a",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage14.asset.meta",
+    "before": "edd04081083e60208b1e9fa5002b6f47318384cbf9cea4fe839c5cdb3d09cfdd",
+    "after": "edd04081083e60208b1e9fa5002b6f47318384cbf9cea4fe839c5cdb3d09cfdd",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage15.asset",
+    "before": "54cb03dd22a62e361bc88808c1bf77350e356b17d03573607262c795237bdfde",
+    "after": "54cb03dd22a62e361bc88808c1bf77350e356b17d03573607262c795237bdfde",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/Stages006/Stage15.asset.meta",
+    "before": "7826b250dffc6f5173b3ab3abe79fa32545c76e234236e74b55056b6f1c19f40",
+    "after": "7826b250dffc6f5173b3ab3abe79fa32545c76e234236e74b55056b6f1c19f40",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-damage.asset",
+    "before": "8c8390e302a169bbb94ee0e70553bb7dc72adb34dfdf4a36b00edeaedf734750",
+    "after": "8c8390e302a169bbb94ee0e70553bb7dc72adb34dfdf4a36b00edeaedf734750",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-damage.asset.meta",
+    "before": "64efcb54d4b9db7ae37ec9721c8771ce7ffcba2db30f5e42db08348cb3a49987",
+    "after": "64efcb54d4b9db7ae37ec9721c8771ce7ffcba2db30f5e42db08348cb3a49987",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-penetration.asset",
+    "before": "b11507755fbf14821bb1f4022a04d174876857cef4cdecc74c238836d997ff2d",
+    "after": "b11507755fbf14821bb1f4022a04d174876857cef4cdecc74c238836d997ff2d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-penetration.asset.meta",
+    "before": "f1d7ab1916b6907b4d9da36933b93e0e3c451091c5a8da4b47705cd190f34d4b",
+    "after": "f1d7ab1916b6907b4d9da36933b93e0e3c451091c5a8da4b47705cd190f34d4b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-range.asset",
+    "before": "0628d80cf843217e88d700962b2aa506a9751144ffde77d583db25e56373365d",
+    "after": "0628d80cf843217e88d700962b2aa506a9751144ffde77d583db25e56373365d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-range.asset.meta",
+    "before": "cb215c41c00103a886bd5a6b97d9b8bc73f222d0fbb26259b83765a3972adbf0",
+    "after": "cb215c41c00103a886bd5a6b97d9b8bc73f222d0fbb26259b83765a3972adbf0",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-rapid-fire.asset",
+    "before": "2580cea139e0fe179932fd04452dfc2ee028e32816d5af90127f090865d7a64c",
+    "after": "2580cea139e0fe179932fd04452dfc2ee028e32816d5af90127f090865d7a64c",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-rapid-fire.asset.meta",
+    "before": "ac8cb973f896b102dc0e06e9c58cfed657d7258962683d5108c3802fd93b8f2e",
+    "after": "ac8cb973f896b102dc0e06e9c58cfed657d7258962683d5108c3802fd93b8f2e",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-scatter.asset",
+    "before": "67055c52600d93338480f99c0fada1e7e6d04ef10be76650b189f50f1725debb",
+    "after": "67055c52600d93338480f99c0fada1e7e6d04ef10be76650b189f50f1725debb",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-blood-scatter.asset.meta",
+    "before": "32ca7f9bb4f8d68d6ad720283609f5f59210b3c403ccdfc69ffb08bea84bdb45",
+    "after": "32ca7f9bb4f8d68d6ad720283609f5f59210b3c403ccdfc69ffb08bea84bdb45",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-damage.asset",
+    "before": "f3e1937db3ef955c66c31f14f8df5b7202baa29b0bcb21459368591ded2c8f52",
+    "after": "f3e1937db3ef955c66c31f14f8df5b7202baa29b0bcb21459368591ded2c8f52",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-damage.asset.meta",
+    "before": "3898679eb214a0aeba86a6c251301c6ece9cf27b0c6ce1ab4f80322bfc9bba12",
+    "after": "3898679eb214a0aeba86a6c251301c6ece9cf27b0c6ce1ab4f80322bfc9bba12",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-penetration.asset",
+    "before": "cc9cb75b97fa1afa4c3547b7eca268d132b195f25b20313bc2072263c9e76f58",
+    "after": "cc9cb75b97fa1afa4c3547b7eca268d132b195f25b20313bc2072263c9e76f58",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-penetration.asset.meta",
+    "before": "bc3223d2dbe328a89835ac8f253e28da86a5446d11737e36577211f3e535c90d",
+    "after": "bc3223d2dbe328a89835ac8f253e28da86a5446d11737e36577211f3e535c90d",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-range.asset",
+    "before": "5f470aeeced0604920c73a2083391c10671228a34f64b8c781a8749d2e371f8b",
+    "after": "5f470aeeced0604920c73a2083391c10671228a34f64b8c781a8749d2e371f8b",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-range.asset.meta",
+    "before": "98b8c93b4ca95d48c762fc5d36a75093327db6d96d4c0c55dacbb58b19b608bf",
+    "after": "98b8c93b4ca95d48c762fc5d36a75093327db6d96d4c0c55dacbb58b19b608bf",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-rapid-fire.asset",
+    "before": "e1359cbc7a4c9912f26174ea617b8ccbe8f838f0e2fd0944ed88718fd9a9eff5",
+    "after": "e1359cbc7a4c9912f26174ea617b8ccbe8f838f0e2fd0944ed88718fd9a9eff5",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-rapid-fire.asset.meta",
+    "before": "b4f308f72542d006e002904f4f9e66383267ad57a77f72030e9700ba85821cc7",
+    "after": "b4f308f72542d006e002904f4f9e66383267ad57a77f72030e9700ba85821cc7",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-scatter.asset",
+    "before": "cf84755edde33fa80b36bff008a3c099f904a2bbac27d38fd96a519c080758ff",
+    "after": "cf84755edde33fa80b36bff008a3c099f904a2bbac27d38fd96a519c080758ff",
+    "changed": false
+  },
+  {
+    "path": "Assets/Data/TestShop/test-gold-scatter.asset.meta",
+    "before": "a1a984669e743f82d1c694d6925a3cb526812ad6c0e899ad96e4e7d3632747d1",
+    "after": "a1a984669e743f82d1c694d6925a3cb526812ad6c0e899ad96e4e7d3632747d1",
+    "changed": false
+  }
+]

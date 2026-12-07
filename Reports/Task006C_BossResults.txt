@@ -1,0 +1,14 @@
+PASS stage four shop enters one-Boss sixty-second stage without normal spawning
+PASS PHYSICS automatic weapon targets and damages real Boss through sensor
+PASS PHYSICS Boss kill -> deferred thirty Gold -> fifth-stage shop
+PASS Boss credit updates HUD
+PASS sixth stage preserves Buff and Gold
+PASS old Boss shop continue identity rejected
+FIXTURE timeout isolates player contact and shooting while actual sixty-second timer and living Boss remain active.
+MEASUREMENT actual timeout wall seconds=60.020
+PASS REAL TIME sixty-second live Boss timeout fails without credit
+PASS zero-time kill rejected and unrewarded
+PASS same-frame player death wins over Boss death without credit
+PASS restart retires Boss and invalidates old damage/reward
+PASS external Boss destruction fails safely
+PASS unconfigured tenth and fifteenth Boss stages stay blocked

@@ -1,0 +1,49 @@
+var flags=System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.NonPublic;
+var instance=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic;
+var stage=UnityEngine.Object.FindFirstObjectByType<WeaponLab.StageManager>();
+var shop=UnityEngine.Object.FindFirstObjectByType<WeaponLab.ShopManager>();
+var spawner=UnityEngine.Object.FindFirstObjectByType<WeaponLab.EnemySpawner>();
+var player=shop.Health;var weapon=player.GetComponent<WeaponLab.PlayerAutoWeapon>();var runtime=player.GetComponent<WeaponLab.BuffRuntime>();
+var loot=UnityEngine.Object.FindFirstObjectByType<WeaponLab.RunLoot>();
+var log=new System.Collections.Generic.List<string>();
+System.Action<bool,string> check=(ok,message)=>log.Add((ok?"PASS ":"FAIL ")+message+" frame="+UnityEngine.Time.frameCount+" t="+UnityEngine.Time.timeAsDouble.ToString("F3"));
+System.Action<int> enter=n=>typeof(Task007JVerification).GetMethod("Enter",flags).Invoke(null,new object[]{n});
+System.Func<string,UnityEngine.Vector2,WeaponLab.EnemyHealth> spawn=(id,p)=>(WeaponLab.EnemyHealth)typeof(Task007JVerification).GetMethod("Spawn",flags).Invoke(null,new object[]{id,p});
+System.Action<string,float> zero=(n,v)=>typeof(WeaponLab.StageManager).GetProperty(n).GetSetMethod(true).Invoke(stage,new object[]{v});
+System.Action<string> call=n=>typeof(WeaponLab.StageManager).GetMethod(n,instance).Invoke(stage,null);
+var items=(WeaponLab.ShopItemDefinition[])typeof(WeaponLab.ShopManager).GetField("items",instance).GetValue(shop);
+var keyboard=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Keyboard>();keyboard.MakeCurrent();
+var rec=new UnityEngine.GameObject("Task007J targeted followup").AddComponent<Task007JRecorder>();rec.Segment="Targeted";
+System.Func<System.Threading.Tasks.Task> work=async()=>{
+ try{
+ typeof(WeaponLab.ShopManager).GetField("items",instance).SetValue(shop,items.Where(i=>i.Buff.Id=="field-maintenance"||i.Buff.Id=="bounty-subsidy"||i.Buff.Id=="combat-recycler").ToArray());
+ string reason;stage.TryStartNewRun(stage.RunId,out reason);weapon.enabled=false;spawner.enabled=false;shop.Wallet.Add(150);
+ zero("RemainingSeconds",0);call("Update");call("LateUpdate");zero("LootRemainingSeconds",0);call("LateUpdate");
+ foreach(var kind in new[]{WeaponLab.ShopKind.Gold,WeaponLab.ShopKind.Blood})foreach(var offer in shop.GetOffers(kind).ToArray())check(shop.TryPurchase(shop.SessionId,offer.Id,out reason),"official purchase "+offer.BuffId);
+ var world=UnityEngine.Object.FindFirstObjectByType<WeaponLab.SceneShop>();var body=player.GetComponent<UnityEngine.Rigidbody2D>();var target=(UnityEngine.Vector2)world.targets[8].position+UnityEngine.Vector2.left*1.1f;
+ int hp=player.CurrentHealth;rec.Segment="MaintenanceFormalF";
+ var walk=typeof(Task007JVerification).GetMethod("Walk",flags);
+ await (System.Threading.Tasks.Task)walk.Invoke(null,new object[]{keyboard,new UnityEngine.Vector2(body.position.x,-2.7f)});
+ await (System.Threading.Tasks.Task)walk.Invoke(null,new object[]{keyboard,new UnityEngine.Vector2(target.x,-2.7f)});
+ await (System.Threading.Tasks.Task)walk.Invoke(null,new object[]{keyboard,target});
+ UnityEngine.InputSystem.InputSystem.QueueStateEvent(keyboard,new UnityEngine.InputSystem.LowLevel.KeyboardState(UnityEngine.InputSystem.Key.F));await System.Threading.Tasks.Task.Delay(70);UnityEngine.InputSystem.InputSystem.QueueStateEvent(keyboard,new UnityEngine.InputSystem.LowLevel.KeyboardState());await System.Threading.Tasks.Task.Delay(100);weapon.enabled=false;spawner.enabled=false;
+ check(stage.StageNumber==2&&player.CurrentHealth==System.Math.Min(player.MaxHealth,hp+1),"formal F next-stage maintenance once");runtime.BeginCombat(stage.RunId,stage.PhaseId);check(player.CurrentHealth==System.Math.Min(player.MaxHealth,hp+1),"repeated maintenance initialization rejected");
+ zero("RemainingSeconds",0);call("Update");call("LateUpdate");check(loot.GoldDropped==3,"one completion ground subsidy3");long gold=shop.Wallet.Balance;
+ await (System.Threading.Tasks.Task)walk.Invoke(null,new object[]{keyboard,body.position+UnityEngine.Vector2.right*.9f});check(shop.Wallet.Balance==gold+3&&loot.GoldCollected==3,"real Trigger collects subsidy3");
+ enter(14);rec.Segment="ArmorControl";var bastion=spawn("prism-bastion",new UnityEngine.Vector2(3,0));var skill=bastion.GetComponent<WeaponLab.EnemySkill>();skill.cooldown=1;
+ await System.Threading.Tasks.Task.Delay(650);int a=bastion.ApplyDamage(1),b=bastion.ApplyDamage(1);check(a==0&&b==1,"closed armor two unit hits accumulate to one actual HP");
+ var status=bastion.gameObject.AddComponent<WeaponLab.EnemyBuffStatus>();status.Bind(runtime,stage.RunId,stage.PhaseId);status.Chill(WeaponLab.BuffCombatTuning.Default);status.Push(UnityEngine.Vector2.right,.3f,WeaponLab.BuffCombatTuning.Default);status.Corrode(1,2);
+ int before=bastion.CurrentHealth;int auxiliary=runtime.DealFractional(bastion,1,stage.RunId,stage.PhaseId);await System.Threading.Tasks.Task.Delay(1200);check(status.SlowFraction>=0&&bastion.CurrentHealth<before,"slow/push/corrosion plus auxiliary actual HP path");check(skill.DamageMultiplier==1,"unfolded armor receives full damage");
+ enter(10);rec.Segment="Boss10Targeted";var boss=stage.CurrentBoss;skill=boss.GetComponent<WeaponLab.EnemySkill>();skill.cooldown=.1f;var bossBody=boss.GetComponent<UnityEngine.Rigidbody2D>();bossBody.position=new UnityEngine.Vector2(3,0);bossBody.transform.position=bossBody.position;UnityEngine.Physics2D.SyncTransforms();
+ typeof(WeaponLab.PlayerHealth).GetField("invulnerableUntil",instance).SetValue(player,UnityEngine.Time.time+100);
+ await System.Threading.Tasks.Task.Delay(800);
+ foreach(var other in spawner.GetComponentsInChildren<WeaponLab.EnemyHealth>())if(other!=boss)other.RetireWithoutRewards();
+ if(shop.Buffs.Level("combat-recycler")==0)shop.Buffs.TryAddBuff("combat-recycler",out reason);
+ int threshold=(int)shop.Buffs.EffectiveStats.expansion.recyclerThreshold;typeof(WeaponLab.BuffRuntime).GetField("killProgress",instance).SetValue(runtime,threshold-1);player.TrySpendCurrentHealth(2);int oldHp=player.CurrentHealth;int kills=loot.Kills;
+ var healCount=0;System.Action onHealth=()=>{if(player.CurrentHealth==oldHp+1)healCount++;};player.Changed+=onHealth;
+ boss.TakeDamage(boss.CurrentHealth-1);weapon.enabled=true;await System.Threading.Tasks.Task.Delay(1500);weapon.enabled=false;weapon.ClearProjectiles();player.Changed-=onHealth;
+ check(stage.State==WeaponLab.RunStageState.Loot&&stage.CurrentBoss==null,"isolated actual Boss10 projectile final kill enters Loot");check(loot.Kills==kills+1&&loot.GoldDropped==60&&runtime.KillProgress==0&&player.CurrentHealth==oldHp+1&&healCount==1,"verified Boss10 death credit counts/heals once and drops60");
+ stage.TryStartNewRun(stage.RunId,out reason);weapon.enabled=false;spawner.enabled=false;check(runtime.KillProgress==0&&player.CurrentHealth==10&&shop.Wallet.Balance==0,"new run resets targeted progress");
+ }catch(System.Exception e){log.Add("FAIL "+e);}
+ finally{typeof(WeaponLab.ShopManager).GetField("items",instance).SetValue(shop,items);string why;stage.ReturnToMenu(stage.RunId,out why);rec.Recording=false;System.IO.File.WriteAllLines("Reports/Task007J/TargetedFrameTimes.csv",rec.Rows);UnityEngine.Object.Destroy(rec.gameObject);UnityEngine.InputSystem.InputSystem.RemoveDevice(keyboard);System.IO.File.WriteAllLines("Reports/Task007J/TargetedChecks.txt",log);}
+};var pending=work();return "Started affected-path supplemental checks in same Play session";

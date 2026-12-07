@@ -1,0 +1,4 @@
+Close EventSystem=True
+Menu EventSystem=True
+Live frames=303
+Only typography and containment checked. No combat regression rerun.

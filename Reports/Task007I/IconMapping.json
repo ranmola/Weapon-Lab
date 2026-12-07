@@ -1,0 +1,142 @@
+[
+  {
+    "id": "servo-boost",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/01-servo-boost.png",
+    "target": "Assets/Art/Task007I/BuffIcons/01-servo-boost.png",
+    "sha256": "fbc33f4b71233005dead3e573ca79dcccf745bf8ec19567e9377787b9805dcfa",
+    "identical": true
+  },
+  {
+    "id": "magnetic-pickup",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/02-magnetic-pickup.png",
+    "target": "Assets/Art/Task007I/BuffIcons/02-magnetic-pickup.png",
+    "sha256": "36f197c78ad09e977e6fc7dd232794ff8d422e0853e8feac0bf120b32a5eabf3",
+    "identical": true
+  },
+  {
+    "id": "lucky-chip",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/03-lucky-chip.png",
+    "target": "Assets/Art/Task007I/BuffIcons/03-lucky-chip.png",
+    "sha256": "f31e51e5e63f440d000dfb87efd0e8f257f16506da92bccf7ef862239ecefeab",
+    "identical": true
+  },
+  {
+    "id": "impact-rounds",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/04-impact-rounds.png",
+    "target": "Assets/Art/Task007I/BuffIcons/04-impact-rounds.png",
+    "sha256": "f1c7a6809efad9dead797f448bb55aac10893526dac69b4da0ca49625c351163",
+    "identical": true
+  },
+  {
+    "id": "cryo-rounds",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/05-cryo-rounds.png",
+    "target": "Assets/Art/Task007I/BuffIcons/05-cryo-rounds.png",
+    "sha256": "43c994004993508a6c67408ddac7ab34620c0e307773e072a04caee336cd82b2",
+    "identical": true
+  },
+  {
+    "id": "corrosive-rounds",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/06-corrosive-rounds.png",
+    "target": "Assets/Art/Task007I/BuffIcons/06-corrosive-rounds.png",
+    "sha256": "5452615d14371c75d26bd53b774f51296f9b6dd8908e7edde773440184df7f99",
+    "identical": true
+  },
+  {
+    "id": "homing-module",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/07-homing-module.png",
+    "target": "Assets/Art/Task007I/BuffIcons/07-homing-module.png",
+    "sha256": "f73c6603f612b697101da0a82b1996dec7588932f0bf4217abb068265d49ef6b",
+    "identical": true
+  },
+  {
+    "id": "weakpoint-amplifier",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/08-weakpoint-amplifier.png",
+    "target": "Assets/Art/Task007I/BuffIcons/08-weakpoint-amplifier.png",
+    "sha256": "5c6c1ec88ca01b3bf3ef49096f98cf4476ce751248ff1a8820cac01345f8f6e0",
+    "identical": true
+  },
+  {
+    "id": "field-maintenance",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/09-field-maintenance.png",
+    "target": "Assets/Art/Task007I/BuffIcons/09-field-maintenance.png",
+    "sha256": "92f99d7b8f4bcaefb708eaeb0ceed7bbeb00452631b3f597203bbe447e77948f",
+    "identical": true
+  },
+  {
+    "id": "bounty-subsidy",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/10-bounty-subsidy.png",
+    "target": "Assets/Art/Task007I/BuffIcons/10-bounty-subsidy.png",
+    "sha256": "28ef9c7d20007b24c32c972b406853b79c5e27f25196c95141d2bcba45cfe61d",
+    "identical": true
+  },
+  {
+    "id": "heavy-core",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/11-heavy-core.png",
+    "target": "Assets/Art/Task007I/BuffIcons/11-heavy-core.png",
+    "sha256": "2f390fdd9cef7760abd471aa836761d3bc8ad14c0848e912d961019a7213000c",
+    "identical": true
+  },
+  {
+    "id": "fragmentation-magazine",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/12-fragmentation-magazine.png",
+    "target": "Assets/Art/Task007I/BuffIcons/12-fragmentation-magazine.png",
+    "sha256": "942d2723d91801ddae57dce24b165aafd1742f1949f61487fe26129de49e7757",
+    "identical": true
+  },
+  {
+    "id": "ricochet-matrix",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/13-ricochet-matrix.png",
+    "target": "Assets/Art/Task007I/BuffIcons/13-ricochet-matrix.png",
+    "sha256": "133f14d8e1ecdd6a47fbfea79720f189b0388608859cf7d35578a958463269bb",
+    "identical": true
+  },
+  {
+    "id": "explosive-rounds",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/14-explosive-rounds.png",
+    "target": "Assets/Art/Task007I/BuffIcons/14-explosive-rounds.png",
+    "sha256": "a05432083be9492b9195542f2894028d9a9060c53763b8e891d8ade2a6d39e5a",
+    "identical": true
+  },
+  {
+    "id": "last-stand-overclock",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/15-last-stand-overclock.png",
+    "target": "Assets/Art/Task007I/BuffIcons/15-last-stand-overclock.png",
+    "sha256": "e7c16e1c9095706bfbdfe590d751bf635d37c432de2f7740ee30954247b316db",
+    "identical": true
+  },
+  {
+    "id": "combat-recycler",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/16-combat-recycler.png",
+    "target": "Assets/Art/Task007I/BuffIcons/16-combat-recycler.png",
+    "sha256": "59c4b76aad2368db09dcd4f15c9949a315b3bf956c7676cb12a78bacf8f7bb3f",
+    "identical": true
+  },
+  {
+    "id": "retaliation-capacitor",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/17-retaliation-capacitor.png",
+    "target": "Assets/Art/Task007I/BuffIcons/17-retaliation-capacitor.png",
+    "sha256": "46a81fcdb925c3360f15196517259ebfda4558b4df6773394e235e3e98dbd04d",
+    "identical": true
+  },
+  {
+    "id": "orbital-blade",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/18-orbital-blade.png",
+    "target": "Assets/Art/Task007I/BuffIcons/18-orbital-blade.png",
+    "sha256": "3dd420d97c9c7057ed9011ca4e172298ff023bf61a019a1823a9a6004f752609",
+    "identical": true
+  },
+  {
+    "id": "support-drone",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/19-support-drone.png",
+    "target": "Assets/Art/Task007I/BuffIcons/19-support-drone.png",
+    "sha256": "d0a26c4d181ed998bd43d2ee9251a5ba712e8ae0acd3258f0a53d2a11d9dcd78",
+    "identical": true
+  },
+  {
+    "id": "backup-battery",
+    "source": "C:/Users/ranmola/Documents/Codex/2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/Task007I_BuffExpansion/icons/20-backup-battery.png",
+    "target": "Assets/Art/Task007I/BuffIcons/20-backup-battery.png",
+    "sha256": "2eb924f4860c0ad387ff144e37f9c0b6409b3c245ee5db1d4893ab62b943d76c",
+    "identical": true
+  }
+]

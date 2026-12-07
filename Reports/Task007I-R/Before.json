@@ -1,0 +1,22 @@
+[
+  {
+    "path": "Assets/Scripts/Stages/StageManager.cs",
+    "sha256": "9ef91aa2b8f89b5a0cedc32a68db1a02fb9de2ccb136e29c43c57f01eb505038"
+  },
+  {
+    "path": "Assets/Scripts/Buffs/BuffManager.cs",
+    "sha256": "058ea2cbff256225f26c5b3e8ed879bfc38f22ef1ab13327d2727e52f7eda4d3"
+  },
+  {
+    "path": "Assets/Scripts/Buffs/BuffRuntime.cs",
+    "sha256": "c4fa079ce6e29ed5048e26a756d16af077590afff62bad4054a1b67123cfa7d4"
+  },
+  {
+    "path": "Assets/Scripts/Economy/RunLoot.cs",
+    "sha256": "48c7708b2f7fc4e2b76fdf73e201edb9e80a2a3c94072581a60abdad071b67c1"
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity",
+    "sha256": "b42176425d986c60374b44085be3999bdcc95ea3c374606cbbbe7aace866d6f8"
+  }
+]

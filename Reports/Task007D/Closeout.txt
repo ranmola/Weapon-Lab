@@ -1,0 +1,31 @@
+007-D-R 收尾核对（2026-11-08）
+
+预算修正
+伤害5级110 + 攻速5级80 + 散射1级30 + 穿透3级60 + 扩容3级54 + 金币射程1级10 = 344金币。
+金币射程test-gold-range价格10、OncePerRun=true，血量射程test-blood-range价格1当前HP、OncePerRun=true。二者共享range等级，当前池每局共能购买2级，Buff数据上限为5。第二级射程另付1当前HP。
+blood-critical价格2当前HP、OncePerRun=false、等级上限3，累计6当前HP。因此成长样本为344金币另加7当前HP。无生存损耗时10当前HP可支付后保留3，扩容不会治疗当前HP；战斗损耗、生命不足与治疗时机仍影响实际可行性。
+刷新费单列，未包含于344。该样本没有计入吸血/护盾的额外最大HP支付。自然收入、命中率、火力分散和Boss33.6秒均属理论外推，未完成实战平衡验收。
+
+场景保护
+清单129项，原After保持原007-D交付值，新增Current与CurrentDiffersFromAfter供本次核对。128项Current等于原After，唯一差异为006。
+原After C2D17C3ABA842E16B97387859FE985332FF88F3913AED1540D8BB9FCC020AB26
+当前值 50610B353A15955EB3272A7CE0AC8B7D7F06119A0D2275E1CAE29F546B1E3785
+原清单写入2026-11-08T08:37:33Z，场景最后写入08:43:24Z（北京时间16:43:24）。已确认随后用户要求删除操作说明，MCP以Undo.DestroyObjectImmediate移除MainMenu/Help，再用EditorSceneManager.SaveScene保存，并移除Setup中的说明创建代码。
+当前API核对音量默认1、全屏默认true、页面引用完整、14件商品目录合法、15个关卡按1至15引用、主菜单默认可见、Help不存在。SceneAudit007DR.json中3个空值为Unity固有Prefab元数据，业务页面引用无缺项。
+没有Git，也没有与原After完全相同的保留场景副本，无法完整重建序列化字节差异，不能证明所有字节差异都来自Help删除。
+首次找到Temp/__Backupscenes/0.backup，时间08:33:30Z，SHA256为1F4033D899262BF7AB496E8D2E6E075C9FA5129A195B87E4E429A987563537DF，早于原清单。Unity在本次Play时自动更新备份，当前为8E5AEE04A7BB4F27AC41D8BAE5856C63D2F82C5AF0B8D23F25062D2D104C5E30。该备份经Editor FileUtil复制为Temp/Task007DR_BackupAudit.unity后只读预览，确认默认1/true、Help不存在，预览已关闭。最初直接打开.backup因扩展名限制被拒，改用.unity副本后成功。
+当前核对只确认上述配置/引用与操作记录。Protection保留原值及追溯范围，不用新值覆盖原After。
+
+完整冷却记录
+仅一次短Play，直接进入15关，隔离生成、射击、身体接触，原招式计时参数不改，未加速Time.timeScale。
+第一阶段Cooling剩余4.000000秒时扣至半血。
+统一时钟Time.timeAsDouble。
+第二阶段应用后记录起点0.019999993秒，调整剩余3.200000秒。
+进入Warning时间3.239998852秒，冷却间隔3.219998859秒，偏差+0.019998859秒。
+Warning结束进入Dashing时间4.059998562秒，预警间隔0.819999709秒，偏差+0.019999709秒。
+fixedDeltaTime=0.020000秒。阶段应用在ScriptRunBehaviourUpdate之后采样，Warning及结束在ScriptRunBehaviourFixedUpdate之后采样。状态分辨率为固定步，Update到Fixed交界也存在步进量化。当前float逐步减计时及<=0转换可能增加一步，实测两段正偏差均约一个固定步；不将实测值写作精确3.200/0.800。预设容差为一固定步+0.005秒，检查通过。
+游戏实际推进1559帧，起点后缩放时间4.040920秒。原始记录Cooldown007DR.txt。临时PlayerLoop观测回调在finally恢复，返回菜单后结束该会话。
+
+工具与收尾
+已读取应用Unity插件unity-cli，页面引用核对同时采用ui、ui-ugui。shell无unity命令，项目无Pipeline依赖，本轮CLI调用0，沿用已连接Unity MCP。实际工具为editor/state资源、execute_code、refresh_unity、read_console、manage_editor，场景及预览通过编辑器API核对。新增仅供编辑器使用的Task007DCooldownProbe.cs。
+未重跑历史全套测试，历史FAIL、SettingsRetest、PauseRetest和KeyChecks保持。最终006编辑态已保存且无dirty，默认主菜单、HP10、Gold0，Console无Error/Warning。人工试玩、独立构建、自然收益/生存/治疗及完整15关仍待验收。

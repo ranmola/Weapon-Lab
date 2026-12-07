@@ -1,0 +1,2 @@
+WeaponLab.Tutorial.Combat.v1 existed=False value=0
+WeaponLab.Tutorial.Shop.v1 existed=False value=0

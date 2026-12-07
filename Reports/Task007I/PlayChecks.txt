@@ -1,0 +1,50 @@
+GROUP Shop
+PASS real candidate generation excludes weakpoint without critical @ f=471 t=0.000
+PASS normal WASD/F buys servo for18 Gold and changes actual movement speed @ f=785 t=1.152
+PASS F buys retaliation for3 currentHP @ f=1744 t=3.534
+PASS AfterBuff injected failure restores resources/ranks/stats/progress/battery and sold state @ f=1744 t=3.534
+PASS F buys heavy for2 maxHP with correct B3 and0.75 interval @ f=2033 t=4.324
+PASS real F refresh uses free quote and invalidates old offer @ f=3379 t=7.804
+PASS settings blocks shop F and pauses movement @ f=3492 t=7.937
+GROUP IconPages
+PASS 29 owned buffs paginate in accepted HUD footprint @ f=3532 t=8.222
+PASS terminal snapshot exposes all29 buffs over five result pages @ f=3940 t=8.356
+GROUP MainCombo
+PASS official successful TryFire emits scatter volley @ f=3942 t=8.356
+PASS three main projectiles share one shot identity @ f=3942 t=8.356
+PASS real scatter/fragment/penetration/ricochet/explosion chain bounds hits=4 hops=2 fragments=2 explosions=1 @ f=4461 t=9.579
+PASS real projectile flight reaches four distinct targets @ f=4461 t=9.579
+GROUP ControlDot
+PASS real main collisions apply normal/elite slow30% and Boss15% @ f=4613 t=9.974
+PASS corrosion refresh preserves next tick instead of delaying forever @ f=4613 t=9.974
+PASS three real fractional corrosion schedules resolve actual HP after primary hit @ f=6305 t=13.276
+PASS phase change revokes and removes old target controls and DOT @ f=6368 t=13.460
+GROUP Homing
+PASS homing actually turns Rigidbody velocity toward off-axis target @ f=6435 t=13.583
+FAIL guided main projectile physically reaches target @ f=7575 t=15.590
+GROUP LootGrowth
+PASS lucky3 captures11% health-drop configuration @ f=7575 t=15.590
+PASS actual WASD plus magnet/Trigger collects Gold while full-HP medkit remains @ f=7773 t=15.932
+PASS real medkit attraction and Trigger heal preserve sacrificed maxHP @ f=7779 t=15.950
+PASS new Combat identity maintenance heals2 without restoring max sacrifice @ f=7779 t=15.950
+PASS duplicate Combat initialization does not heal twice @ f=7779 t=15.950
+PASS successful stage creates one6-Gold bounty in current ground-loot batch @ f=7779 t=15.950
+PASS bounty real pickup conserves dropped/collected/discarded accounting @ f=7928 t=16.251
+GROUP Companions
+PASS real drone auxiliary kill uses upgraded recycler threshold14 and no lifesteal credit @ f=8482 t=17.495
+PASS support drone2 creates two bounded follow visuals @ f=8482 t=17.495
+PASS real orbit-position physics overlap kills and participates in recycler @ f=8516 t=17.634
+PASS visible blade position equals actual1.4-unit damage orbit @ f=8516 t=17.634
+GROUP BatteryRetaliation
+PASS HP3/10 immediately applies low-health0.65 interval multiplier @ f=8541 t=17.755
+PASS actual accepted HP damage releases15-damage nearby retaliation and real kill @ f=8573 t=17.841
+PASS retaliation2-second Combat cooldown blocks second wave @ f=8952 t=18.642
+PASS first lethal battle hit atomically revives30% and preserves live animation/stage @ f=9384 t=19.443
+PASS battery recovery grants real1-second invulnerability @ f=9384 t=19.443
+PASS second lethal hit follows real death animation and failure snapshot @ f=10358 t=20.665
+GROUP PauseCleanup
+PASS settings freezes companion motion and Combat clocks @ f=10601 t=20.849
+PASS settings closes and resumes companion motion @ f=10685 t=21.000
+PASS restart revokes old shots/companions/progress/battery @ f=10761 t=21.122
+PASS menu restores clean empty run @ f=10839 t=21.122
+PASS LIVE frames=10368 scaledSeconds=21.122 realtime=22.865 @ f=10839 t=21.122

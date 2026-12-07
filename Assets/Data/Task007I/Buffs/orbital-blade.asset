@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3ed1358af6ab194fbf7900a386d6f79, type: 3}
+  m_Name: orbital-blade
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.BuffDefinition
+  id: orbital-blade
+  displayName: "\u73AF\u5203\u536B\u661F"
+  description: "\u73AF\u7ED5\u5200\u5203\u6301\u7EED\u653B\u51FB"
+  maximumLevel: 1
+  effect: 26
+  intervalMultiplier: 0.9
+  minimumInterval: 0.2
+  scatterAngle: 15
+  amountPerLevel: 1
+  rangePerLevel: 1
+  rates:
+  - 0.6
+  criticalMultiplier: 2
+  icon: {fileID: 21300000, guid: 03e4628854eae4749b7b03d68e4be28c, type: 3}
+  requiredBuffId: 
+  lastShopStage: 0
+  secondaryRates: []

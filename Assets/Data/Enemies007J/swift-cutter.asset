@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b759e6908ecdb5849971056a5a842151, type: 3}
+  m_Name: swift-cutter
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLab.EnemyDefinition
+  stableId: swift-cutter
+  displayName: "\u6025\u884C\u5207\u5272\u673A"
+  archetype: 1
+  prefab: {fileID: 5814787112680281069, guid: 7be02ec5c584cf44e80a011e0fd77c8b, type: 3}
+  healthByEra: {x: 2, y: 5, z: 8}
+  coinsByEra: {x: 4, y: 4, z: 4}
+  speed: 2.5
+  eliteHealthMultiplier: 1
+  elite: 0

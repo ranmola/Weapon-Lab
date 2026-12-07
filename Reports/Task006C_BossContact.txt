@@ -1,0 +1,1 @@
+PASS TRIGGER Boss natural contact and global immunity intervals 71.63998,72.39997,73.15997

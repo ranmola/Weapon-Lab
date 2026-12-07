@@ -1,0 +1,13 @@
+PASS official purchase field-maintenance frame=205465 t=123.123
+PASS official purchase bounty-subsidy frame=205465 t=123.123
+PASS official purchase combat-recycler frame=205465 t=123.123
+PASS formal F next-stage maintenance once frame=206131 t=126.860
+PASS repeated maintenance initialization rejected frame=206131 t=126.860
+FAIL one completion ground subsidy3 frame=206131 t=126.860
+FAIL real Trigger collects subsidy3 frame=206178 t=127.082
+PASS closed armor two unit hits accumulate to one actual HP frame=206328 t=127.734
+PASS slow/push/corrosion plus auxiliary actual HP path frame=206598 t=128.937
+PASS unfolded armor receives full damage frame=206598 t=128.937
+PASS isolated actual Boss10 projectile final kill enters Loot frame=207113 t=131.242
+FAIL verified Boss10 death credit counts/heals once and drops60 frame=207113 t=131.242
+PASS new run resets targeted progress frame=207113 t=131.242

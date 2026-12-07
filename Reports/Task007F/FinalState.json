@@ -1,0 +1,12 @@
+{
+  "scene": "Assets/Scenes/WeaponLab_006.unity",
+  "dirty": false,
+  "playing": false,
+  "compiling": false,
+  "mainMenu": true,
+  "hp": 10,
+  "maxHP": 10,
+  "gold": 0,
+  "missingScripts": 0,
+  "eventSystems": 1
+}

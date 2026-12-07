@@ -1,0 +1,52 @@
+PASS closed 10 input deducts/returns5 frame=3014 t=1.025
+PASS open 10 deducts/returns10 frame=3014 t=1.025
+PASS overheat 10 deducts/returns12 frame=3014 t=1.025
+PASS consecutive unit inputs preserve half-damage remainder frame=3014 t=1.025
+PASS lethal return matches actual3 and death once frame=3014 t=1.025
+PASS full shared capacity rejects courier frame=3014 t=1.025
+PASS capacity failure does not consume unique success frame=3014 t=1.025
+PASS available slot enables finite retry frame=3014 t=1.025
+PASS one successful courier per stage frame=3014 t=1.025
+PASS invalid hatch replacement preserves living pod frame=3209 t=1.740
+PASS full-capacity pod exchange registers one drone without reward frame=3209 t=1.740
+PASS burst-sentry locks different aim directions with upright body frame=4459 t=6.145
+PASS prism-bastion locks different aim directions with upright body frame=5630 t=10.561
+PASS magnetic-interdictor locks different aim directions with upright body frame=6855 t=14.970
+PASS P2 cross laser actual preview, release and player hit frame=11109 t=31.680
+PASS P2 three-point bombardment actual zones and player hit frame=11109 t=31.680
+PASS P2 identity stable during physical samples frame=11109 t=31.680
+PASS LIVE frames=8267 scaled=31.6795259353741 frame=11109 t=31.680
+PASS courier unique success remains consumed after freeing its slot; empty=0 frame=57004
+
+=== ForwardInitialChecks.txt ===
+FAIL burst-sentry dir=0 flip=False actualWorldDot=1.000000 shotDot=-1.000000 frame=466
+FAIL burst-sentry dir=1 flip=True actualWorldDot=1.000000 shotDot=-1.000000 frame=983
+FAIL burst-sentry dir=2 flip=False actualWorldDot=1.000000 shotDot=-1.000000 frame=1519
+FAIL burst-sentry dir=3 flip=True actualWorldDot=1.000000 shotDot=-1.000000 frame=2050
+PASS prism-bastion dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=2551
+PASS prism-bastion dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=3044
+PASS prism-bastion dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=3566
+PASS prism-bastion dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=4088
+PASS magnetic-interdictor dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=4580
+PASS magnetic-interdictor dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=5060
+PASS magnetic-interdictor dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=5601
+PASS magnetic-interdictor dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=6102
+PASS boss-zero-overseer dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=6604
+PASS boss-zero-overseer dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=7102
+PASS boss-zero-overseer dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=7609
+PASS boss-zero-overseer dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=8129
+LIVE frames=8105 scaledSeconds=28.8937288407029
+
+=== SentryForwardChecks.txt ===
+PASS sentry range5 dir=0 flip=False worldDot=1 shotDot=1 frame=86501
+PASS sentry range5 dir=1 flip=True worldDot=1 shotDot=1 frame=86955
+FAIL sentry range5 dir=2 flip=False worldDot=1 shotDot=-1 frame=87426
+FAIL sentry range5 dir=3 flip=True worldDot=1 shotDot=-1 frame=87919
+
+
+=== SentryVisibleChecks.txt ===
+PASS burst-sentry dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=359
+PASS burst-sentry dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=792
+PASS burst-sentry dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=1216
+PASS burst-sentry dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=1609
+LIVE frames=1600 scaledSeconds=7.45494934098639

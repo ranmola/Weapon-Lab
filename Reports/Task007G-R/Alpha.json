@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/Art/Task007GR\\BuffAtlas.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 972938
+  },
+  {
+    "path": "Assets/Art/Task007GR\\Floor.png",
+    "width": 1672,
+    "height": 941,
+    "transparentPixels": 0
+  },
+  {
+    "path": "Assets/Art/Task007GR\\Labels.png",
+    "width": 2172,
+    "height": 724,
+    "transparentPixels": 910959
+  },
+  {
+    "path": "Assets/Art/Task007GR\\Logo.png",
+    "width": 2172,
+    "height": 724,
+    "transparentPixels": 457839
+  },
+  {
+    "path": "Assets/Art/Task007GR\\ShopAtlas.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 679257
+  },
+  {
+    "path": "Assets/Art/Task007GR\\UIKit.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 820271
+  }
+]

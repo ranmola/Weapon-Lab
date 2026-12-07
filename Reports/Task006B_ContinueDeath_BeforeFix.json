@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "message": "Code executed successfully.",
+  "data": {
+    "result": {
+      "continueReturned": true,
+      "stateImmediately": "Combat",
+      "stageImmediately": 2,
+      "dead": true,
+      "combatNotices": 1,
+      "failedNotices": 0,
+      "spawnerRunning": true
+    },
+    "compiler": "codedom"
+  }
+}

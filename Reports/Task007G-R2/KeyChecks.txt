@@ -1,0 +1,10 @@
+PASS program WASD through PlayerMovement reaches gold pedestal
+PASS F input commits actual quote and updates gold
+PASS refresh invalidates old offer
+PASS settings pauses shop movement and F
+PASS kiosk physical collision remains
+PASS F exit resumes next Combat and clears shop
+FAIL failure page uses terminal snapshot
+PASS victory fixture correct heading
+PASS menu clears scene interaction
+PASS LIVE frames=4942 scaled seconds=17.4255139101474

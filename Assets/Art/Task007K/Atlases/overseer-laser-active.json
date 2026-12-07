@@ -1,0 +1,458 @@
+{
+  "id": "overseer-laser-active",
+  "image": "atlases/overseer-laser-active.png",
+  "size": [
+    868,
+    900
+  ],
+  "maxTextureSize": 2048,
+  "frameCount": 30,
+  "fps": 30,
+  "loop": true,
+  "sourceCanvas": [
+    512,
+    512
+  ],
+  "sourceCropTopLeft": [
+    43,
+    230,
+    469,
+    282
+  ],
+  "cell": [
+    426,
+    52
+  ],
+  "gutter": 4,
+  "pixelsPerUnit": 113.77777777777777,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "worldSize": [
+    3.744140625,
+    0.45703125
+  ],
+  "slices": [
+    {
+      "name": "overseer-laser-active_001",
+      "rect": [
+        4,
+        844,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_002",
+      "rect": [
+        438,
+        844,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_003",
+      "rect": [
+        4,
+        784,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_004",
+      "rect": [
+        438,
+        784,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_005",
+      "rect": [
+        4,
+        724,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_006",
+      "rect": [
+        438,
+        724,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_007",
+      "rect": [
+        4,
+        664,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_008",
+      "rect": [
+        438,
+        664,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_009",
+      "rect": [
+        4,
+        604,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_010",
+      "rect": [
+        438,
+        604,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_011",
+      "rect": [
+        4,
+        544,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_012",
+      "rect": [
+        438,
+        544,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_013",
+      "rect": [
+        4,
+        484,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_014",
+      "rect": [
+        438,
+        484,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_015",
+      "rect": [
+        4,
+        424,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_016",
+      "rect": [
+        438,
+        424,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_017",
+      "rect": [
+        4,
+        364,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_018",
+      "rect": [
+        438,
+        364,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_019",
+      "rect": [
+        4,
+        304,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_020",
+      "rect": [
+        438,
+        304,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_021",
+      "rect": [
+        4,
+        244,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_022",
+      "rect": [
+        438,
+        244,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_023",
+      "rect": [
+        4,
+        184,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_024",
+      "rect": [
+        438,
+        184,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_025",
+      "rect": [
+        4,
+        124,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_026",
+      "rect": [
+        438,
+        124,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_027",
+      "rect": [
+        4,
+        64,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_028",
+      "rect": [
+        438,
+        64,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_029",
+      "rect": [
+        4,
+        4,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    },
+    {
+      "name": "overseer-laser-active_030",
+      "rect": [
+        438,
+        4,
+        426,
+        52
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "durationSeconds": 0.03333333333333333
+    }
+  ]
+}

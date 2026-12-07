@@ -1,0 +1,125 @@
+{
+  "unityVersion": "6000.4.10f1",
+  "prefabConfigurations": {
+    "success": true,
+    "message": "Code executed successfully.",
+    "data": {
+      "result": {
+        "normalHP": 3,
+        "fastHP": 2,
+        "normalSpeed": 1.6,
+        "fastSpeed": 2.5,
+        "normalStop": 0.95,
+        "fastStop": 0.95,
+        "normalReward": 2,
+        "fastReward": 4,
+        "normalDamage": 1,
+        "fastDamage": 1,
+        "normalWorldRadius": 0.68,
+        "fastWorldRadius": 0.68,
+        "normalXPDisabled": true,
+        "fastXPDisabled": true,
+        "normalLayer": 0,
+        "fastLayer": 0
+      },
+      "compiler": "codedom"
+    }
+  },
+  "expectedInitializationError": {
+    "success": true,
+    "message": "Retrieved 1 log entries.",
+    "data": [
+      "EnemyContactDamage requires initialization by this run's spawner."
+    ]
+  },
+  "expectedShopNotificationWarnings": {
+    "success": true,
+    "message": "Retrieved 6 log entries.",
+    "data": [
+      "Shop observer failed after commit: ExpectedRefreshNotification",
+      "Shop observer failed after commit: ExpectedRefreshNotification",
+      "Shop observer failed after commit: ExpectedRefreshNotification",
+      "Shop observer failed after commit: ExpectedNotificationFailure",
+      "Shop observer failed after commit: ExpectedNotificationFailure",
+      "Shop observer failed after commit: ExpectedNotificationFailure"
+    ]
+  },
+  "normalPlayContactDeath": {
+    "success": true,
+    "message": "Code executed successfully.",
+    "data": {
+      "result": {
+        "state": "Failed",
+        "hp": 0,
+        "hud": "HP 0 / 10",
+        "dead": true,
+        "enemies": 0,
+        "gold": 0
+      },
+      "compiler": "codedom"
+    }
+  },
+  "normalPlayConsole": {
+    "success": true,
+    "message": "Retrieved 0 log entries.",
+    "data": []
+  },
+  "editorReloadConsole": {
+    "success": true,
+    "message": "Retrieved 1 log entries.",
+    "data": [
+      "<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: [WebSocket] Unexpected receive error: WebSocket is not initialised"
+    ]
+  },
+  "afterRecordedConsoleClear": {
+    "success": true,
+    "message": "Retrieved 0 log entries.",
+    "data": []
+  },
+  "finalEditScene": {
+    "success": true,
+    "message": "Code executed successfully.",
+    "data": {
+      "result": {
+        "scene": "Assets/Scenes/WeaponLab_006.unity",
+        "playing": false,
+        "paused": false,
+        "missingScripts": 0,
+        "brokenReferences": 0,
+        "catalogValid": true,
+        "state": "Preparing",
+        "managerEnabled": true,
+        "managedShop": true,
+        "normalPrefab": "Assets/Prefabs/Run006/NormalEnemy006.prefab",
+        "fastPrefab": "Assets/Prefabs/Run006/FastEnemy006.prefab",
+        "spawnerStageOwner": true,
+        "gold": 0,
+        "hp": 10,
+        "maxHP": 10,
+        "sacrificed": 0,
+        "invulnerability": 0.75,
+        "ranks": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": 0.6,
+        "damage": 1,
+        "range": 7,
+        "scatter": false,
+        "penetration": 0,
+        "shopOpen": false,
+        "session": null,
+        "enemies": 0,
+        "projectiles": 0,
+        "movementEnabled": true,
+        "weaponEnabled": true,
+        "spawnerEnabled": true,
+        "timeScale": 1
+      },
+      "compiler": "codedom"
+    }
+  }
+}

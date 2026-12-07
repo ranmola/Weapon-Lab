@@ -1,0 +1,45 @@
+FIXTURE contact cases isolate automatic shots/spawn and use temporary Normal/Fast weight clones. Natural thirty-second case restores all actual stage configurations, shooting, spawning and damage.
+PASS INTERFACE continuation Transition death fails once without starting next-stage combat
+PASS INTERFACE death in shop-close notification also blocks next battle
+PASS new run remains usable after continuation death rejection
+PASS TRIGGER Normal axial natural chase reaches sensor and deals one
+MEASUREMENT Normal axial first hit game seconds=1.208
+PASS TRIGGER continuous stay is blocked inside global 0.75-second immunity
+PASS TRIGGER staying naturally damages again after immunity expires
+PASS TRIGGER Normal diagonal natural chase reaches sensor and deals one
+MEASUREMENT Normal diagonal first hit game seconds=1.878
+PASS TRIGGER Fast axial natural chase reaches sensor and deals one
+MEASUREMENT Fast axial first hit game seconds=0.783
+PASS TRIGGER Fast diagonal natural chase reaches sensor and deals one
+MEASUREMENT Fast diagonal first hit game seconds=1.203
+PASS TRIGGER actual exit stops damage even after immunity expires
+PASS TRIGGER actual re-entry after immunity can damage
+PASS TRIGGER quick exit and re-entry preserve remaining immunity
+PASS TRIGGER two enemies and two player colliders share one damage window
+PASS TRIGGER multiple colliders cannot stack damage during immunity
+PASS TRIGGER simultaneous continued contacts apply only one next hit
+PASS CONTROLLED paused combat contact callback is rejected
+PASS CONTROLLED sensor rejects another player object instead of looking up by tag
+PASS CONTROLLED orphaned old-phase callback cannot damage in shop
+PASS TRIGGER and callback live orphan cannot damage a new phase
+PASS TRIGGER and callback live orphan cannot damage a replacement run
+PASS CONTROLLED enemy death immediately disables sensor and delayed callback cannot damage
+PASS CONTROLLED new-run cleanup immediately rejects retired sensor without Gold/XP/death credit
+FIXTURE resumed Editor Error Pause caused by the expected missing-initialization error.
+PASS CONFIG missing initialization reports once and disables damage
+PASS PHYSICS manual solver sensor crossing preserves projectile damage and penetration
+PASS PHYSICS same projectile hits actual enemy body exactly once after sensor
+PASS PHYSICS extra hit allowance reaches second enemy then consumes without duplicate first-target damage
+PASS PHYSICS sensor-only grazing never damages or consumes projectile
+PASS target query ignores sensor when real hit body is disabled
+PASS target query still selects valid enemy center/body
+PASS placement occupancy ignores damage Trigger outside solid enemy body
+MEASUREMENT death HP sequence=9,8,7,6,5,4,3,2,1,0 HUD=True failures=1 state=Failed Gold=0
+PASS TRIGGER FULL CHAIN normal chase -> ten legal contact hits -> coherent HP HUD -> one failure -> rewardless cleanup
+PASS UI EVENT restart after real contact death restores complete default run
+MEASUREMENT live contact-enabled thirty-second survival wall=30.011 HP=6 damageEvents=4 Gold=32 state=Shop editorPaused=False
+PASS LIVE JOINT real thirty-second survival with enabled Run006 damage, default spawning/shooting and controlled speed-five movement enters shop
+PASS JOINT shop refresh/current-HP purchase retains separate payment immunity semantics after live survival
+PASS TRIGGER JOINT new-stage spawned enemy receives new identities and damages after shop continuation
+PASS CONTROLLED zero countdown and lethal sensor callback prioritize death
+PASS 006 contact lifecycle introduces no experience flow

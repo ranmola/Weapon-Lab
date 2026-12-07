@@ -1,0 +1,1358 @@
+[
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity",
+    "sha256": "B42176425D986C60374B44085BE3999BDCC95EA3C374606CBBBE7AACE866D6F8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs.meta",
+    "sha256": "E5495556CBE3CC89DF077CF18DDE97FEF70B52B0623065239B714A5B3BD00122"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat.meta",
+    "sha256": "729F9633832DB966012C59203086B660BB9C9EDBBC3A8613E98E70B88EDE7850"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy.meta",
+    "sha256": "79A95A0DE7A375FF75F413C471F7AAF3F76FA4CC89E2E0999939D5E07CDA8D55"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies.meta",
+    "sha256": "119F5B9CE218E9C364759EF16B8EB628EC3F302D4E43489BB46E431AF5A036D8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player.meta",
+    "sha256": "B37E872ADEDCAE14404949E7B26D23BC7E3E2CE2095AC8325376DAFCC234C7DE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression.meta",
+    "sha256": "FDEA10E7640B0EC3C1CCD010BE0CA01EA8B2AEE712FB258ED16D130737040EB0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop.meta",
+    "sha256": "5C64FD7482EDE0972A761F63AB9C3D6F29FE1AC023FAE5A432429185AE073520"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages.meta",
+    "sha256": "32550DB99A6AD4AAC5AADCC813FCBDA1FD7F1BC17871101CF69DCD8AF04CA8DB"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffCompanion.cs",
+    "sha256": "405EC71876F57492D0677DB10996A4CB406F633CEE383249C8CBC1BEE34BFFD2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffCompanion.cs.meta",
+    "sha256": "CE7AC389374E6C1261175AAC22F0F8302DE5D3DF16F944FE8776D1C85E91941E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffDefinition.cs",
+    "sha256": "776ADF077215422EAF7CCA8CD97AC7ECB32AE04DA7995E196818FAFD7F085D8C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffDefinition.cs.meta",
+    "sha256": "831A8C4A6B8C261E2003969005F2136DA955DF883EF65D146F7CE2FC405CBF93"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffExpansionStats.cs",
+    "sha256": "733324F909806A0C0128508C06A5E668BE2ADE1EF46886EA1E02B9A552D83321"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffExpansionStats.cs.meta",
+    "sha256": "CE9C637319856C2DDEEF35EEEA18B9D371FB6C32424074310B0AC83D90523C57"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffManager.cs",
+    "sha256": "EF3DF8D5BB82A57D9B3BF1FF275D4B6698FEB8ABDD1D839FDC1BAAA473347F5B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffManager.cs.meta",
+    "sha256": "B5EF73700DDDE3ED3121735C8CA2FE1E0CE688FB5F917B0B0028712524BA05B6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffRuntime.cs",
+    "sha256": "0798D012C16E5335B5EDC6D1A043C4FB85C1C674385A48CDA16048CCE8199FD5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\BuffRuntime.cs.meta",
+    "sha256": "5C08797901A4879528DA0AFA315E2968A049B982AEE14C7D2DDC496BD1C7FB80"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\EnemyBuffStatus.cs",
+    "sha256": "C0FCA3B4AA9B3B0A056FBEFBFB4FD59B54F2FDEC0EB6B415B87148C898C7541E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Buffs\\EnemyBuffStatus.cs.meta",
+    "sha256": "E5860025C9C3728688C296AA150CEC6891A6804B033B777F218D9686CC53132B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorAnimation.cs",
+    "sha256": "7DFB926A66B4743E975CB3E3F62259C44204F004170B66DCFCA211A8DB68E8EC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorAnimation.cs.meta",
+    "sha256": "D0E49B697285F25F058C1716198D0C5AB8AB6453190594BC58E59CE5DC7B2CD7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorDeathVisual.cs",
+    "sha256": "E7F230C3F81629444D00F5E8DC999A29E4AB6EAAF23048EF3A22922D0BC60895"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorDeathVisual.cs.meta",
+    "sha256": "08AA7CCD20C52FCFFB8D250DB7248FCE55D4A54D291DC37AE617D5BE97B066F6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorVisual.cs",
+    "sha256": "B01E40B83F2599E96E2D952E3E6001A1D4092D0BC8A8B756E1D816C20EC9574D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\ActorVisual.cs.meta",
+    "sha256": "FDEB670D7C2FD2FD0A3064F171D4A5F6D85949F1643E074D9A22AC822B44678A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\BoltVisual.cs",
+    "sha256": "ACEEF6655F5F6FBAEF52E2D9A89544DD0A93987875977A85540D3689F1450C37"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\BoltVisual.cs.meta",
+    "sha256": "63255AAC49E5FC4BE21C8344CF38CAA0E12614FDCB3B0DFFE8B9B252B9DD7E7E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\CombatPresentation.cs",
+    "sha256": "D8A997F6AB9923285F84BE8C1B58A461E237D1942A60B2562F9E3789C07A3D99"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\CombatPresentation.cs.meta",
+    "sha256": "96459D134E8AD0283BA62E8E101FD65FAC969767635F0D88CC669F8B0A1EFCCE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\EnemyHealth.cs",
+    "sha256": "7D923A821ACF41A9FD71721361A09021A6C15B3A4A5F704B4B1998BD931DDE34"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\EnemyHealth.cs.meta",
+    "sha256": "B5CBA018911C0A4CD1E135FD240D67D94E67FC315C7DB8EEFAA1477411FCC5AE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\PlayerAutoWeapon.cs",
+    "sha256": "8E77E94B6FA32F2285007F5EC28BE6BEB4854D8E1C5FDDA1C2EAAE7503ECF81F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\PlayerAutoWeapon.cs.meta",
+    "sha256": "FBB5C5C042D1058AB733AD07D9D713C7DAFDC1C62A103280D3F060ECA559842E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\PresentationPulse.cs",
+    "sha256": "21DE2A5729F8769E04D4B1F1D9C66DA3680FE0F54E160A67D6A5077DE8F0DC9A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\PresentationPulse.cs.meta",
+    "sha256": "E1AAB3935F277293510CC75D5D8FFA5E5E1E101628750CB0420651797FD3D415"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\Projectile.cs",
+    "sha256": "A65FE615ADEBF7DAF84C11AF6EF26864EB950000F1B3EACDE00BC3BBC9C9AA7A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\Projectile.cs.meta",
+    "sha256": "7307EDCA5BEABE5B66474FAEC0A0BF49348D7745823F3D7328C088DB539CADB9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\WeaponStats.cs",
+    "sha256": "67506D56B6748D6810832C7D9698EC69C7A32AFA6D476B197575C29E7DE4A320"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Combat\\WeaponStats.cs.meta",
+    "sha256": "EE8964E5D639D6FA333A4CEF30E545DC4E3C3D61AE3CF38C42926C8FB08EB9CE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\CurrencyHUD.cs",
+    "sha256": "3FE9B457DA71D9F2FCA8FB37DCF21633D6D9B0A555DD44BC57D0D0721FC39B3F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\CurrencyHUD.cs.meta",
+    "sha256": "E9C99F8483D9554A3CE96EE12282829D384118B109A1C8B2844617BBD7C32403"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\CurrencyManager.cs",
+    "sha256": "798BBB7E0593B3D40881B3E5068C09808783FAFDC4CFF88164297E3E981292CB"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\CurrencyManager.cs.meta",
+    "sha256": "819875F963788117DC3F84110E24147AC69ECA19AAD60E5CB4FAEDEEC2E93B6E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\EnemyKillReward.cs",
+    "sha256": "628F3498232A47D59B218B3036A60129F292E2AB24F6605E91D5DE37030166D1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\EnemyKillReward.cs.meta",
+    "sha256": "376729B66093D8B035B29E693F05BC5DD4A962B4F85BAE32A244DE7C380CA5BD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\GroundPickup.cs",
+    "sha256": "AF383C34D71C1E6026479B29905A15B4A71430E60087BA6BF11C0320E916114F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\GroundPickup.cs.meta",
+    "sha256": "158D034085D4B814CFB4C767D55F7616326D342F13E319E68D4B90DE748368E6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\RunLoot.cs",
+    "sha256": "AA6CF5AEED394CEAF943E5D12033666349E5E292C2713B283457B0BE73517653"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Economy\\RunLoot.cs.meta",
+    "sha256": "44CB77084F9003BD86699129F8ABE7D6D9D4E69EBD0BF1D790E85F3F6A6C6ADE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\BossAttack.cs",
+    "sha256": "2D6F5AB476432D0A37C8A98E12FFA78C92BE4375A075F0036A8CCFCC0F8A81AE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\BossAttack.cs.meta",
+    "sha256": "8C61EA16361E3314F8D648BCDA5FA50CD6B2EAA45F0CA7BC6C4AE18278B83721"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyChase.cs",
+    "sha256": "CEDE1A17573E67DB4836583A7889C12868000D3BC3B47D0E9F7C8E2CA6EAF900"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyChase.cs.meta",
+    "sha256": "CC751A1BABAB7F1A05AFD2213469D26D5C53E9DA060241AC5DD35B8DC5DA1571"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyContactDamage.cs",
+    "sha256": "09EB8E139617247B42D42878608325AB5C5A7A41CB653849DF72E48B92BA8235"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyContactDamage.cs.meta",
+    "sha256": "F609E06B23EC69AD76E045F02CBE05964FC2317344D5DBA861C145AD423A0F6B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyProjectile.cs",
+    "sha256": "3CD4E3D00DF4DDDA09F5CA1B74804A9EAF6C4097C17FD0C54F5509C0EBC5CC0E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemyProjectile.cs.meta",
+    "sha256": "8F04FE656356D5C85B9390445D24F80C8B3C0E27A81B7CB4C79615CBB12F8208"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemySpawner.cs",
+    "sha256": "6B2A6B0969043509E97BFF9EA75F89C6053872CEEBB850D52A62C1CD71A81CCD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Enemies\\EnemySpawner.cs.meta",
+    "sha256": "02B0DDF81F67B6CFB4BE22A4B67B5BC164179C03605E71CCDA73A7F867821230"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\ArenaCameraFollow.cs",
+    "sha256": "549057857C27849E702E60BC6B0C7FEA1F0BF88AEEEBE8AE774B882CD60B8E4F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\ArenaCameraFollow.cs.meta",
+    "sha256": "D9330F3345441C3C7418CDA1467C8F71FA609E8BEEAB6F4EAE495AB34BC93C02"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+    "sha256": "4769A2673E93378FDE9635C8C1BE7824173846521A0A5006711DA9698E6AB195"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerHealth.cs.meta",
+    "sha256": "D641EBB04C1C27C2DA0261788F05E1E35E9351D24B41FF6223C71D1EB6252ABC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerHealthHUD.cs",
+    "sha256": "34CFB0DDB4B01557B47C60B01C3E505D42F7DBE132F062D8891CFA6EEDB2D828"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerHealthHUD.cs.meta",
+    "sha256": "C6BD039D7CEB90D47272B87535537D4558CBD6B6B6C342FB0EFF90C29A9E8825"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+    "sha256": "653907C60CCA2E6A78C0822E27C6C284F3446CDAAFA8D07F4CE6500FD243038B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Player\\PlayerMovement.cs.meta",
+    "sha256": "E1AA07F4D431387BE7E0C499FA130558C210EA8446D30B2881FEF3BC6FF7BD04"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\ExperiencePickup.cs",
+    "sha256": "35AED8A8E115CCC090358B0835B0E9BD4BF2B397588CE707CE1817498BA0F88A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\ExperiencePickup.cs.meta",
+    "sha256": "3906369B666DE07FEACA855DB67BDA85F12481FDAF0239A91772D4D268DDE586"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\PlayerExperience.cs",
+    "sha256": "71833A682B0ED4897778F5B151D7BB4FF3B8884B4FD909D2BC71789E0F87B352"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\PlayerExperience.cs.meta",
+    "sha256": "8366971E4027F6FBF03A5A1477EC35EC884C9C4900A0D8B8580E3E6544FFAB9E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\ProgressionUI.cs",
+    "sha256": "5BD3D17C670C066C7876917D91FDEA237AB049101136C775E10BA3F7443CE4ED"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\ProgressionUI.cs.meta",
+    "sha256": "439AA5CB5456358422B052E0FAD29FF35161C2CFEDE4195D308D0A651DDB4CA4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\WeaponUpgradeManager.cs",
+    "sha256": "DB028A2D22D5F1A62D9621FEF7F39E626A2018E0C0BCD0C3ABDB51CC21242711"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Progression\\WeaponUpgradeManager.cs.meta",
+    "sha256": "39687E3637D531DE8A34B3A750835EA1EF90782C7814672CB50A67ED7E3A2685"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\SceneShop.cs",
+    "sha256": "38430677DC1C5952F273F810310C9F1959C0CBF6E61FB44A78D633433E6F4AC2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\SceneShop.cs.meta",
+    "sha256": "9DB55D7FF4069AB4BF82A68D1C5BEE27AC3203B0BFA032E37B1CC4CE7A908320"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopDepth.cs",
+    "sha256": "9F5E1F09D3A80FC576058D2C1CB1C851A0BA9C2B1F9ACE1354DA63F490105B7B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopDepth.cs.meta",
+    "sha256": "E75649DD235DAFE14A669CA304A9CB657B049CE276AFD1307236C5ACD9BF3B03"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopInteraction.cs",
+    "sha256": "6ABFA02C29949FD6B90DCB1E6A23D7774629D3256F96898B155412124A7B5670"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopInteraction.cs.meta",
+    "sha256": "6DF348B30A93A6F30E4FD08B80AFFED86D24ADBBCFA20DC7DE71E6C2E2CA1FA0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopItemDefinition.cs",
+    "sha256": "7F955424D7782886907A47340C53198D3775113A48E86EE14EF7BEFDA1BF976D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopItemDefinition.cs.meta",
+    "sha256": "43D7CB430F23D554A3767084D3B0A99D7EE08364B6C34216591FA0E2E8111811"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopLetteringLayout.cs",
+    "sha256": "17B3B2DAF26B1047E2C85B9DDC1A319D7060BE5CAF07681488FD0BB838BF3ACB"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopLetteringLayout.cs.meta",
+    "sha256": "E0102CBC997DB4031D273EC2ADAD7A6FE11F0AB43795117C95B9CD82A706E313"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopManager.cs",
+    "sha256": "83BD57F65328002496838B848B410FF2C5AB21288B74697E13F7C9E4842C468B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopManager.cs.meta",
+    "sha256": "B205336E9845B9B43AD581B5DB41AB6E22C8F73C4E0FE946084F50BB9EDD2DF7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopNotifications.cs",
+    "sha256": "124EB8A3BE629343EEC056B0E475F1250734C6BAFD428504DE3680113C7617DD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopNotifications.cs.meta",
+    "sha256": "377CDA7FC564E15310453F26675CBFEE7D89D4C2769CFF26421325ACFB9F03FA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopProductView.cs",
+    "sha256": "EAB6CCAABF3C9B4F308A698E69F31467D8123725A53755A4725318AAC6C30BC9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopProductView.cs.meta",
+    "sha256": "BDDAEC1C96D02692C87F30C65DE4EC2901D3F2BE3ADC5D52B16831468D83BEE8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopUI.cs",
+    "sha256": "115D5A1678ED775CE3005B6039D7D9C218020E769320777306F95F6AEA26B04C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\ShopUI.cs.meta",
+    "sha256": "C9ED1E051FCD149B4A99979BBBCF22E78E233F03BD018EDDFB4E3C4A1480DA5A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\TooltipPointerGraphic.cs",
+    "sha256": "8DDD64D84C84C70E19F262D6380379A706F136AB759F946F768AFDED52F7BCC2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\TooltipPointerGraphic.cs.meta",
+    "sha256": "3D70847030ED2F9ED2D446A61E747ADDCF0D182CEEF0D50C9F6CED89528DF25C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\UIButtonFeedback.cs",
+    "sha256": "D6464B49F94460964716BBE40A8D10AA5FEE23CFE92A212252BFB281E6BF010F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Shop\\UIButtonFeedback.cs.meta",
+    "sha256": "81216F64463D88EBD29C9D0DC555F6C209950B9D2BA2FE5601C679845D388653"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ConceptHUD.cs",
+    "sha256": "A283FFDF8E7BB1C3E542D1329BEB59FA1E8C56451E37BD1AE0A33D3E07D1A53C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ConceptHUD.cs.meta",
+    "sha256": "D72E554123D7A6E7043556F97C36DDDF5811B264B68CA68A2D970E5A049187D3"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\GamePages.cs",
+    "sha256": "AF7BFD8ABC37831A31748E48B84519678F1C01335E0B39926EE081399396E643"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\GamePages.cs.meta",
+    "sha256": "B7B25C533B1C59BD65B87DEEC8FECC4DE36048A83358541AB902B67C21CF0932"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\GameplayDecoration.cs",
+    "sha256": "6C60EE09ADAAA516CB287DCEE77B286127DC54A81E62EF8FC770FCC1B9A6F472"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\GameplayDecoration.cs.meta",
+    "sha256": "B076C74F9E4DC647955A60958B3132EAA2ECDF824653513113DE5F615225951C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\MenuOptionStyle.cs",
+    "sha256": "29A5DDF1DDD8A33082326464A4954A0C1664778792CC538DEA0BB241338AC573"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\MenuOptionStyle.cs.meta",
+    "sha256": "6C8F497456AF8EFCA762370D27DD6BC9094F2DCF6918C5416E734D6AB5B0836F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ReportSymbol.cs",
+    "sha256": "2C92EC679D0C57D416C496FD00C4EEA574EA8891387127A826E58ACC908E376F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ReportSymbol.cs.meta",
+    "sha256": "F04EA95495CC2B08411825B22FD86428353C8591BE993418FDA38753FE3ADABA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ResultCards.cs",
+    "sha256": "6327F53ADE2E163B99008132943CB618EFCBCC4CB8B1846C0B62DB6879102080"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\ResultCards.cs.meta",
+    "sha256": "501317D0B3F4B3FBFBC8DFFC03EEA97164C4378B7F5741CFB6B3F812DE3BF2A3"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\RoundedPanelGraphic.cs",
+    "sha256": "F0BDAA39BD2FF63047893AB433E8E6108EAE80AC5803D3308D061994CAB30098"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\RoundedPanelGraphic.cs.meta",
+    "sha256": "AFF03894165168B10BD8100565F1C61F60D8BFA5DA4CA00D45AC76AC463FCAFA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageConfig.cs",
+    "sha256": "5949DA9CDEEADFDD864730DB5DEAD6517110B5B03716796005566B7C85FFFFAC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageConfig.cs.meta",
+    "sha256": "F1F811306EF948E91ACE8C27250544E9E64D02B2183F2C898584F18560507689"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageHUD.cs",
+    "sha256": "CB5EA42ABD8141C4E0C35C01AE4BCCECF43AA98F2F04A4255315926913817800"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageHUD.cs.meta",
+    "sha256": "28E4359DA114B307A2CA8B95FC0ECAAB6B9524DAC1E59721402B6284B235CB08"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageManager.cs",
+    "sha256": "D2C641A9F911CEC82F2AC9E442CBA6BBC934574FE68816FA510E606982ACC379"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Scripts\\Stages\\StageManager.cs.meta",
+    "sha256": "792CC252350E77681EDEFCF25E3AED6AB66AAA003DDE9054EE3E1B322D583EFA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat.meta",
+    "sha256": "9A16776039C8202EB220A7B5663C4DD137350B46AAB810B26750F0CBEC989DFE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies.meta",
+    "sha256": "A0ED57419D342E6B7138C53ADE70137E776BB68F29615BFF619C142A5A68B10F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007.meta",
+    "sha256": "F93476A5994FADFD6CFE04B8237B30BAE90C8D40255EAEF4FFB246502A34536F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression.meta",
+    "sha256": "701D6444AC87008EBDF364B8BE0738958AABDE5D4BAE0B2273FAEF845F93B76F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005.meta",
+    "sha256": "DABCDE1D7E452FCA65B564450231F3D3FEFBFC207EE2825C9DDD14B95396AD81"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006.meta",
+    "sha256": "3C326E28ECFFBD91F7FE6CCB0A585F4C2CD755C9A3DD1F9C692D3F6EE7943580"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\FastEnemyCombat.prefab",
+    "sha256": "97BEECF66CD1E6A365D10BF4431938047DECEE27113304A8551FB742C984858B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\FastEnemyCombat.prefab.meta",
+    "sha256": "653125608CD0BF742450AA1137429601CBED78C4D3AF3785131BC822C2EE1A01"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\NormalEnemyCombat.prefab",
+    "sha256": "22F867883961205BF28DFD175407990F8B9EDEBCD5FBAB32681AAB25AE74780B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\NormalEnemyCombat.prefab.meta",
+    "sha256": "D2EADC4E1DA57EE8EC1CA847C6C26D95FA64BE843BDBACF636584FF0AFF9DC80"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\Projectile.prefab",
+    "sha256": "19B665954427ACAD13717324ABEF4F438E0881024EFCDFD1E434836083942EE8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Combat\\Projectile.prefab.meta",
+    "sha256": "D41224F39ED46794A3F205122A08FA6F423390D5AA332D206867A40E1EE1E7A0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\FastEnemy.prefab",
+    "sha256": "52801A167F302DDC73A1F692B3601DFE22001EBE9F1B9888D9B388B6143F197C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\FastEnemy.prefab.meta",
+    "sha256": "19D3363C3BEED7F2839FF953777CF389020ADE860F3F6D059C29B4DE1987C1B3"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\NormalEnemy.prefab",
+    "sha256": "F673BE31C526175CA9F5C5912CE339B1FC9BC637FAA04E73613E540680D8FE60"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Enemies\\NormalEnemy.prefab.meta",
+    "sha256": "7B8B1BFB82F879293309B7985CF8F11DAF17081431DE89C7DD2FE2AA9E00DC4F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\GoldPickup.prefab",
+    "sha256": "A8E3C9100C82FC957C33A4577872038C12994E009C7A98844F9DFFC100322900"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\GoldPickup.prefab.meta",
+    "sha256": "5A763CEE10A5824AAE5FEBCBB006C0F6AC496279067A4B59D11EDAB9ABAE7429"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\HealthPickup.prefab",
+    "sha256": "5A2EA416AA2AC1293406A098D990C934D6621E65E9DD12D3E665AC44C0C57DB6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Loot007\\HealthPickup.prefab.meta",
+    "sha256": "3826EEE740958D8D1745145986968720ACE083BF0B9902D1CD754E3C2A43DDE9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\ExperiencePickup.prefab",
+    "sha256": "2050FE474210D4FD62FF8BF1F0C743B9179BFBE4151EA17E151FBB6B72CC0858"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\ExperiencePickup.prefab.meta",
+    "sha256": "67D9F7C9D4605F2C5EF2E60919027B6D2A9D84D3883F4510ABFB5F006D230CB2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\FastEnemyProgression.prefab",
+    "sha256": "3C1110C4E935780AFB29C6EC7117286928BC5C3D258D5073AC508D01047E4C13"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\FastEnemyProgression.prefab.meta",
+    "sha256": "A33A508CC8310F6508266C7A53D8ADE578CEC0219358B0B74A5BBC0E50F476A2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\NormalEnemyProgression.prefab",
+    "sha256": "893CE8F41E1ADEBBF4FC0CAEBBBDEB5106B4D8609E23561C8257E62458AC1799"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Progression\\NormalEnemyProgression.prefab.meta",
+    "sha256": "FB2F27AFEBCC45079E44A3AAD709D202B8069C68CCE50FA34F63DE4EE90636B8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\FastEnemy005.prefab",
+    "sha256": "06570E05D2E645AFA64148A2678120BB949100EE3065DB86D942704260681122"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\FastEnemy005.prefab.meta",
+    "sha256": "67FB88C0B74DE830D0DE2FCC9FFB6775ECCE20EDCF1F2DA8A40CA61DBB9D48AC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\NormalEnemy005.prefab",
+    "sha256": "66473DA2FB4905C9FC244B2F26C6B85B500FD5F7AC87C3AEC1FAC34EDFEFA3D8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run005\\NormalEnemy005.prefab.meta",
+    "sha256": "5DD73655E4064284221D1FB677ACFDC5A8D5A22B810929150FA346CF21662D8B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss05.prefab",
+    "sha256": "94C766DD54A8419DAEEAE2B5E2D0978B8856826A565827A16847D0E1FED399A5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss05.prefab.meta",
+    "sha256": "ADB613623495635118FD5DC022D8621BF0024F6156AB86966B4100313778D406"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss10.prefab",
+    "sha256": "C934C18A0E8B507002F6312BB2F7C496CCBF680D486162B89D3BDD5E698382D7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss10.prefab.meta",
+    "sha256": "DA05897A9D6604B312914C705825E113AEE12FB8EC5E5EBDA6A868D5D0D9D1AF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss15.prefab",
+    "sha256": "36C8BBBDA203CE636BB2E11342DCFED59A08EA8F969F6CC6FE09BAD9897379C2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Boss15.prefab.meta",
+    "sha256": "EE54D66118A8DEEEDCB79C46BDBBC8004E4D26F2980BFA218304B6447670DB9E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Elite006.prefab",
+    "sha256": "978729B393F1B742009A8D7E3C29F20FB3FA810FCEEE2A94B72F1BCEF0D8262A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\Elite006.prefab.meta",
+    "sha256": "627702AF8850287B9E60EF15608167553870ACC14F22FBB6F5CB5EC42EB7BC04"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\EnemyBullet.prefab",
+    "sha256": "9FB9BFB5A6B89A1BBFA26A589FD963249BEAE8EF4A19409B2E4090F5BFED0E82"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\EnemyBullet.prefab.meta",
+    "sha256": "8AD044F18908A5DC9B623D695B0C52470F9E0A9E24A7B1A69C757DD3A68D6AF0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\FastEnemy006.prefab",
+    "sha256": "8509B6D7C7DD8B8D97D3F5F20EC4E1ED54763A5377E320B56FB6C198F04C8FE1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\FastEnemy006.prefab.meta",
+    "sha256": "447B84D7DE333ADE45E56D90C5D9E68C4CB04DF758F80E9BF07B446246423622"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\NormalEnemy006.prefab",
+    "sha256": "4EB0BF48E7B418E5563FC905E2EB777A72D01AAB67BD24E1AE776A9FECCACC51"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\NormalEnemy006.prefab.meta",
+    "sha256": "2B3F7CE8851C436DAB42BC18F1792E3A31DD7C05E15DDB862270F9D07B1AE864"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\PlayerBullet.prefab",
+    "sha256": "51A416711C4FD21CB0A9FE42D73166E89BB3AD8B95CAD4D9DBD2F3C50AE97C25"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Prefabs\\Run006\\PlayerBullet.prefab.meta",
+    "sha256": "ADBD58A66DD41C8C4F90B57EB9DE0EE734431389E15219A23A72D61EF2BC899B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop.meta",
+    "sha256": "1BC60D193D5DD327C9298AD32785D5EB01B36CE408BA7D24E9C69E65D7DAA9DE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs.meta",
+    "sha256": "3256D13F870E27F75FDD87577FF9EB5901C42CDE79C9A728BAEDA6F18EA49439"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop.meta",
+    "sha256": "0C5E17A0F20462DC92FB4DE7879B4B944047EDDE1B1E6D93C4F5467351B85B59"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006.meta",
+    "sha256": "CA4CEB77E147886D353589B839995EDB3ABED525F7244CDDB2A13E233B9F9A08"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I.meta",
+    "sha256": "90D1C5D4B71C153FD8D275FB9EC43D5C95AA7EFC6166305912D92C10AF08FCAC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop.meta",
+    "sha256": "0D0FA1343EFB1AD83DE2432E98AA18422AF7D048535D17B10597E210C763C0E7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical-item.asset",
+    "sha256": "82583FB7B3F82D6AA27AA0E26EF16840C0B38766290999399E35E84A72804EA5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical-item.asset.meta",
+    "sha256": "66E1D80E7F095D5B9C3E2CA24E9811F1ECDE5913EC45A9AC6F3AC98A091D7C7E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical.asset",
+    "sha256": "0F56D8BBEFBDBC21D22D0596577FB967FA83DDE330CBA81D9A89FD8B441BF1F6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\critical.asset.meta",
+    "sha256": "BC7D16896FC62B296CBBBC0D556AC5D8020DEDA46266857C431956DAF00909F7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal-item.asset",
+    "sha256": "F7F2D07074E636928AA8A9FB0798BD6425DE4AD69D8ECD6944D82F35B4DCACF8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal-item.asset.meta",
+    "sha256": "8D6731A69816864B2DD5E5B930CC9563CBB6AE318ECA47FB942CBF147BFA1AE2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal.asset",
+    "sha256": "838F05CA1DF215F469732EBF48F107F0C8D11A3E6920E2BD468B73C48A8411BD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\lifesteal.asset.meta",
+    "sha256": "E723697EED193965585FF33F1D1A393EC2BAF8EEF6766EF656DC5BA565CC7CF6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield-item.asset",
+    "sha256": "120640344F87AF6EC6185E1752031F386D6C0165CEC89533C866764CAEC5F7A7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield-item.asset.meta",
+    "sha256": "19B342A51D651FAECB60A32FB386959607EC1ED63429D296423E65B9510984C9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield.asset",
+    "sha256": "A820A2C190B61C95076654E513725581E95793B8279A6362DDCCFBB6D25A8977"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\BloodShop\\shield.asset.meta",
+    "sha256": "997601D17377CE1D40665A65CB8BD7CEBDA5209FFAE4C1697663217A3B30D886"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\damage.asset",
+    "sha256": "55F4F04BC986B8D8CDB237F552A9073E28A60FC8ACC1F2FAAD8E0EA7EFBDC049"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\damage.asset.meta",
+    "sha256": "66D3F393D1F0640D233FB1CDCB9B49911D245292FC8F3BC28CDF91EE3DB772E5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\penetration.asset",
+    "sha256": "D51D71FE36D4C3C44F441BBB4B7BE6DC6069765D9303130343EF7532D43A3F06"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\penetration.asset.meta",
+    "sha256": "7B44EB08775745C5DB157F479C39E04DD6F91B717ACED0B517FB8BA357E74E7A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\range.asset",
+    "sha256": "3188A667314413EEFD46C6B524EB528AB5EFADCC95E41814F37357A318C32FF4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\range.asset.meta",
+    "sha256": "A90BDBE040D8BA6FA9602882CB78588C46250ACCD3D935A3FDC6FED5C9180464"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\rapid-fire.asset",
+    "sha256": "6DDB25C33A7D7DBAD6BD112BA66D5DC73C2AED7CBEB957677814933E6834BB98"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\rapid-fire.asset.meta",
+    "sha256": "79F7906307EE647385A9F3302E6D292AF8635F758BCFBD5C0C280CE6A54648B9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\scatter.asset",
+    "sha256": "4CB3030D14FE285849DDE92539F64CB24FC59C9A684627A55BD80AA17A483A39"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Buffs\\scatter.asset.meta",
+    "sha256": "356114F9FDDED81955C9BCD1458524F3DAD4ABA0BDA4E0DE2BD910B461BF226A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\gold-max-health.asset",
+    "sha256": "1C3F9A912FF293201575BA1CF95FAAD4A21375221F477843F5E1B1A6052EE66F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\gold-max-health.asset.meta",
+    "sha256": "F933EE46BB42922AB9E5F546AED386EBE3CD6FBCC0A33D2414FCBE9EBAD52689"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\max-health.asset",
+    "sha256": "DA9CB6E70EDE22ACAFBDB6E61A4E548F9F406156E1843EDD00153E2365AFDBB5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\max-health.asset.meta",
+    "sha256": "C76AB3F3A7E17B81D76C66E9936A1AD16069F46D984437D1E3BB4628E0EB17F5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-damage.asset",
+    "sha256": "4B0B258DA4446E6B02CB7E0726C64D4DB763ECCCC83ED4CB364B202092D1D6C0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-damage.asset.meta",
+    "sha256": "37FEE8287E45CF48F538C6AE6DA767351DDDC365AF443079EB7C06A620D05489"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-penetration.asset",
+    "sha256": "5277DAA1E355E3D73EA8CEBAD546B487C781AB58F75DCC3A9E9076975FA96778"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-penetration.asset.meta",
+    "sha256": "80218831B06D1E96C93FD4D3BAC130635B8E5166F34BCA4D93905645F3933948"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-range.asset",
+    "sha256": "36C2072E9FFF1A4E22548105DEB81C489C64148530D93D44108E3650C4BB44B9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-range.asset.meta",
+    "sha256": "A4E60ADE18C66B1EE769AD8F92857FD7E17628F0208AD4C96EBBF3FDA9C62199"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-rapid-fire.asset",
+    "sha256": "65680D24D2699F2DC8886039768B630AE5FC4AEAF298ABF42F5EC81E9DCD5C02"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-rapid-fire.asset.meta",
+    "sha256": "484A320F0895C013FAC53099A4C32F26546A1067B0BEA22F3491FA8848B5E2D5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-scatter.asset",
+    "sha256": "56DEA5747F51439D662C921EB3CEA42D82694DB83887D74BE3B97D30A88C1D78"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Run006Shop\\test-gold-scatter.asset.meta",
+    "sha256": "EF6161C8ED6BA2BA006C64B3624FE1273957B4CE72FC8E5681ED03FCD5D87547"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage01.asset",
+    "sha256": "D44DD9367512550E63E44ADAC35BC0486F079B0A4635FEB97F28819C69C27032"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage01.asset.meta",
+    "sha256": "EFC8C27847451F842F3AF5694BBF90D6BC6604A16F1A2C408F6C9FFCC8D44C85"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage02.asset",
+    "sha256": "A699A2569F6A7535AE28666FF6BBC4B43F283607D487044916A81C138E0F712F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage02.asset.meta",
+    "sha256": "5FBF049AFBBA11E6F76ACA5A26D0375A29A75B18F02739080181B17D871A7621"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage03.asset",
+    "sha256": "CDAAEC3A2E6209A436A63341C1836C21CCF3DB34D0AA9F2608CA0298C1117E19"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage03.asset.meta",
+    "sha256": "16FC142043951F857342D36E68035332A74104D0219AB62432A66C8398FFC879"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage04.asset",
+    "sha256": "A2B0DA2ED14E0DEC7DCE652D6A4BA577EC753E7B7F833A71E96B9526425F14CF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage04.asset.meta",
+    "sha256": "8574D0B9CBC1CD15A3D92F681744357C179D76AFF6683944D9B16BBC1161A46A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage05.asset",
+    "sha256": "22E014C2AF325BAE8DA084D45711E416C0770EF04BBF69C149A1DB7023F1DB32"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage05.asset.meta",
+    "sha256": "D882C520B4DBF78649AA7E2BCB14BB640CADEDDA1FA161DB9DE85C3E90041E9E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage06.asset",
+    "sha256": "458A4D0A72BE6C2B9CBFF400E3519F08190772C609C4934FFCDADBFC3564BB7E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage06.asset.meta",
+    "sha256": "C82A0D320AB5B32D0AEF69E8555EB6B01188F1598E98C681D7AC1739DEDB38D4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage07.asset",
+    "sha256": "5B5F404CDE669C3132AB323F8A796792F9C1B1CBB2FCB561C3632FE98068D7D8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage07.asset.meta",
+    "sha256": "4B1E011D3CBEBC1D6A559FC84D0C2E2332AECF5010CF3C1C4534FB74D64FB64D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage08.asset",
+    "sha256": "8B28C7288E9206570294C028BCB27702C05620687623980A16C51FA72CB95592"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage08.asset.meta",
+    "sha256": "FE66D17946A535348CCC89F6E0A5A4372EE72EC92E7F85A12709933D27BFD1F1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage09.asset",
+    "sha256": "D0AB7878622519C24E23DF47C0752D80ABBEB9879048E6EC3B8D2B782D3C2042"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage09.asset.meta",
+    "sha256": "668EA3465E948074009727A869B4AA79895F13AB2A6D8A20BF52AD26C5B60D3A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage10.asset",
+    "sha256": "580CB4F33E9E47F04147E0F512FEFBD0B8FDD0D87DBE9BE8D664DFEDAAEE92E6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage10.asset.meta",
+    "sha256": "2F7C638DF3B47C7CFB8FF715C9A683AC5C8D6F1DB25E0A68B670B61845A70F15"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage11.asset",
+    "sha256": "37F343A22874E5947602C70B266D0139A27EFD5ACBBD938E986BC4246B8507BE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage11.asset.meta",
+    "sha256": "513AB66CFE0A1E5D16B4D01E6C188607C837468D7B9E6329D844B1B0B7422274"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage12.asset",
+    "sha256": "22F00EFE18D6E9C3387BF90921A2692A693E5C010B755ED91272F6BE7620AAA4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage12.asset.meta",
+    "sha256": "8F4D9E3CC086C51A6AD6575B5D5D1890CEB514BE36AEF9675A65F89217CE69FD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage13.asset",
+    "sha256": "A3A7EE589C366260162B07F25C490AA9146EBD7421FAFA72AD792A3E810C368E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage13.asset.meta",
+    "sha256": "5294889000A9C3BA212D68B0AD136134CF6D01656B5427EEE1C5793B958FE669"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage14.asset",
+    "sha256": "3E2BD8E0FBEABD767AE47C55CBDA15E724B428245FBCF832B991C781F245159A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage14.asset.meta",
+    "sha256": "EDD04081083E60208B1E9FA5002B6F47318384CBF9CEA4FE839C5CDB3D09CFDD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage15.asset",
+    "sha256": "54CB03DD22A62E361BC88808C1BF77350E356B17D03573607262C795237BDFDE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Stages006\\Stage15.asset.meta",
+    "sha256": "7826B250DFFC6F5173B3AB3ABE79FA32545C76E234236E74B55056B6F1C19F40"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs.meta",
+    "sha256": "42CA183AD1DA5DAD45181931F0F95800A6D68D889BBA310002FB2DC970DE1AE6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items.meta",
+    "sha256": "D06B6B10D2553F87810D99E8DB69A88516F3854DF612FCA1899C33255FBB1871"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\backup-battery.asset",
+    "sha256": "BECACC9927E46DE91726FD8B62E43C37B13ECC3620658F6806453726FCF734F0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\backup-battery.asset.meta",
+    "sha256": "50638807DD3E4742E1A95738EA682C9B696F580ED694D427E6126821F4E95E1E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\bounty-subsidy.asset",
+    "sha256": "C81CE666F3DEE2005342EB34C78EFC40888F5AD50F74E000EFAEC4F8427CE68D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\bounty-subsidy.asset.meta",
+    "sha256": "C45C8BC0EB0171A2DE36E00960F11028470013327F4BEBAB0C822B130DF19B1F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\combat-recycler.asset",
+    "sha256": "947B66193208551D6F191C694305F57B0E4F9309E71E71935507C0BBD9705745"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\combat-recycler.asset.meta",
+    "sha256": "BB98783D9BDEB32E6376FF8DD8AB157D66E9EEB35E17A76950D16973A220E637"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\corrosive-rounds.asset",
+    "sha256": "76D171B9D5AFFEF9CEAA6FC371B10381B04A8BD3DC6F5D8C779BE724829D2FF1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\corrosive-rounds.asset.meta",
+    "sha256": "7311530678BC998A8FE069639C307679D09D5EB0A615BF02989C93832AB69200"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\cryo-rounds.asset",
+    "sha256": "C52CEF8DCEF359BCBB8C59839925A6F9418947B7B417E2EE60BDC0793A3ACC8E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\cryo-rounds.asset.meta",
+    "sha256": "B0FB4393144CE02857CF4F4BC9B6813C52739FD56809ADDD1913B9A584CECBE7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\explosive-rounds.asset",
+    "sha256": "9D5652A96560925B80B6069B5E8E1294CF6557AD9E54660B6B4B52A6B2C90F87"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\explosive-rounds.asset.meta",
+    "sha256": "B3F2940B062547A15FFDE719D679A47551F3464695B6427F9D098B7AACDBA0D3"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\field-maintenance.asset",
+    "sha256": "84F56B4A6A7A288987D480C0B6C1478E33A073E703338BFC7BC098144DF2CF2B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\field-maintenance.asset.meta",
+    "sha256": "B69889E5609A21B37D7B36E93692D2A14258E6497C350F89A98BE914AF6750EF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\fragmentation-magazine.asset",
+    "sha256": "14A4CB929A798E3DA8036809FE895A298DC8628C82DF042D2CA2F78142D0878D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\fragmentation-magazine.asset.meta",
+    "sha256": "14B1A5AFEB45E5B009A7C4E19CBF377775018FCC47E195788593C97F0F19F31C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\heavy-core.asset",
+    "sha256": "6A73D06E5E72AC5244AFFC5A116C927A336F0CCCBDA9DA9A2D8C9019E5DC3B90"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\heavy-core.asset.meta",
+    "sha256": "4CD696E7566F205B5A936A4C0AEFDD5BE8392F28020DB824710B262D6CA8469B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\homing-module.asset",
+    "sha256": "5D9D97F1120D17504D0B7031C799DFD43DD704C16ECFEE84EA3AB5B50C20D286"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\homing-module.asset.meta",
+    "sha256": "AD0581C5E4A3E3D25FE3B6F8B865A0BD88C4347F20370EDBBFCEB741404FDB61"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\impact-rounds.asset",
+    "sha256": "0B254D6EA1A5D40559C7545D1087769CC9EB102EC0DBD2EC02FA1C0D1B310FCE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\impact-rounds.asset.meta",
+    "sha256": "97DE398AF1336C81122E93CD60118CB31077D85629A5474C90FBD3C8604C478A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\last-stand-overclock.asset",
+    "sha256": "B7BB77C35D5E75FCD31345253CBB0011004053DB00FCC9D7997B4469C53D75A5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\last-stand-overclock.asset.meta",
+    "sha256": "30AC06FD5FEB095B969CA72AF74C72D2BF0C3A77E8961369F269581AA43FFEE0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\lucky-chip.asset",
+    "sha256": "854B24B0A7B2CC8415770838AFF539F2857C86EFD17ED3B21EB853D85C078B5E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\lucky-chip.asset.meta",
+    "sha256": "6E779D32E7AB89989E1434DC4D9317EE62D62600945E721715DBFAD99FF7F477"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\magnetic-pickup.asset",
+    "sha256": "7CF543830D172308540470E251153B2CFC6E38B594312CF35AC369AABA2A0D4E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\magnetic-pickup.asset.meta",
+    "sha256": "EF487928ED3ACC58A03A44F5FE390E7C44A0AC951B8D39B41A957CE259B11FE7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\orbital-blade.asset",
+    "sha256": "8EF9FAE0E52E3D77D29365FFF614F90AE8D8B61255E8976C8115B0C74BB2B74C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\orbital-blade.asset.meta",
+    "sha256": "DA8D0DE24BCD7E728A238DF4A0A56DE230E7450010782242B5D27A6788C21DB5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\retaliation-capacitor.asset",
+    "sha256": "6713B20084AC4DE1E35DA628A5B39A77B85724DE22A350D1CC5F4C235DE495CA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\retaliation-capacitor.asset.meta",
+    "sha256": "572897D377FFA560870D799D02CE393347F4C30C5A309C208055FB69FC2D97E1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\ricochet-matrix.asset",
+    "sha256": "A11D0FAB62A71EF3775FB62ADB9E8D16869B17797FA528435C2ED241234E3FC1"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\ricochet-matrix.asset.meta",
+    "sha256": "F75E8437F3DE6B8ADC6B1071979334277856022A3E783F9303FE9FCD46BC8FF5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\servo-boost.asset",
+    "sha256": "C35F5C61E991A8251D32846F6232B1BD83DB480D714088CEB46E41F3C560D1BA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\servo-boost.asset.meta",
+    "sha256": "E80A78FF34EA76BBEC575446D16108479C67F5A9A809642FF92F735902A66353"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\support-drone.asset",
+    "sha256": "8BCED01425FA90B913DD4DBD90531652196069AED7144B99972A398FF8B6CD8B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\support-drone.asset.meta",
+    "sha256": "C6464ED44274CABBFCCC8505FF0C411B595FA7B7F4CA27E135F1036C38966AE0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\weakpoint-amplifier.asset",
+    "sha256": "CAA45133E36E2801F9E9C18EE98CB8D465F40F65595E059129228C654531D92F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Buffs\\weakpoint-amplifier.asset.meta",
+    "sha256": "3A17EFC06C1AB0E2C83B26EE107541AE4B7E3AD65A216A38015599FBB78BE9CC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\backup-battery.asset",
+    "sha256": "FBFF5169493382FF55EB379EC69C6B61B1FA2F8C91DFE821BF87F2A02A7FA468"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\backup-battery.asset.meta",
+    "sha256": "80B8C63251CD6649456E56168759675C9728B7710A57730046DBB054FCCCDCC7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\bounty-subsidy.asset",
+    "sha256": "0E6742435913F1B64A084107E139979B1FC020CAF7E67A68E5A51AD4BCD8DBF4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\bounty-subsidy.asset.meta",
+    "sha256": "F6F1FC54F4091DE9ED9C5A08CA75442CD283F130303569BBAD511CE6868BDD28"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\combat-recycler.asset",
+    "sha256": "FFB813908E288E0D4678A043DF9267D79A93B3F24C7F421772D62A983B7271B2"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\combat-recycler.asset.meta",
+    "sha256": "5962FA04E90DEAEFBEFB57BC94598F4A4AE583A708C45BC74D9E8C1FD6BDE927"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\corrosive-rounds.asset",
+    "sha256": "19D7602092B132683EB5F4EEF69B84D351094B7114B48358CC2627612B68CD8F"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\corrosive-rounds.asset.meta",
+    "sha256": "F5431138431AB4853A7CECEAF08030D2C9FD5565EED26EBCF8B64B380767B89D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\cryo-rounds.asset",
+    "sha256": "A7E7F83EBEED3E82EA798DF28EC14A7C2BD6692BC7FB2B11B4D707A8A88466D4"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\cryo-rounds.asset.meta",
+    "sha256": "1C6720B1E3B3E3C6219A93DD9B404D87E770CC7BC9958AADA196100246CE7C1B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\explosive-rounds.asset",
+    "sha256": "8B77A6619E481819DB4CDE157E51B9519376CBE59A13A126D5C561C0CFB27B41"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\explosive-rounds.asset.meta",
+    "sha256": "715EAD3E9F87DF1AFE34A403C79C0B328A903851DBD782635A0B3D850290F282"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\field-maintenance.asset",
+    "sha256": "5CBD14855FF5C0A115BC7908312FD53CB931FC52BB656F8AD73676D1FF427230"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\field-maintenance.asset.meta",
+    "sha256": "F04C7669C88C9E1E87D6CDEBBB828E80D0BCC75282ACECB6D6C921125CB168BC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\fragmentation-magazine.asset",
+    "sha256": "621F05A529A2145B464A19CE2E6F059F89252F20CE3E580D53AA3D7A1C5EE577"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\fragmentation-magazine.asset.meta",
+    "sha256": "87EAAE831736118729E513ABE1A24EC3EFD5D88CC3166221C8163E79E682496B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\heavy-core.asset",
+    "sha256": "841F77082C0E17B942A3559C7674D91CB5855B62856E27837A0D9E83229D4BAC"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\heavy-core.asset.meta",
+    "sha256": "18FFAD0F2E10F92FC0217385604315B20812BA79062325EA63EE500D070AAAA9"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\homing-module.asset",
+    "sha256": "7E0C65C66E83958F03675654CE304B13A17B5EA3E1049C2A7FFB075AA8575E28"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\homing-module.asset.meta",
+    "sha256": "7C9E13C58947CD2BE94671409128DB77F2681DE0F87CBDC90B74F22158FCD1B6"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\impact-rounds.asset",
+    "sha256": "A67A2E9FCA2A4392B08A77464F5D92339D1F73A72114DB159DB167B51EF73003"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\impact-rounds.asset.meta",
+    "sha256": "9D7450259BE4C5BF313536D066DD37F7F1401A1E7C5B4EB5ECB6DBD6F108BB87"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\last-stand-overclock.asset",
+    "sha256": "61D2635E637216755C23CAF9055C2AAE761372F73EA0762F24F4D924BA586896"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\last-stand-overclock.asset.meta",
+    "sha256": "5A18A0B2E0B433A7E7CFCC121D693C898E12E41EEE45BFED6C2DAEA9F76458AD"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\lucky-chip.asset",
+    "sha256": "E4358D10BC204CA0DAAFAB90703D1D8C633104DD45170834B67125EDE53B847C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\lucky-chip.asset.meta",
+    "sha256": "0412C8E0F7129908C0D0E194F9EC6CF98B0C8F025CFBAE0588D726D203E15427"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\magnetic-pickup.asset",
+    "sha256": "37D49802B60946136C42A5E4B291B6394F7E8480F405196D7830705B85A9FD83"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\magnetic-pickup.asset.meta",
+    "sha256": "5FAFF926EE6BB615EB20403C95C0C3D53842D09D1DE5D5FB69E31FC6E939626A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\orbital-blade.asset",
+    "sha256": "3333B321E1AEC6E31880F5D06527064D8043B0C133B3960DF1740EEF27F2A1B8"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\orbital-blade.asset.meta",
+    "sha256": "AC6422B0AFBD93E2C0F554F39B475376A0EEB626F93E1027D542AE2ADE06C9AE"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\retaliation-capacitor.asset",
+    "sha256": "7911302AD399D0F05EF20A6E4F48F41E5B27341995AA0212055ABDD27236ACEF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\retaliation-capacitor.asset.meta",
+    "sha256": "0D63C7F923A9BD3F5E65E849550EB5C6933CBC894811B323BF6CEC236B328EC0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\ricochet-matrix.asset",
+    "sha256": "089EDCA2D5BE41EB47A389384F4CC290848EB93F7F1CC5930BF56FB42B3F6B42"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\ricochet-matrix.asset.meta",
+    "sha256": "47E21F3CF3FD4C2DBB9B40C8D85EA24C5FD2C7CC50C56E53E75FAF0CCB93D110"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\servo-boost.asset",
+    "sha256": "E547F586B4546135E0DD816D3D7BA921EDF2EB84192A89E2E087F5AA6974791A"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\servo-boost.asset.meta",
+    "sha256": "992DC5768F7E6BF64BC16174F15E32EE61312727754F3F0329C307BA51A5198E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\support-drone.asset",
+    "sha256": "EB9E24636293DD0EF94B0C71D6428FECB67B899523F1867A212158F8FA3152D5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\support-drone.asset.meta",
+    "sha256": "7D75CD7F499BB5D45C1E6966648F1C1A12251EA490361EDC40A72CCB3E55DB11"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\weakpoint-amplifier.asset",
+    "sha256": "3C3E6ED0925A1B182CC27A00553689C62FF1EA89F2AD080FA6FE5C3C3DC8B837"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\Task007I\\Items\\weakpoint-amplifier.asset.meta",
+    "sha256": "6C8F9DAF634C0681790AA2120B9106BC6BC7314BDC96910F1E21980B739CE3EA"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-damage.asset",
+    "sha256": "8C8390E302A169BBB94EE0E70553BB7DC72ADB34DFDF4A36B00EDEAEDF734750"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-damage.asset.meta",
+    "sha256": "64EFCB54D4B9DB7AE37EC9721C8771CE7FFCBA2DB30F5E42DB08348CB3A49987"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-penetration.asset",
+    "sha256": "B11507755FBF14821BB1F4022A04D174876857CEF4CDECC74C238836D997FF2D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-penetration.asset.meta",
+    "sha256": "F1D7AB1916B6907B4D9DA36933B93E0E3C451091C5A8DA4B47705CD190F34D4B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-range.asset",
+    "sha256": "0628D80CF843217E88D700962B2AA506A9751144FFDE77D583DB25E56373365D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-range.asset.meta",
+    "sha256": "CB215C41C00103A886BD5A6B97D9B8BC73F222D0FBB26259B83765A3972ADBF0"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-rapid-fire.asset",
+    "sha256": "2580CEA139E0FE179932FD04452DFC2EE028E32816D5AF90127F090865D7A64C"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-rapid-fire.asset.meta",
+    "sha256": "AC8CB973F896B102DC0E06E9C58CFED657D7258962683D5108C3802FD93B8F2E"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-scatter.asset",
+    "sha256": "67055C52600D93338480F99C0FADA1E7E6D04EF10BE76650B189F50F1725DEBB"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-blood-scatter.asset.meta",
+    "sha256": "32CA7F9BB4F8D68D6AD720283609F5F59210B3C403CCDFC69FFB08BEA84BDB45"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-damage.asset",
+    "sha256": "F3E1937DB3EF955C66C31F14F8DF5B7202BAA29B0BCB21459368591DED2C8F52"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-damage.asset.meta",
+    "sha256": "3898679EB214A0AEBA86A6C251301C6ECE9CF27B0C6CE1AB4F80322BFC9BBA12"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-penetration.asset",
+    "sha256": "CC9CB75B97FA1AFA4C3547B7ECA268D132B195F25B20313BC2072263C9E76F58"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-penetration.asset.meta",
+    "sha256": "BC3223D2DBE328A89835AC8F253E28DA86A5446D11737E36577211F3E535C90D"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-range.asset",
+    "sha256": "5F470AEECED0604920C73A2083391C10671228A34F64B8C781A8749D2E371F8B"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-range.asset.meta",
+    "sha256": "98B8C93B4CA95D48C762FC5D36A75093327DB6D96D4C0C55DACBB58B19B608BF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-rapid-fire.asset",
+    "sha256": "E1359CBC7A4C9912F26174EA617B8CCBE8F838F0E2FD0944ED88718FD9A9EFF5"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-rapid-fire.asset.meta",
+    "sha256": "B4F308F72542D006E002904F4F9E66383267AD57A77F72030E9700BA85821CC7"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-scatter.asset",
+    "sha256": "CF84755EDDE33FA80B36BFF008A3C099F904A2BBAC27D38FD96A519C080758FF"
+  },
+  {
+    "path": "D:\\unity\\Weapon Lab\\Assets\\Data\\TestShop\\test-gold-scatter.asset.meta",
+    "sha256": "A1A984669E743F82D1C694D6925A3CB526812AD6C0E899AD96E4E7D3632747D1"
+  }
+]

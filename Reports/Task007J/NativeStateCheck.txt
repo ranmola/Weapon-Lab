@@ -1,0 +1,1 @@
+PASS controlled native-property loss followed by ResetPose recreates MaterialPropertyBlock without exception; actual frame=235889

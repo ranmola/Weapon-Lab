@@ -1,0 +1,28 @@
+PASS 29 unique valid Buff definitions
+PASS 20 explicit Single Sprite ID mappings
+PASS complete006 shop catalog 
+PASS 29 HUD/result slots with pagers
+PASS servo-boost cumulative ranks, cap rejection and idempotent recalculation
+PASS magnetic-pickup cumulative ranks, cap rejection and idempotent recalculation
+PASS lucky-chip cumulative ranks, cap rejection and idempotent recalculation
+PASS impact-rounds cumulative ranks, cap rejection and idempotent recalculation
+PASS cryo-rounds cumulative ranks, cap rejection and idempotent recalculation
+PASS corrosive-rounds cumulative ranks, cap rejection and idempotent recalculation
+PASS homing-module cumulative ranks, cap rejection and idempotent recalculation
+PASS weakpoint-amplifier cumulative ranks, cap rejection and idempotent recalculation
+PASS field-maintenance cumulative ranks, cap rejection and idempotent recalculation
+PASS bounty-subsidy cumulative ranks, cap rejection and idempotent recalculation
+PASS heavy-core cumulative ranks, cap rejection and idempotent recalculation
+PASS fragmentation-magazine cumulative ranks, cap rejection and idempotent recalculation
+PASS ricochet-matrix cumulative ranks, cap rejection and idempotent recalculation
+PASS explosive-rounds cumulative ranks, cap rejection and idempotent recalculation
+PASS last-stand-overclock cumulative ranks, cap rejection and idempotent recalculation
+PASS combat-recycler cumulative ranks, cap rejection and idempotent recalculation
+PASS retaliation-capacitor cumulative ranks, cap rejection and idempotent recalculation
+PASS orbital-blade cumulative ranks, cap rejection and idempotent recalculation
+PASS support-drone cumulative ranks, cap rejection and idempotent recalculation
+PASS backup-battery cumulative ranks, cap rejection and idempotent recalculation
+PASS critical prerequisite and bounty stage1-9 window
+PASS B10 and composed attack interval=0.345437
+PASS fractional damage 0.5 + 0.5 = one authoritative HP
+PASS new-run zero ranks and legacy defaults movement5 / HP10 / weapon0.6,1,7

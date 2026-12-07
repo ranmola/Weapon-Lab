@@ -1,0 +1,30 @@
+[
+  {
+    "path": "Assets/Scripts/Combat/EnemyHealth.cs",
+    "sha256": "2fe4f55483e38a0e495474f802b9f17adc83610ad79ba3717ea0d7df8b92b911"
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemySpawner.cs",
+    "sha256": "8548a3c0385d502cbb1a6ae269a2d738c6b097478dcf77ddd83edd909c40faa1"
+  },
+  {
+    "path": "Assets/Scripts/Enemies/EnemySkill.cs",
+    "sha256": "aacadebbb22dbd1abb2df6bd58a82be99792b9533fdfa8ec1fa570e5be2e93b2"
+  },
+  {
+    "path": "Assets/Scripts/Combat/ActorAnimation.cs",
+    "sha256": "053aabefae79bd99394e2a2d3345487314a538e583796d1b6a4e23bb18811f28"
+  },
+  {
+    "path": "Assets/Scenes/WeaponLab_006.unity",
+    "sha256": "2293e4128c49e1cdd2d787b6e97d96118592d7f145d88f42c8bb7bee23834017"
+  },
+  {
+    "path": "Assets/Prefabs/Run007J/boss-zero-overseer.prefab",
+    "sha256": "a954a0467bffc3b1eab6e78a1a4e3fb7d037ea238aebb75301a1ef50287eb2b6"
+  },
+  {
+    "path": "Assets/Prefabs/Run007J/boss-prism-hive.prefab",
+    "sha256": "5f74dca14447517291903ad1187f2eefb4ffe05d662ef7033cab2cf244395b64"
+  }
+]

@@ -1,0 +1,10 @@
+PASS official purchase bounty-subsidy frame=280200 t=131.242
+PASS official purchase field-maintenance frame=280200 t=131.242
+PASS official purchase combat-recycler frame=280200 t=131.242
+FAIL formal F next-stage maintenance once frame=280200 t=131.242
+FAIL repeated maintenance initialization rejected frame=280200 t=131.242
+FAIL completion ground subsidy equals current SO value4 frame=280200 t=131.242
+FAIL real Trigger collects configured subsidy4 frame=280200 t=131.242
+FAIL isolated actual Boss10 projectile final kill enters Loot frame=280200 t=131.242
+FAIL verified Boss10 death credit counts/heals once and drops60 plus configured completion subsidy4 frame=280200 t=131.242
+PASS new run resets targeted progress frame=280200 t=131.242
