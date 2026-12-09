@@ -1,1 +1,0 @@
-PASS mirrored moving parts reset to shared source origin, neutral joints and source color; isolated editor preview, no Play simulation

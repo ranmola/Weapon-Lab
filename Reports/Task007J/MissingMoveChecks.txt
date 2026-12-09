@@ -1,4 +1,0 @@
-FAIL Boss15 70-to35 percent phase performs cross laser and three-point bombardment frame=310069 t=29.277
-PASS Boss5 half-health double dash state releases frame=311993 t=36.781
-PASS double dash actual contact submits player damage frame=311993 t=36.781
-PASS menu clears enemy projectiles and danger objects frame=312053 t=36.781

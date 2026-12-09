@@ -1,7 +1,0 @@
-PASS BuffManager damage five and penetration three launch through real Run006 sensors
-PASS physical body receives six damage after sensor crossing
-PASS physical exit and re-entry does not damage same enemy twice
-PASS three extra penetrations damage four distinct Run006 bodies once and consume
-PASS scatter uses upgraded stats against sensor-enabled Run006 enemies
-PASS scatter launches three exact directions despite overlapping damage sensors
-PASS all three spread projectiles cross sensors and deal six to intended bodies without player damage

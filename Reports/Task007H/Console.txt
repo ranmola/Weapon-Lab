@@ -1,3 +1,0 @@
-Final refresh compilation completed. Unity MCP read_console(error) returned 0 entries after final source changes and preview. Scene and six animation Prefabs contain 0 Missing Script.
-Existing CS0618 obsolete FindObjectsByType/FindObjectsSortMode compiler warnings are present in historical scripts/tools. This task does not claim a warning-free whole project.
-One read-only JSON resource query failed because Newtonsoft recursively serializes Vector3.normalized. Reissued using scalar arrays and wrote ResourceChecks.json. No scene/resource mutation occurred in that failed query.

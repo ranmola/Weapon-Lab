@@ -1,7 +1,0 @@
-PASS two real critical projectiles B2 x2.25 accumulate4.5+4.5=9 HP and primary lifesteal0.27, actualHP=91 credit=0.26999999396503
-PASS two real auxiliary0.5 hits resolve1 HP without critical or lifesteal recursion
-PASS real battery consumption established for final used-icon sample
-PASS runtime disable/enable preserves current-run consumed battery
-PASS final single-row HUD pagination uses8 pages for29 owned Buffs
-PASS final result snapshot page5 exposes last five real ranks and consumed battery
-LIVE frames=578 scaledSeconds=2.703996

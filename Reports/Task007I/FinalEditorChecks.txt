@@ -1,2 +1,0 @@
-PASS temporary fractional coin-count config rejected without touching asset: Count/damage values must be supported positive integers.
-PASS final29 definitions validate

@@ -1,1 +1,0 @@
-Expected isolated Shop observer warnings: 3

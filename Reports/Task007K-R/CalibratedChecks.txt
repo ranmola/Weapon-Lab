@@ -1,5 +1,0 @@
-PASS burst-sentry calibrated reference-unit real release=2
-PASS acid-carrier calibrated reference-unit real release=2
-PASS magnetic-interdictor calibrated reference-unit real release=1
-PASS boss-prism-hive calibrated reference-unit real release=2
-PASS boss-zero-overseer calibrated reference-unit real release=1

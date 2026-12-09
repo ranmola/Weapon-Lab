@@ -1,3 +1,0 @@
-PASS failure display after shield/invulnerability
-PASS display-only victory stage15 snapshot
-Targeted layout recapture only, no repeat transaction regression.

@@ -1,5 +1,0 @@
-PASS burst-sentry dir=0 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=359
-PASS burst-sentry dir=1 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=792
-PASS burst-sentry dir=2 flip=False actualWorldDot=1.000000 shotDot=1.000000 frame=1216
-PASS burst-sentry dir=3 flip=True actualWorldDot=1.000000 shotDot=1.000000 frame=1609
-LIVE frames=1600 scaledSeconds=7.45494934098639

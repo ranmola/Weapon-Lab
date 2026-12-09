@@ -1,4 +1,0 @@
-PASS HEALTH INTERFACE death in shop closes interaction and fails once
-PASS CONTROLLED death during zero-time transition notification takes priority before opening shop
-PASS UI EVENT old Continue press cannot advance a replacement run/session
-PASS UI EVENT new Continue press still advances correctly after stale request rejection

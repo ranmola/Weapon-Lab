@@ -1,3 +1,0 @@
-PASS targeted Combat settings pause after startup input guard
-PASS timeout no recycler progress or kill credit 5
-PASS timeout no recycler progress or kill credit 10

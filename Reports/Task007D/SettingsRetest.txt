@@ -1,1 +1,0 @@
-PASS targeted defaults retest Audio=1 slider=1 fullscreenPreference=1

@@ -1,5 +1,0 @@
-FAIL focused final Boss emits real phase-two ring before actual kill
-PASS real automatic one-damage projectile kills controlled one-HP Boss15 and enters Loot @ frame=39145 t=14.5952662840136
-PASS Boss visual carrier outlives removed gameplay instance
-PASS real kill retires all ring projectiles
-PASS Boss death carrier completes and recycles

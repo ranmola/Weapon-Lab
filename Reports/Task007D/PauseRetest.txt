@@ -1,1 +1,0 @@
-PASS settings blocks regular/elite generation even at zero spawn countdown

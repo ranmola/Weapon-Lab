@@ -1,4 +1,0 @@
-PASS preparation number stays in run bounds
-PASS unspent old credit cannot affect new run
-PASS Victory rejects combat damage authorization and shop entry
-PASS deferred credit shares full overflow rejection without event

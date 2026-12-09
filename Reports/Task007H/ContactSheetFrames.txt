@@ -1,6 +1,0 @@
-Captures/Task007H/Frames/0015_Player.jpg
-Captures/Task007H/Frames/0055_Boss05.jpg
-Captures/Task007H/Frames/0097_Boss10.jpg
-Captures/Task007H/Frames/R_0068_Boss15.jpg
-Captures/Task007H/Frames/K_0024_BossDeath.jpg
-Captures/Task007H/Frames/0243_PlayerDeath.jpg

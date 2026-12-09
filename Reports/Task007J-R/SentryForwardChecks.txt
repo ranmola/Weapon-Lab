@@ -1,4 +1,0 @@
-PASS sentry range5 dir=0 flip=False worldDot=1 shotDot=1 frame=86501
-PASS sentry range5 dir=1 flip=True worldDot=1 shotDot=1 frame=86955
-FAIL sentry range5 dir=2 flip=False worldDot=1 shotDot=-1 frame=87426
-FAIL sentry range5 dir=3 flip=True worldDot=1 shotDot=-1 frame=87919

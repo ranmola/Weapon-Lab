@@ -1,9 +1,0 @@
-PASS PHYSICS critical launch damage 2 from base 1, same piercing bullet deals 2 to each target
-PASS PHYSICS twenty actual damage at five percent heals one HP, fractional damage accumulated across targets
-PASS TRANSACTION AfterBuff failure restores HP/max/sacrifice, rank/stats/shield, fractional healing and offer; prior credit=0.200
-PASS PURCHASE shield costs two max HP, critical costs two current HP, full-health clamp clears credit and shield waits for next Combat
-PASS PHYSICS new-stage shield blocks first actual enemy Trigger and grants global invulnerability
-PASS PHYSICS continuous contact during invulnerability does not damage
-PASS PHYSICS after 0.75-second window contact damages one HP normally
-PASS RESTART resets all three ranks/effects, consumed shield and nonzero healing fraction, restores ten HP
-PASS LIVE FRAMES advanced 3699 and scaled seconds 8.704

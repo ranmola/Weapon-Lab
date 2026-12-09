@@ -1,6 +1,0 @@
-PASS CONTROLLED live initialized callback rejected in Preparing
-PASS CONTROLLED live initialized callback rejected in Transition
-PASS CONTROLLED live initialized callback rejected in Shop
-PASS CONTROLLED live initialized callback rejected in Failed
-PASS CONTROLLED same valid binding can damage in Combat
-PASS CONTROLLED Combat with zero time scale rejects callback

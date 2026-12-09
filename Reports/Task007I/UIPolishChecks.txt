@@ -1,4 +1,0 @@
-PASS real explosion kill observer restarts run; old hit/feedback cannot leak into new run
-PASS compact unavailable label width=56/74
-PASS world Buff feedback freezes at current frame during settings
-PASS spent battery true rank and marker remain on one baseline

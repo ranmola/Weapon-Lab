@@ -1,5 +1,0 @@
-FAIL System.NullReferenceException: Object reference not set to an instance of an object
-  at Task007GR3Verification+<>c.<Measure>b__18_0 (UnityEngine.SpriteRenderer r) [0x00000] in D:\unity\Weapon Lab\Assets\Editor\Task007GR3Verification.cs:28 
-  at System.Linq.Enumerable+WhereArrayIterator`1[TSource].MoveNext () [0x0002c] in <101642b95873440bbf9fec45cfcaa487>:0 
-  at Task007GR3Verification.Measure (System.String page) [0x001a1] in D:\unity\Weapon Lab\Assets\Editor\Task007GR3Verification.cs:28 
-  at Task007GR3Verification.Run () [0x00329] in D:\unity\Weapon Lab\Assets\Editor\Task007GR3Verification.cs:40 

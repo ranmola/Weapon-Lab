@@ -1,8 +1,0 @@
-PASS complete second-phase cooldown and following warning
-clock=Time.timeAsDouble, after Update phase transition and after FixedUpdate state transitions
-initialCoolingRemaining=4.000000 adjustedRemaining=3.200000
-phaseApplied=0.019999993 warningEntered=3.239998852 warningEnded=4.059998562
-cooldownInterval=3.219998859 warningInterval=0.819999709 fixedDeltaTime=0.020000
-cooldownError=0.019998859 warningError=0.019999709 tolerance=fixedDeltaTime+0.005 seconds; Update-to-fixed boundary quantization at most one fixed step
-framesAdvanced=1559 scaledElapsed=4.040920
-FIXTURE direct entry to stage15, no time acceleration, shooting/spawning/body contact isolated, original Boss timing parameters unchanged.

@@ -1,4 +1,0 @@
-FIXTURE stage14 actual 30-second curve, shooting and sensor damage isolated, stationary player, no resource/Buff grants. At 29 wall seconds move player away and call lethal damage on registered enemies with health chance 100 percent to stress drop count.
-MEASUREMENT peakAlive=75 configuredCap=75 peakDrops=150 frameAverageMs=2.586 frameP95Ms=3.149 goldDropped=228 goldCollected=0
-DROP WINDOW frameAverageMs=2.724 frameP95Ms=3.122
-PASS late-stage active cap and high drop count remain bounded

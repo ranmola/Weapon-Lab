@@ -1,3 +1,0 @@
-PASS P2 cross-beam/bombardment release notifications; phase=2 releases=10
-PASS native MaterialPropertyBlock recreation fixture
-PASS LIVE frames=3225 scaled=12.3230504393424
