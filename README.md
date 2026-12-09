@@ -61,8 +61,7 @@ Assets/
     Stages/       # 关卡流程、HUD、结算
   Editor/         # 每个任务配套的验证与装配脚本
   Art/            # 由 AI 生成部件拆分装配的角色与场景素材
-Docs/DEVLOG.md    # 完整开发日志
-Reports/          # 各任务的测试报告与截帧
+  Screenshots     #游戏界面图片
 ```
 
 ## 说明
