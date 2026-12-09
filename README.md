@@ -2,7 +2,7 @@
 
 > 用 Unity 6 做的 2D 俯视角 Roguelite 射击原型。自动开火，你只管走位；15 关、20 种增益、双商店、3 个 Boss。
 
-![主菜单](Reports/Task007G-R/PrimaryCaptures/MainMenu.png)
+![主菜单](Screenshots/01_游戏主菜单.jpg)
 
 ## 玩法
 
@@ -12,7 +12,13 @@
 - **双商店**：金币商店与血量商店各自独立刷新，用生命换强力增益是真的会换
 - **20 种增益**，14 类敌人加 3 个 Boss，含精英怪、召唤物与孵化舱机制
 
-![战斗界面](Reports/Task007G-R/PrimaryCaptures/CombatHUD.png)
+![引导界面](Screenshots/05_结算.jpg)
+
+![战斗界面](Screenshots/02_关卡战斗.jpg)
+
+![商店界面](Screenshots/03_商店补给.jpg)
+
+![结算界面](Screenshots/05_结算.jpg)
 
 ## 下载试玩
 
